@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Задачи</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandSet>
+		<ExcludedCommand>Copy</ExcludedCommand>
+		<ExcludedCommand>Create</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="74">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="75"/>
+			<ChildItems>
+				<Page name="МоиЗадачи" id="76">
+					<UserVisible>
+						<xr:Common>true</xr:Common>
+						<xr:Value name="Role.АдминистраторСистемы">false</xr:Value>
+					</UserVisible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои задачи</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Мои задачи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="МоиЗадачиРасширеннаяПодсказка" id="77"/>
+					<ChildItems>
+						<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пользовательских настроек</v8:content>
+								</v8:item>
+							</Title>
+							<VerticalStretch>false</VerticalStretch>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+						</UsualGroup>
+						<Table name="ЗадачиПоИсполнителю" id="80">
+							<Representation>List</Representation>
+							<CommandBarLocation>Top</CommandBarLocation>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<InitialTreeView>ExpandTopLevel</InitialTreeView>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ЗадачиПоИсполнителю</DataPath>
+							<RowPictureDataPath>ЗадачиПоИсполнителю.DefaultPicture</RowPictureDataPath>
+							<CommandSet>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>Create</ExcludedCommand>
+							</CommandSet>
+							<AutoRefresh>true</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ЗадачиПоИсполнителюКонтекстноеМеню" id="81"/>
+							<AutoCommandBar name="ЗадачиПоИсполнителюКоманднаяПанель" id="82"/>
+							<ExtendedTooltip name="ЗадачиПоИсполнителюРасширеннаяПодсказка" id="83"/>
+							<SearchStringAddition name="ЗадачиПоИсполнителюСтрокаПоиска" id="84">
+								<AdditionSource>
+									<Item>ЗадачиПоИсполнителю</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиПоИсполнителюСтрокаПоискаКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ЗадачиПоИсполнителюСтрокаПоискаРасширеннаяПодсказка" id="86"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗадачиПоИсполнителюСостояниеПросмотра" id="87">
+								<AdditionSource>
+									<Item>ЗадачиПоИсполнителю</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиПоИсполнителюСостояниеПросмотраКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="ЗадачиПоИсполнителюСостояниеПросмотраРасширеннаяПодсказка" id="89"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗадачиПоИсполнителюУправлениеПоиском" id="90">
+								<AdditionSource>
+									<Item>ЗадачиПоИсполнителю</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗадачиПоИсполнителюУправлениеПоискомКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="ЗадачиПоИсполнителюУправлениеПоискомРасширеннаяПодсказка" id="92"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="Дата1" id="93">
+									<DataPath>ЗадачиПоИсполнителю.Date</DataPath>
+									<ContextMenu name="Дата1КонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="Дата1РасширеннаяПодсказка" id="95"/>
+								</LabelField>
+								<LabelField name="Номер1" id="96">
+									<DataPath>ЗадачиПоИсполнителю.Number</DataPath>
+									<ContextMenu name="Номер1КонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="Номер1РасширеннаяПодсказка" id="98"/>
+								</LabelField>
+								<LabelField name="Наименование1" id="99">
+									<DataPath>ЗадачиПоИсполнителю.Description</DataPath>
+									<ContextMenu name="Наименование1КонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="Наименование1РасширеннаяПодсказка" id="101"/>
+								</LabelField>
+								<CheckBoxField name="Выполнена1" id="102">
+									<DataPath>ЗадачиПоИсполнителю.Executed</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="Выполнена1КонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="Выполнена1РасширеннаяПодсказка" id="104"/>
+								</CheckBoxField>
+								<LabelField name="ДатаЗавершения" id="122">
+									<DataPath>ЗадачиПоИсполнителю.ДатаЗавершения</DataPath>
+									<ContextMenu name="ДатаЗавершенияКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="ДатаЗавершенияРасширеннаяПодсказка" id="124"/>
+								</LabelField>
+								<LabelField name="Комментарий" id="111">
+									<DataPath>ЗадачиПоИсполнителю.Комментарий</DataPath>
+									<ContextMenu name="КомментарийКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="113"/>
+								</LabelField>
+								<LabelField name="Исполнитель" id="114">
+									<DataPath>ЗадачиПоИсполнителю.Исполнитель</DataPath>
+									<ContextMenu name="ИсполнительКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ИсполнительРасширеннаяПодсказка" id="116"/>
+								</LabelField>
+								<LabelField name="Должность" id="117">
+									<DataPath>ЗадачиПоИсполнителю.Должность</DataPath>
+									<ContextMenu name="ДолжностьКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="119"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ВсеЗадачи" id="78">
+					<UserVisible>
+						<xr:Common>true</xr:Common>
+						<xr:Value name="Role.АдминистраторСистемы">false</xr:Value>
+						<xr:Value name="Role.ПроверкаУдаленногоДоступа">false</xr:Value>
+					</UserVisible>
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Все задачи</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Все задачи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ВсеЗадачиРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройкиВсе" id="120">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пользовательских настроек</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список компоновщик настроек пользовательские настройки все</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ShowTitle>false</ShowTitle>
+							<AssociatedTableElementId xsi:type="xs:string">ОбщиеЗадачи</AssociatedTableElementId>
+							<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиВсеРасширеннаяПодсказка" id="121"/>
+						</UsualGroup>
+						<Table name="ОбщиеЗадачи" id="34">
+							<ReadOnly>true</ReadOnly>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<DataPath>ОбщиеЗадачи</DataPath>
+							<RowPictureDataPath>ОбщиеЗадачи.DefaultPicture</RowPictureDataPath>
+							<CommandSet>
+								<ExcludedCommand>Copy</ExcludedCommand>
+								<ExcludedCommand>Create</ExcludedCommand>
+							</CommandSet>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройкиВсе</UserSettingsGroup>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ОбщиеЗадачиКонтекстноеМеню" id="35"/>
+							<AutoCommandBar name="ОбщиеЗадачиКоманднаяПанель" id="36"/>
+							<ExtendedTooltip name="ОбщиеЗадачиРасширеннаяПодсказка" id="37"/>
+							<SearchStringAddition name="ОбщиеЗадачиСтрокаПоиска" id="38">
+								<AdditionSource>
+									<Item>ОбщиеЗадачи</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбщиеЗадачиСтрокаПоискаКонтекстноеМеню" id="39"/>
+								<ExtendedTooltip name="ОбщиеЗадачиСтрокаПоискаРасширеннаяПодсказка" id="40"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбщиеЗадачиСостояниеПросмотра" id="41">
+								<AdditionSource>
+									<Item>ОбщиеЗадачи</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбщиеЗадачиСостояниеПросмотраКонтекстноеМеню" id="42"/>
+								<ExtendedTooltip name="ОбщиеЗадачиСостояниеПросмотраРасширеннаяПодсказка" id="43"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбщиеЗадачиУправлениеПоиском" id="44">
+								<AdditionSource>
+									<Item>ОбщиеЗадачи</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбщиеЗадачиУправлениеПоискомКонтекстноеМеню" id="45"/>
+								<ExtendedTooltip name="ОбщиеЗадачиУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбщиеЗадачиДата" id="47">
+									<DataPath>ОбщиеЗадачи.Date</DataPath>
+									<ContextMenu name="ОбщиеЗадачиДатаКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="ОбщиеЗадачиДатаРасширеннаяПодсказка" id="49"/>
+								</LabelField>
+								<LabelField name="ОбщиеЗадачиНомер" id="50">
+									<DataPath>ОбщиеЗадачи.Number</DataPath>
+									<ContextMenu name="ОбщиеЗадачиНомерКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ОбщиеЗадачиНомерРасширеннаяПодсказка" id="52"/>
+								</LabelField>
+								<LabelField name="ОбщиеЗадачиНаименование" id="53">
+									<DataPath>ОбщиеЗадачи.Description</DataPath>
+									<ContextMenu name="ОбщиеЗадачиНаименованиеКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="ОбщиеЗадачиНаименованиеРасширеннаяПодсказка" id="55"/>
+								</LabelField>
+								<CheckBoxField name="ОбщиеЗадачиВыполнена" id="56">
+									<DataPath>ОбщиеЗадачи.Executed</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ОбщиеЗадачиВыполненаКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ОбщиеЗадачиВыполненаРасширеннаяПодсказка" id="58"/>
+								</CheckBoxField>
+								<LabelField name="ОбщиеЗадачиДатаЗавершения" id="125">
+									<DataPath>ОбщиеЗадачи.ДатаЗавершения</DataPath>
+									<ContextMenu name="ОбщиеЗадачиДатаЗавершенияКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="ОбщиеЗадачиДатаЗавершенияРасширеннаяПодсказка" id="127"/>
+								</LabelField>
+								<LabelField name="ОбщиеЗадачиКомментарий" id="65">
+									<DataPath>ОбщиеЗадачи.Комментарий</DataPath>
+									<ContextMenu name="ОбщиеЗадачиКомментарийКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="ОбщиеЗадачиКомментарийРасширеннаяПодсказка" id="67"/>
+								</LabelField>
+								<LabelField name="ОбщиеЗадачиИсполнитель" id="68">
+									<DataPath>ОбщиеЗадачи.Исполнитель</DataPath>
+									<ContextMenu name="ОбщиеЗадачиИсполнительКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="ОбщиеЗадачиИсполнительРасширеннаяПодсказка" id="70"/>
+								</LabelField>
+								<LabelField name="ОбщиеЗадачиДолжность" id="71">
+									<DataPath>ОбщиеЗадачи.Должность</DataPath>
+									<ContextMenu name="ОбщиеЗадачиДолжностьКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="ОбщиеЗадачиДолжностьРасширеннаяПодсказка" id="73"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ЗадачиПоИсполнителю" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Задачи по исполнителю</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<MainTable>Task.утп_ЗадачаИсполнителя.TasksByExecutive</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ОбщиеЗадачи" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Форма списка задач</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Task.утп_ЗадачаИсполнителя</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Выполнена</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+							<dcsset:userSettingID>ff8f74c3-3503-45e4-a698-fdf080682694</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Исполнитель</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>a1c1d1aa-2e4f-40a2-9226-0893b8808c1e</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Должность</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>6e1ed228-ad6e-4e61-8e52-c8ed046a9d15</dcsset:userSettingID>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

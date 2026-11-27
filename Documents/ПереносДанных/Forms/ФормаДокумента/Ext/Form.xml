@@ -1,0 +1,523 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="88"/>
+		</InputField>
+		<InputField name="Дата" id="3">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="89"/>
+		</InputField>
+		<InputField name="Комментарий" id="5">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="90"/>
+		</InputField>
+		<Pages name="Движения" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ДвиженияРасширеннаяПодсказка" id="91"/>
+			<ChildItems>
+				<Page name="ОсновныеСредстваМОЛ" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ОсновныеСредстваМОЛ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные средства МОЛ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОсновныеСредстваМОЛРасширеннаяПодсказка" id="92"/>
+					<ChildItems>
+						<Table name="ДвиженияОсновныеСредстваМОЛ" id="7">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияОсновныеСредстваМОЛКонтекстноеМеню" id="8"/>
+							<AutoCommandBar name="ДвиженияОсновныеСредстваМОЛКоманднаяПанель" id="9"/>
+							<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛРасширеннаяПодсказка" id="93"/>
+							<SearchStringAddition name="ДвиженияОсновныеСредстваМОЛСтрокаПоиска" id="94">
+								<AdditionSource>
+									<Item>ДвиженияОсновныеСредстваМОЛ</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОсновныеСредстваМОЛСтрокаПоискаКонтекстноеМеню" id="95"/>
+								<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛСтрокаПоискаРасширеннаяПодсказка" id="96"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияОсновныеСредстваМОЛСостояниеПросмотра" id="97">
+								<AdditionSource>
+									<Item>ДвиженияОсновныеСредстваМОЛ</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОсновныеСредстваМОЛСостояниеПросмотраКонтекстноеМеню" id="98"/>
+								<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛСостояниеПросмотраРасширеннаяПодсказка" id="99"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияОсновныеСредстваМОЛУправлениеПоиском" id="100">
+								<AdditionSource>
+									<Item>ДвиженияОсновныеСредстваМОЛ</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОсновныеСредстваМОЛУправлениеПоискомКонтекстноеМеню" id="101"/>
+								<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛУправлениеПоискомРасширеннаяПодсказка" id="102"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДвиженияОсновныеСредстваМОЛНомерСтроки" id="10">
+									<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОсновныеСредстваМОЛНомерСтрокиКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛНомерСтрокиРасширеннаяПодсказка" id="103"/>
+								</LabelField>
+								<InputField name="ДвиженияОсновныеСредстваМОЛРегистратор" id="12">
+									<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ.Recorder</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОсновныеСредстваМОЛРегистраторКонтекстноеМеню" id="13"/>
+									<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛРегистраторРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<InputField name="ДвиженияОсновныеСредстваМОЛПериод" id="14">
+									<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОсновныеСредстваМОЛПериодКонтекстноеМеню" id="15"/>
+									<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛПериодРасширеннаяПодсказка" id="105"/>
+								</InputField>
+								<InputField name="ДвиженияОсновныеСредстваМОЛОсновноеСредство" id="16">
+									<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ.ОсновноеСредство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОсновныеСредстваМОЛОсновноеСредствоКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛОсновноеСредствоРасширеннаяПодсказка" id="106"/>
+								</InputField>
+								<InputField name="ДвиженияОсновныеСредстваМОЛМОЛ" id="18">
+									<DataPath>Объект.RegisterRecords.ОсновныеСредстваМОЛ.МОЛ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОсновныеСредстваМОЛМОЛКонтекстноеМеню" id="19"/>
+									<ExtendedTooltip name="ДвиженияОсновныеСредстваМОЛМОЛРасширеннаяПодсказка" id="107"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="МестаЭксплуатации" id="22">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Места эксплуатации</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Места эксплуатации</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="МестаЭксплуатацииРасширеннаяПодсказка" id="108"/>
+					<ChildItems>
+						<Table name="ДвиженияМестаЭксплуатации" id="23">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.RegisterRecords.МестаЭксплуатации</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияМестаЭксплуатацииКонтекстноеМеню" id="24"/>
+							<AutoCommandBar name="ДвиженияМестаЭксплуатацииКоманднаяПанель" id="25"/>
+							<ExtendedTooltip name="ДвиженияМестаЭксплуатацииРасширеннаяПодсказка" id="109"/>
+							<SearchStringAddition name="ДвиженияМестаЭксплуатацииСтрокаПоиска" id="110">
+								<AdditionSource>
+									<Item>ДвиженияМестаЭксплуатации</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияМестаЭксплуатацииСтрокаПоискаКонтекстноеМеню" id="111"/>
+								<ExtendedTooltip name="ДвиженияМестаЭксплуатацииСтрокаПоискаРасширеннаяПодсказка" id="112"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияМестаЭксплуатацииСостояниеПросмотра" id="113">
+								<AdditionSource>
+									<Item>ДвиженияМестаЭксплуатации</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияМестаЭксплуатацииСостояниеПросмотраКонтекстноеМеню" id="114"/>
+								<ExtendedTooltip name="ДвиженияМестаЭксплуатацииСостояниеПросмотраРасширеннаяПодсказка" id="115"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияМестаЭксплуатацииУправлениеПоиском" id="116">
+								<AdditionSource>
+									<Item>ДвиженияМестаЭксплуатации</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияМестаЭксплуатацииУправлениеПоискомКонтекстноеМеню" id="117"/>
+								<ExtendedTooltip name="ДвиженияМестаЭксплуатацииУправлениеПоискомРасширеннаяПодсказка" id="118"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДвиженияМестаЭксплуатацииНомерСтроки" id="26">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииНомерСтрокиКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииНомерСтрокиРасширеннаяПодсказка" id="119"/>
+								</LabelField>
+								<InputField name="ДвиженияМестаЭксплуатацииРегистратор" id="28">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.Recorder</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииРегистраторКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииРегистраторРасширеннаяПодсказка" id="120"/>
+								</InputField>
+								<InputField name="ДвиженияМестаЭксплуатацииПериод" id="30">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииПериодКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииПериодРасширеннаяПодсказка" id="121"/>
+								</InputField>
+								<InputField name="ДвиженияМестаЭксплуатацииОсновноеСредство" id="32">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.ОсновноеСредство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииОсновноеСредствоКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииОсновноеСредствоРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<InputField name="ДвиженияМестаЭксплуатацииПользователь" id="34">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.Пользователь</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииПользовательКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииПользовательРасширеннаяПодсказка" id="123"/>
+								</InputField>
+								<InputField name="ДвиженияМестаЭксплуатацииМестоЭксплуатации" id="36">
+									<DataPath>Объект.RegisterRecords.МестаЭксплуатации.МестоЭксплуатации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияМестаЭксплуатацииМестоЭксплуатацииКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ДвиженияМестаЭксплуатацииМестоЭксплуатацииРасширеннаяПодсказка" id="124"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СобытияОС" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СобытияОС</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>События ОС</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СобытияОСРасширеннаяПодсказка" id="125"/>
+					<ChildItems>
+						<Table name="ДвиженияСобытияОС" id="39">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.RegisterRecords.СобытияОС</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияСобытияОСКонтекстноеМеню" id="40"/>
+							<AutoCommandBar name="ДвиженияСобытияОСКоманднаяПанель" id="41"/>
+							<ExtendedTooltip name="ДвиженияСобытияОСРасширеннаяПодсказка" id="126"/>
+							<SearchStringAddition name="ДвиженияСобытияОССтрокаПоиска" id="127">
+								<AdditionSource>
+									<Item>ДвиженияСобытияОС</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияСобытияОССтрокаПоискаКонтекстноеМеню" id="128"/>
+								<ExtendedTooltip name="ДвиженияСобытияОССтрокаПоискаРасширеннаяПодсказка" id="129"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияСобытияОССостояниеПросмотра" id="130">
+								<AdditionSource>
+									<Item>ДвиженияСобытияОС</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияСобытияОССостояниеПросмотраКонтекстноеМеню" id="131"/>
+								<ExtendedTooltip name="ДвиженияСобытияОССостояниеПросмотраРасширеннаяПодсказка" id="132"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияСобытияОСУправлениеПоиском" id="133">
+								<AdditionSource>
+									<Item>ДвиженияСобытияОС</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияСобытияОСУправлениеПоискомКонтекстноеМеню" id="134"/>
+								<ExtendedTooltip name="ДвиженияСобытияОСУправлениеПоискомРасширеннаяПодсказка" id="135"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДвиженияСобытияОСНомерСтроки" id="42">
+									<DataPath>Объект.RegisterRecords.СобытияОС.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияСобытияОСНомерСтрокиКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ДвиженияСобытияОСНомерСтрокиРасширеннаяПодсказка" id="136"/>
+								</LabelField>
+								<InputField name="ДвиженияСобытияОСРегистратор" id="44">
+									<DataPath>Объект.RegisterRecords.СобытияОС.Recorder</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияСобытияОСРегистраторКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="ДвиженияСобытияОСРегистраторРасширеннаяПодсказка" id="137"/>
+								</InputField>
+								<InputField name="ДвиженияСобытияОСПериод" id="46">
+									<DataPath>Объект.RegisterRecords.СобытияОС.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияСобытияОСПериодКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ДвиженияСобытияОСПериодРасширеннаяПодсказка" id="138"/>
+								</InputField>
+								<InputField name="ДвиженияСобытияОСОсновныеСредства" id="48">
+									<DataPath>Объект.RegisterRecords.СобытияОС.ОсновноеСредство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияСобытияОСОсновныеСредстваКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ДвиженияСобытияОСОсновныеСредстваРасширеннаяПодсказка" id="139"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ЗначенияСвойствОбъектовОС" id="50">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значения свойств объектов ОС</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значения свойств объектов ОС</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ЗначенияСвойствОбъектовОСРасширеннаяПодсказка" id="140"/>
+					<ChildItems>
+						<Table name="ДвиженияЗначенияСвойствОбъектовОС" id="52">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСКонтекстноеМеню" id="53"/>
+							<AutoCommandBar name="ДвиженияЗначенияСвойствОбъектовОСКоманднаяПанель" id="54"/>
+							<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСРасширеннаяПодсказка" id="141"/>
+							<SearchStringAddition name="ДвиженияЗначенияСвойствОбъектовОССтрокаПоиска" id="142">
+								<AdditionSource>
+									<Item>ДвиженияЗначенияСвойствОбъектовОС</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОССтрокаПоискаКонтекстноеМеню" id="143"/>
+								<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОССтрокаПоискаРасширеннаяПодсказка" id="144"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияЗначенияСвойствОбъектовОССостояниеПросмотра" id="145">
+								<AdditionSource>
+									<Item>ДвиженияЗначенияСвойствОбъектовОС</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОССостояниеПросмотраКонтекстноеМеню" id="146"/>
+								<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОССостояниеПросмотраРасширеннаяПодсказка" id="147"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияЗначенияСвойствОбъектовОСУправлениеПоиском" id="148">
+								<AdditionSource>
+									<Item>ДвиженияЗначенияСвойствОбъектовОС</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСУправлениеПоискомКонтекстноеМеню" id="149"/>
+								<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСУправлениеПоискомРасширеннаяПодсказка" id="150"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДвиженияЗначенияСвойствОбъектовОСНомерСтроки" id="55">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСНомерСтрокиКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСНомерСтрокиРасширеннаяПодсказка" id="151"/>
+								</LabelField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОСРегистратор" id="57">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.Recorder</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСРегистраторКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСРегистраторРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОСПериод" id="59">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСПериодКонтекстноеМеню" id="60"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСПериодРасширеннаяПодсказка" id="153"/>
+								</InputField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОСОбъект" id="61">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.Объект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСОбъектКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСОбъектРасширеннаяПодсказка" id="154"/>
+								</InputField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОССвойство" id="63">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.Свойство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОССвойствоКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОССвойствоРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОСНомерХар" id="65">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.НомерХар</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСНомерХарКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСНомерХарРасширеннаяПодсказка" id="156"/>
+								</InputField>
+								<InputField name="ДвиженияЗначенияСвойствОбъектовОСЗначение" id="67">
+									<DataPath>Объект.RegisterRecords.ЗначенияСвойствОбъектовОС.Значение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияЗначенияСвойствОбъектовОСЗначениеКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ДвиженияЗначенияСвойствОбъектовОСЗначениеРасширеннаяПодсказка" id="157"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ОстаткиНаСкладах" id="51">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки на складах</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатки на складах</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОстаткиНаСкладахРасширеннаяПодсказка" id="158"/>
+					<ChildItems>
+						<Table name="ДвиженияОстаткиНаСкладах" id="69">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДвиженияОстаткиНаСкладахКонтекстноеМеню" id="70"/>
+							<AutoCommandBar name="ДвиженияОстаткиНаСкладахКоманднаяПанель" id="71"/>
+							<ExtendedTooltip name="ДвиженияОстаткиНаСкладахРасширеннаяПодсказка" id="159"/>
+							<SearchStringAddition name="ДвиженияОстаткиНаСкладахСтрокаПоиска" id="160">
+								<AdditionSource>
+									<Item>ДвиженияОстаткиНаСкладах</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОстаткиНаСкладахСтрокаПоискаКонтекстноеМеню" id="161"/>
+								<ExtendedTooltip name="ДвиженияОстаткиНаСкладахСтрокаПоискаРасширеннаяПодсказка" id="162"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДвиженияОстаткиНаСкладахСостояниеПросмотра" id="163">
+								<AdditionSource>
+									<Item>ДвиженияОстаткиНаСкладах</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОстаткиНаСкладахСостояниеПросмотраКонтекстноеМеню" id="164"/>
+								<ExtendedTooltip name="ДвиженияОстаткиНаСкладахСостояниеПросмотраРасширеннаяПодсказка" id="165"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДвиженияОстаткиНаСкладахУправлениеПоиском" id="166">
+								<AdditionSource>
+									<Item>ДвиженияОстаткиНаСкладах</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДвиженияОстаткиНаСкладахУправлениеПоискомКонтекстноеМеню" id="167"/>
+								<ExtendedTooltip name="ДвиженияОстаткиНаСкладахУправлениеПоискомРасширеннаяПодсказка" id="168"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДвиженияОстаткиНаСкладахНомерСтроки" id="72">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахНомерСтрокиКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахНомерСтрокиРасширеннаяПодсказка" id="169"/>
+								</LabelField>
+								<InputField name="ДвиженияОстаткиНаСкладахПериод" id="74">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.Period</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахПериодКонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахПериодРасширеннаяПодсказка" id="170"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахВидДвижения" id="76">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.RecordType</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахВидДвиженияКонтекстноеМеню" id="77"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахВидДвиженияРасширеннаяПодсказка" id="171"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахНоменклатура" id="78">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахНоменклатураКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахНоменклатураРасширеннаяПодсказка" id="172"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахХарактеристикиНоменклатуры" id="80">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.Характеристика</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахХарактеристикиНоменклатурыКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахХарактеристикиНоменклатурыРасширеннаяПодсказка" id="173"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахСклад" id="82">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахСкладКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахСкладРасширеннаяПодсказка" id="174"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахКодБухг" id="84">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.КодБухг</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахКодБухгКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахКодБухгРасширеннаяПодсказка" id="175"/>
+								</InputField>
+								<InputField name="ДвиженияОстаткиНаСкладахКоличество" id="86">
+									<DataPath>Объект.RegisterRecords.ОстаткиНаСкладах.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДвиженияОстаткиНаСкладахКоличествоКонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="ДвиженияОстаткиНаСкладахКоличествоРасширеннаяПодсказка" id="176"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПереносДанных</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

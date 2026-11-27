@@ -1,0 +1,599 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Состояние бюджета</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ReportFormType>Main</ReportFormType>
+	<AutoShowState>Auto</AutoShowState>
+	<ReportResultViewMode>Auto</ReportResultViewMode>
+	<ViewModeApplicationOnSetReportResult>Auto</ViewModeApplicationOnSetReportResult>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницыОтчета" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы отчета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы отчета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыОтчетаExtendedTooltip" id="106"/>
+			<ChildItems>
+				<Page name="ГруппаСтраницаОтчета" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница отчета</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница нет данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаОтчетаExtendedTooltip" id="107"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПериодНастройки" id="57">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Период, настройки</v8:content>
+								</v8:item>
+							</Title>
+							<HorizontalStretch>true</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПериодНастройкиExtendedTooltip" id="108"/>
+							<ChildItems>
+								<LabelField name="ТекстИтога" id="104">
+									<DataPath>ТекстИтога</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<HorizontalStretch>true</HorizontalStretch>
+									<ContextMenu name="ТекстИтогаКонтекстноеМеню" id="105"/>
+									<ExtendedTooltip name="ТекстИтогаExtendedTooltip" id="109"/>
+								</LabelField>
+								<LabelDecoration name="НадписьНастройки" id="60">
+									<Width>10</Width>
+									<VerticalStretch>false</VerticalStretch>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="НадписьНастройкиКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="НадписьНастройкиExtendedTooltip" id="110"/>
+									<Events>
+										<Event name="Click">НадписьНастройкиНажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<ChartField name="Диаграмма" id="58">
+							<DataPath>Диаграмма</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ДиаграммаКонтекстноеМеню" id="59"/>
+							<ExtendedTooltip name="ДиаграммаExtendedTooltip" id="111"/>
+							<Events>
+								<Event name="DetailProcessing">ДиаграммаОбработкаРасшифровки</Event>
+							</Events>
+						</ChartField>
+						<UsualGroup name="ГруппаЛегенды" id="64">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Легенда</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа колонка настроек и легенды</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЛегендыExtendedTooltip" id="112"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаОписаниеЛегенды2" id="73">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа описание легенды1</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОписаниеЛегенды2ExtendedTooltip" id="113"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаЛегенды2" id="74">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа легенды1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЛегенды2ExtendedTooltip" id="114"/>
+											<ChildItems>
+												<LabelDecoration name="ЦветЛегенды2" id="75">
+													<Width>1</Width>
+													<Height>1</Height>
+													<HorizontalStretch>false</HorizontalStretch>
+													<TextColor>web:Goldenrod</TextColor>
+													<Font ref="sys:DefaultGUIFont" faceName="Arial" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>█</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ЦветЛегенды2КонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="ЦветЛегенды2ExtendedTooltip" id="115"/>
+												</LabelDecoration>
+												<LabelDecoration name="ПодписьЛегенды2" id="77">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Сумма бюджета:</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПодписьЛегенды2КонтекстноеМеню" id="78"/>
+													<ExtendedTooltip name="ПодписьЛегенды2ExtendedTooltip" id="116"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<LabelField name="ВсегоНакоплено" id="79">
+											<DataPath>ВсегоБюджет</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ВсегоНакопленоКонтекстноеМеню" id="80"/>
+											<ExtendedTooltip name="ВсегоНакопленоExtendedTooltip" id="117"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОписаниеЛегенды1" id="65">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа описание легенды1</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОписаниеЛегенды1ExtendedTooltip" id="118"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаЛегенды1" id="66">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа легенды1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЛегенды1ExtendedTooltip" id="119"/>
+											<ChildItems>
+												<LabelDecoration name="ЦветЛегенды1" id="67">
+													<Width>1</Width>
+													<Height>1</Height>
+													<HorizontalStretch>false</HorizontalStretch>
+													<TextColor>web:BurlyWood</TextColor>
+													<Font ref="sys:DefaultGUIFont" faceName="Arial" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>█</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ЦветЛегенды1КонтекстноеМеню" id="68"/>
+													<ExtendedTooltip name="ЦветЛегенды1ExtendedTooltip" id="120"/>
+												</LabelDecoration>
+												<LabelDecoration name="ПодписьЛегенды1" id="69">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Потрачено:</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПодписьЛегенды1КонтекстноеМеню" id="70"/>
+													<ExtendedTooltip name="ПодписьЛегенды1ExtendedTooltip" id="121"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<LabelField name="ВсегоПотрачено" id="71">
+											<DataPath>ВсегоПотрачено</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ВсегоПотраченоКонтекстноеМеню" id="72"/>
+											<ExtendedTooltip name="ВсегоПотраченоExtendedTooltip" id="122"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОписаниеЛегенды3" id="81">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа описание легенды1</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОписаниеЛегенды3ExtendedTooltip" id="123"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаЛегенды3" id="82">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа легенды1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЛегенды3ExtendedTooltip" id="124"/>
+											<ChildItems>
+												<LabelDecoration name="ЦветЛегенды3" id="83">
+													<Width>1</Width>
+													<Height>1</Height>
+													<HorizontalStretch>false</HorizontalStretch>
+													<TextColor>web:LightGoldenRod</TextColor>
+													<Font ref="sys:DefaultGUIFont" faceName="Arial" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>█</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ЦветЛегенды3КонтекстноеМеню" id="84"/>
+													<ExtendedTooltip name="ЦветЛегенды3ExtendedTooltip" id="125"/>
+												</LabelDecoration>
+												<LabelDecoration name="ПодписьЛегенды3" id="85">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Осталось потратить:</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПодписьЛегенды3КонтекстноеМеню" id="86"/>
+													<ExtendedTooltip name="ПодписьЛегенды3ExtendedTooltip" id="126"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<LabelField name="ВсегоОсталосьНакопить" id="87">
+											<DataPath>ВсегоОсталось</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ВсегоОсталосьНакопитьКонтекстноеМеню" id="88"/>
+											<ExtendedTooltip name="ВсегоОсталосьНакопитьExtendedTooltip" id="127"/>
+										</LabelField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНетДанных" id="46">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница нет данных</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница нет данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНетДанныхExtendedTooltip" id="128"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЦитаты" id="47">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Цитата</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа колонка легенды</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЦитатыExtendedTooltip" id="129"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияТекстЦитаты" id="48">
+									<Visible>false</Visible>
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Деньгами надо управлять, а не служить им.</v8:content>
+										</v8:item>
+									</Title>
+									<VerticalAlign>Bottom</VerticalAlign>
+									<ContextMenu name="ДекорацияТекстЦитатыКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ДекорацияТекстЦитатыExtendedTooltip" id="130"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияАвтор" id="50">
+									<Visible>false</Visible>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Font ref="sys:DefaultGUIFont" height="8" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Луций Анней Сенека
+римский философ, поэт и государственный деятель</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Right</HorizontalAlign>
+									<ContextMenu name="ДекорацияАвторКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ДекорацияАвторExtendedTooltip" id="131"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияНетРасходов2" id="52">
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>true</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Запишите свои финансовые цели, задумки и просто мечты, на которые нужны деньги. 
+Спланируйте шаги по их осуществлению и начинайте путь к исполнению своих желаний!</v8:content>
+										</v8:item>
+									</Title>
+									<VerticalAlign>Top</VerticalAlign>
+									<ContextMenu name="ДекорацияНетРасходов2КонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ДекорацияНетРасходов2ExtendedTooltip" id="132"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<LabelDecoration name="ДекорацияНетДанныхперейтиКУчету" id="54">
+							<HorizontalStretch>true</HorizontalStretch>
+							<Font ref="sys:DefaultGUIFont" kind="WindowsFont"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Открыть форму "Накопления"</v8:content>
+								</v8:item>
+							</Title>
+							<Hyperlink>true</Hyperlink>
+							<ContextMenu name="ДекорацияНетДанныхперейтиКУчетуКонтекстноеМеню" id="55"/>
+							<ExtendedTooltip name="ДекорацияНетДанныхперейтиКУчетуExtendedTooltip" id="133"/>
+							<Events>
+								<Event name="Click">ДекорацияНетДанныхПерейтиКУчетуНажатие</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Отчет" id="1">
+			<Type>
+				<v8:Type>cfg:ReportObject.ОтчетБюджет</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ВалютаУчета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта учета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВалютаОтчета" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта отчета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Диаграмма" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсегоПотрачено" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего потрачено</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсегоБюджет" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего бюджет</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсегоОсталось" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего осталось</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокСкрываемыхСтатей" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список скрываемых статей</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Save>
+				<Field>СписокСкрываемыхСтатей</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СписокСтатейДляПоказа" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список статей для показа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="СтатьяБюджета" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья бюджета</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтатьиБюджета</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Показывать" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показывать в индикаторе</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВидДиаграммы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>ВидДиаграммы</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТекстИтога" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст итога</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоПроценты" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только проценты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ТолькоПроценты</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+</Form>

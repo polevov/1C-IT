@@ -1,0 +1,441 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбщаяКомандаДвиженияОбъектаПоСкладу" id="42">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>CommonCommand.ДвиженияОбъектаПоСкладу</CommandName>
+				<DataPath>Объект.Ref</DataPath>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Приход, Расход</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаОбщаяКомандаДвиженияОбъектаПоСкладуРасширеннаяПодсказка" id="48"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="NewWriteProcessing">ОбработкаЗаписиНового</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<LabelField name="Владелец" id="36">
+			<DataPath>Объект.Owner</DataPath>
+			<TitleLocation>None</TitleLocation>
+			<Hiperlink>true</Hiperlink>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="37"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="49"/>
+		</LabelField>
+		<InputField name="ВладелецПоле" id="39">
+			<DataPath>Объект.Owner</DataPath>
+			<Visible>false</Visible>
+			<UserVisible>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администрирование">true</xr:Value>
+				<xr:Value name="Role.БазовыеПрава">true</xr:Value>
+				<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">true</xr:Value>
+				<xr:Value name="Role.ВыполнениеСинхронизацииДанных">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеЗаданий">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОпросов">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеПользователей">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеСтранМира">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">true</xr:Value>
+				<xr:Value name="Role.ЗапускAutomation">true</xr:Value>
+				<xr:Value name="Role.ЗапускВебКлиента">true</xr:Value>
+				<xr:Value name="Role.ЗапускВнешнегоСоединения">true</xr:Value>
+				<xr:Value name="Role.ЗапускТолстогоКлиента">true</xr:Value>
+				<xr:Value name="Role.ЗапускТонкогоКлиента">true</xr:Value>
+				<xr:Value name="Role.ИзменениеВыполнениеЗадач">true</xr:Value>
+				<xr:Value name="Role.ИзменениеДополнительныхСведений">true</xr:Value>
+				<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">true</xr:Value>
+				<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">true</xr:Value>
+				<xr:Value name="Role.ИзменениеТекущегоПользователя">true</xr:Value>
+				<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">true</xr:Value>
+				<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеВариантовОтчетов">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеЗаметок">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеИнформационногоЦентра">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеНапоминаний">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">true</xr:Value>
+				<xr:Value name="Role.ИспользованиеЭП">true</xr:Value>
+				<xr:Value name="Role.НастройкаИОценкаПроизводительности">true</xr:Value>
+				<xr:Value name="Role.НастройкаСинхронизацииДанных">true</xr:Value>
+				<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">true</xr:Value>
+				<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">true</xr:Value>
+				<xr:Value name="Role.ПросмотрЖурналаРегистрации">true</xr:Value>
+				<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">true</xr:Value>
+				<xr:Value name="Role.РаботаСПапкамиФайлов">true</xr:Value>
+				<xr:Value name="Role.РедактированиеРеквизитовОбъектов">true</xr:Value>
+				<xr:Value name="Role.РежимВсеФункции">true</xr:Value>
+				<xr:Value name="Role.СохранениеДанныхПользователя">true</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">true</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">true</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступОбменСообщениями">true</xr:Value>
+				<xr:Value name="Role.ЧтениеБазовойНСИ">true</xr:Value>
+				<xr:Value name="Role.ЧтениеВерсийОбъектов">true</xr:Value>
+				<xr:Value name="Role.ЧтениеВнешнихПользователей">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДополнительныхСведений">true</xr:Value>
+				<xr:Value name="Role.ЧтениеЗаданий">true</xr:Value>
+				<xr:Value name="Role.ЧтениеЗадач">true</xr:Value>
+				<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">true</xr:Value>
+				<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">true</xr:Value>
+				<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">true</xr:Value>
+				<xr:Value name="Role.ЧтениеФизическихЛиц">true</xr:Value>
+				<xr:Value name="Role.ПользовательСБазовымиПравами">true</xr:Value>
+				<xr:Value name="Role.Закупки">true</xr:Value>
+				<xr:Value name="Role.ПравоСписанияСоСклада">true</xr:Value>
+				<xr:Value name="Role.Бюджет">true</xr:Value>
+				<xr:Value name="Role.ОтчетностьВБухгалтерию">true</xr:Value>
+			</UserVisible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип техники</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ВладелецПолеКонтекстноеМеню" id="40"/>
+			<ExtendedTooltip name="ВладелецПолеРасширеннаяПодсказка" id="50"/>
+			<Events>
+				<Event name="OnChange">ВладелецПолеПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаНаименование" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="52"/>
+					<ChildItems>
+						<InputField name="Наименование" id="3">
+							<DataPath>Объект.Description</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ChoiceListButton>true</ChoiceListButton>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="53"/>
+							<Events>
+								<Event name="StartChoice">НаименованиеНачалоВыбора</Event>
+								<Event name="StartListChoice">НаименованиеНачалоВыбораИзСписка</Event>
+							</Events>
+						</InputField>
+						<Button name="ЗаполнитьРабочееНаименованиеПоШаблону" id="34">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ЗаполнитьРабочееНаименованиеПоШаблону</CommandName>
+							<ExtendedTooltip name="ЗаполнитьРабочееНаименованиеПоШаблонуРасширеннаяПодсказка" id="54"/>
+						</Button>
+						<InputField name="Код" id="1">
+							<DataPath>Объект.Code</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="КодРасширеннаяПодсказка" id="55"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="НаименованиеДляБухгалтерии" id="28">
+					<DataPath>Объект.НаименованиеДляБухгалтерии</DataPath>
+					<ContextMenu name="НаименованиеДляБухгалтерииКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="НаименованиеДляБухгалтерииРасширеннаяПодсказка" id="56"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="СвойстваИЗначения" id="6">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>ХарактеристикиНоменклатуры.СвойстваИЗначения</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СвойстваИЗначенияКонтекстноеМеню" id="7">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="СвойстваИЗначенияКонтекстноеМенюСкопировать" id="43">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СвойстваИЗначения.StandardCommand.Copy</CommandName>
+						<ExtendedTooltip name="СвойстваИЗначенияКонтекстноеМенюСкопироватьРасширеннаяПодсказка" id="57"/>
+					</Button>
+					<Button name="СвойстваИЗначенияКонтекстноеМенюВывестиСписок" id="44">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СвойстваИЗначения.StandardCommand.OutputList</CommandName>
+						<ExtendedTooltip name="СвойстваИЗначенияКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="58"/>
+					</Button>
+					<Button name="СвойстваИЗначенияКонтекстноеМенюКопироватьВБуферОбмена" id="45">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СвойстваИЗначения.StandardCommand.CopyToClipboard</CommandName>
+						<ExtendedTooltip name="СвойстваИЗначенияКонтекстноеМенюКопироватьВБуферОбменаРасширеннаяПодсказка" id="59"/>
+					</Button>
+					<Button name="СвойстваИЗначенияКонтекстноеМенюСортироватьСписокПоВозрастанию" id="46">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СвойстваИЗначения.StandardCommand.SortListAsc</CommandName>
+						<ExtendedTooltip name="СвойстваИЗначенияКонтекстноеМенюСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="60"/>
+					</Button>
+					<Button name="СвойстваИЗначенияКонтекстноеМенюСортироватьСписокПоУбыванию" id="47">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СвойстваИЗначения.StandardCommand.SortListDesc</CommandName>
+						<ExtendedTooltip name="СвойстваИЗначенияКонтекстноеМенюСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="61"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СвойстваИЗначенияКоманднаяПанель" id="8">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СвойстваИЗначенияРасширеннаяПодсказка" id="62"/>
+			<SearchStringAddition name="СвойстваИЗначенияСтрокаПоиска" id="63">
+				<AdditionSource>
+					<Item>СвойстваИЗначения</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвойстваИЗначенияСтрокаПоискаКонтекстноеМеню" id="64"/>
+				<ExtendedTooltip name="СвойстваИЗначенияСтрокаПоискаРасширеннаяПодсказка" id="65"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СвойстваИЗначенияСостояниеПросмотра" id="66">
+				<AdditionSource>
+					<Item>СвойстваИЗначения</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвойстваИЗначенияСостояниеПросмотраКонтекстноеМеню" id="67"/>
+				<ExtendedTooltip name="СвойстваИЗначенияСостояниеПросмотраРасширеннаяПодсказка" id="68"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СвойстваИЗначенияУправлениеПоиском" id="69">
+				<AdditionSource>
+					<Item>СвойстваИЗначения</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СвойстваИЗначенияУправлениеПоискомКонтекстноеМеню" id="70"/>
+				<ExtendedTooltip name="СвойстваИЗначенияУправлениеПоискомРасширеннаяПодсказка" id="71"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="BeforeAddRow">СвойстваИЗначенияПередНачаломДобавления</Event>
+				<Event name="BeforeDeleteRow">СвойстваИЗначенияПередУдалением</Event>
+				<Event name="OnActivateField">СвойстваИЗначенияПриАктивизацииПоля</Event>
+				<Event name="OnStartEdit">СвойстваИЗначенияПриНачалеРедактирования</Event>
+				<Event name="OnActivateCell">СвойстваИЗначенияПриАктивизацииЯчейки</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="СвойстваИЗначенияСвойство" id="13">
+					<DataPath>ХарактеристикиНоменклатуры.СвойстваИЗначения.Свойство</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвойстваИЗначенияСвойствоКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СвойстваИЗначенияСвойствоРасширеннаяПодсказка" id="72"/>
+					<Events>
+						<Event name="OnChange">СвойстваИЗначенияСвойствоПриИзменении</Event>
+						<Event name="StartChoice">СвойстваИЗначенияСвойствоНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="СвойстваИЗначенияНомерХар" id="31">
+					<DataPath>ХарактеристикиНоменклатуры.СвойстваИЗначения.НомерХар</DataPath>
+					<ContextMenu name="СвойстваИЗначенияНомерХарКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="СвойстваИЗначенияНомерХарРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="СвойстваИЗначенияЗначение" id="15">
+					<DataPath>ХарактеристикиНоменклатуры.СвойстваИЗначения.Значение</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceParameterLinks>
+						<xr:Link>
+							<xr:Name>Отбор.Владелец</xr:Name>
+							<xr:DataPath xsi:type="xs:string">Items.СвойстваИЗначения.CurrentData.Свойство</xr:DataPath>
+							<xr:ValueChange>Clear</xr:ValueChange>
+						</xr:Link>
+					</ChoiceParameterLinks>
+					<ContextMenu name="СвойстваИЗначенияЗначениеКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="СвойстваИЗначенияЗначениеРасширеннаяПодсказка" id="74"/>
+					<Events>
+						<Event name="OnChange">СвойстваИЗначенияЗначениеПриИзменении</Event>
+						<Event name="Clearing">СвойстваИЗначенияЗначениеОчистка</Event>
+					</Events>
+				</InputField>
+				<InputField name="СвойстваИЗначенияНоменклатура" id="17">
+					<DataPath>ХарактеристикиНоменклатуры.СвойстваИЗначения.Номенклатура</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвойстваИЗначенияНоменклатураКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="СвойстваИЗначенияНоменклатураРасширеннаяПодсказка" id="75"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ХарактеристикиНоменклатуры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ХарактеристикиНоменклатуры" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характеристики номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЗначенияСвойств</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АналогичныеХарактеристики" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аналогичные характеристики</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Характеристика" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Характеристика</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="НовоеСвойство" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новое свойство</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesObject.ХарактеристикиТехники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ШаблонРабочегоНаименования" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шаблон рабочего наименования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьРабочееНаименованиеПоШаблону" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить рабочее наименование по шаблону</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗаполнитьПоШаблону</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗаполнитьРабочееНаименованиеПоШаблону</Action>
+			<Representation>Picture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>Catalog.ХарактеристикиНоменклатуры.Command.ОткрытьВладельца</Command>
+				<Type>Added</Type>
+				<Attribute>Объект.Owner</Attribute>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+		<CommandBar>
+			<Item>
+				<Command>CommonCommand.СоздатьСписание</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.ПоказатьФормуОбъекта</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

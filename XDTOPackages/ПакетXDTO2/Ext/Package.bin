@@ -1,0 +1,10 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://trubprom.com/1C/location">
+	<import namespace="http://v8.1c.ru/8.1/data/enterprise/current-config"/>
+	<objectType name="locationRow" mixed="false">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="OsnovSredstvo" type="d3p1:CatalogObject.ОсновныеСредства"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Metso" type="d3p1:CatalogObject.МестаЭксплуатации"/>
+	</objectType>
+	<objectType name="locationlist">
+		<property xmlns:d3p1="http://trubprom.com/1C/location" name="Row" type="d3p1:locationRow" lowerBound="0" upperBound="-1"/>
+	</objectType>
+</package>

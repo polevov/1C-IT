@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ReportFormType>Main</ReportFormType>
+	<AutoShowState>Auto</AutoShowState>
+	<ReportResultViewMode>Auto</ReportResultViewMode>
+	<ViewModeApplicationOnSetReportResult>Auto</ViewModeApplicationOnSetReportResult>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Button name="ВыполнитьСинхронизацию" id="1">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ВыполнитьСинхронизацию</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить уволенных</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ВыполнитьСинхронизациюРасширеннаяПодсказка" id="2"/>
+		</Button>
+		<Table name="Уволенные" id="3">
+			<ReadOnly>true</ReadOnly>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Уволенные</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="УволенныеКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="УволенныеКоманднаяПанель" id="5"/>
+			<ExtendedTooltip name="УволенныеРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="УволенныеСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Уволенные</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="УволенныеСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="УволенныеСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="УволенныеСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Уволенные</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="УволенныеСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="УволенныеСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="УволенныеУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Уволенные</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="УволенныеУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="УволенныеУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="УволенныеНомерСтроки" id="16">
+					<DataPath>Объект.Уволенные.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="УволенныеНомерСтрокиКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="УволенныеНомерСтрокиРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<InputField name="УволенныеСотрудник" id="19">
+					<DataPath>Объект.Уволенные.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УволенныеСотрудникКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="УволенныеСотрудникРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="УволенныеТабНом" id="22">
+					<DataPath>Объект.Уволенные.ТабНом</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УволенныеТабНомКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="УволенныеТабНомРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="УволенныеIP" id="25">
+					<DataPath>Объект.Уволенные.IP</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УволенныеIPКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="УволенныеIPРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="УволенныеLogin" id="28">
+					<DataPath>Объект.Уволенные.Login</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УволенныеLoginКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="УволенныеLoginРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="УволенныеПочта" id="31">
+					<DataPath>Объект.Уволенные.Почта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="УволенныеПочтаКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="УволенныеПочтаРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<CheckBoxField name="УволенныеИнтернет" id="34">
+					<DataPath>Объект.Уволенные.Интернет</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="УволенныеИнтернетКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="УволенныеИнтернетРасширеннаяПодсказка" id="36"/>
+				</CheckBoxField>
+				<CheckBoxField name="УволенныеДокументооборот" id="37">
+					<DataPath>Объект.Уволенные.Документооборот</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="УволенныеДокументооборотКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="УволенныеДокументооборотРасширеннаяПодсказка" id="39"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ReportObject.СинхрУволенных</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыполнитьСинхронизацию" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить синхронизацию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить синхронизацию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьСинхронизацию</Action>
+		</Command>
+	</Commands>
+</Form>

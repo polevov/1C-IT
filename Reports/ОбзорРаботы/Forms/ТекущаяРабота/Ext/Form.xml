@@ -1,0 +1,692 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Работы</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ReportFormType>Main</ReportFormType>
+	<AutoShowState>Auto</AutoShowState>
+	<ReportResultViewMode>Auto</ReportResultViewMode>
+	<ViewModeApplicationOnSetReportResult>Auto</ViewModeApplicationOnSetReportResult>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКолонкаНастроекИЛегенды" id="185">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа: настройки и легенда</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа колонка настроек и легенды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКолонкаНастроекИЛегендыРасширеннаяПодсказка" id="192"/>
+			<ChildItems>
+				<LabelField name="Заголовок" id="187">
+					<DataPath>ЗаголовокОтчет</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<HorizontalAlign>Left</HorizontalAlign>
+					<VerticalAlign>Top</VerticalAlign>
+					<Width>15</Width>
+					<VerticalStretch>false</VerticalStretch>
+					<TextColor>web:RoyalBlue</TextColor>
+					<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<ContextMenu name="ЗаголовокКонтекстноеМеню" id="188"/>
+					<ExtendedTooltip name="ЗаголовокРасширеннаяПодсказка" id="193"/>
+				</LabelField>
+				<LabelDecoration name="НадписьНастройки" id="190">
+					<Width>10</Width>
+					<VerticalStretch>false</VerticalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="НадписьНастройкиКонтекстноеМеню" id="191"/>
+					<ExtendedTooltip name="НадписьНастройкиРасширеннаяПодсказка" id="194"/>
+					<Events>
+						<Event name="Click">НадписьНастройкиНажатие</Event>
+					</Events>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницыОтчета" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы отчета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы отчета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыОтчетаРасширеннаяПодсказка" id="195"/>
+			<ChildItems>
+				<Page name="ГруппаСтраницаОтчета" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница отчета</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница нет данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаОтчетаРасширеннаяПодсказка" id="196"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРазделРемонты" id="60">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ремонты:</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="14" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа раздел ремонты</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаРазделРемонтыРасширеннаяПодсказка" id="197"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаРемонтыВыполнено" id="65">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ремонты выполнено</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ремонты выполнено</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаРемонтыВыполненоРасширеннаяПодсказка" id="198"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияРемонтыВыполнено" id="61">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ремонты выполнено</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<Picture>
+												<xr:Ref>CommonPicture.Выполнено</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияРемонтыВыполненоКонтекстноеМеню" id="62"/>
+											<ExtendedTooltip name="ДекорацияРемонтыВыполненоРасширеннаяПодсказка" id="199"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВыполнено</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаЗаказыКОплате" id="63">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выполено</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаЗаказыКОплатеКонтекстноеМеню" id="64"/>
+											<ExtendedTooltip name="НазваниеРазделаЗаказыКОплатеРасширеннаяПодсказка" id="200"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВыполнено</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоРемонтыВыполнено" id="66">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>-999 999 999,00 руб.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоРемонтыВыполненоКонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="КоличествоРемонтыВыполненоРасширеннаяПодсказка" id="201"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВыполнено</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаРемонтыВРаботе" id="101">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ремонты в работе</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа остаток имущество</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаРемонтыВРаботеРасширеннаяПодсказка" id="202"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияРемонтыВРаботе" id="102">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ремонты. В работе</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<Picture>
+												<xr:Ref>CommonPicture.ПесочныеЧасы</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияРемонтыВРаботеКонтекстноеМеню" id="103"/>
+											<ExtendedTooltip name="ДекорацияРемонтыВРаботеРасширеннаяПодсказка" id="203"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВРаботе</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаРемонтыВРаботе" id="104">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В работе</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаРемонтыВРаботеКонтекстноеМеню" id="105"/>
+											<ExtendedTooltip name="НазваниеРазделаРемонтыВРаботеРасширеннаяПодсказка" id="204"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВРаботе</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоРемонтыВРаботе" id="106">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<TextColor>#000000</TextColor>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>-999 999 999,00 руб.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоРемонтыВРаботеКонтекстноеМеню" id="107"/>
+											<ExtendedTooltip name="КоличествоРемонтыВРаботеРасширеннаяПодсказка" id="205"/>
+											<Events>
+												<Event name="Click">ДекорацияРемонтыВРаботе</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРазделУчетаЗаявки" id="76">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Работа по заявкам:</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="14" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа раздел учета деньги</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаРазделУчетаЗаявкиРасширеннаяПодсказка" id="206"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗаявкиВыполенные" id="77">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заявки выполненные</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа остаток имущество</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗаявкиВыполенныеРасширеннаяПодсказка" id="207"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЗаявкиВыполненные" id="78">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выполнено</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<Picture>
+												<xr:Ref>CommonPicture.Выполнено</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияЗаявкиВыполненныеКонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ДекорацияЗаявкиВыполненныеРасширеннаяПодсказка" id="208"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВыполненные</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаЗаявкиВыполенные" id="80">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выполнено</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаЗаявкиВыполенныеКонтекстноеМеню" id="81"/>
+											<ExtendedTooltip name="НазваниеРазделаЗаявкиВыполенныеРасширеннаяПодсказка" id="209"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВыполненные</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоЗаявкиВыполнено" id="82">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>-999 999 999,00 руб.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоЗаявкиВыполненоКонтекстноеМеню" id="83"/>
+											<ExtendedTooltip name="КоличествоЗаявкиВыполненоРасширеннаяПодсказка" id="210"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВыполненные</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаЗаявкиВРаботе" id="93">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заявки в работе</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа остаток имущество</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗаявкиВРаботеРасширеннаяПодсказка" id="211"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияЗаявкиВРаботе" id="94">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Финансовое состояние: картинка</v8:content>
+												</v8:item>
+											</Title>
+											<PictureSize>AutoSize</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.ПесочныеЧасы</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияЗаявкиВРаботеКонтекстноеМеню" id="95"/>
+											<ExtendedTooltip name="ДекорацияЗаявкиВРаботеРасширеннаяПодсказка" id="212"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВРаботе</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаЗаявкиВРаботе" id="96">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В работе</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаЗаявкиВРаботеКонтекстноеМеню" id="97"/>
+											<ExtendedTooltip name="НазваниеРазделаЗаявкиВРаботеРасширеннаяПодсказка" id="213"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВРаботе</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоЗаявкиВРаботе" id="98">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>-999 999 999,00 руб.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоЗаявкиВРаботеКонтекстноеМеню" id="99"/>
+											<ExtendedTooltip name="КоличествоЗаявкиВРаботеРасширеннаяПодсказка" id="214"/>
+											<Events>
+												<Event name="Click">ДекорацияЗаявкиВРаботе</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРазделаМодернизацияТехники" id="92">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Модернизация техники</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="14" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа раздел учета деньги</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаРазделаМодернизацияТехникиРасширеннаяПодсказка" id="215"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗакупка" id="163">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Закупка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа остаток имущество</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗакупкаРасширеннаяПодсказка" id="216"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияПокупкаТехники" id="165">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Покупка техники</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<Picture>
+												<xr:Ref>CommonPicture.НовыйЗел</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияПокупкаТехникиКонтекстноеМеню" id="166"/>
+											<ExtendedTooltip name="ДекорацияПокупкаТехникиРасширеннаяПодсказка" id="217"/>
+											<Events>
+												<Event name="Click">ДекорацияПокупкаТехникиНажатие</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаПокупкаТехники" id="168">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Новая техника</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаПокупкаТехникиКонтекстноеМеню" id="169"/>
+											<ExtendedTooltip name="НазваниеРазделаПокупкаТехникиРасширеннаяПодсказка" id="218"/>
+											<Events>
+												<Event name="Click">ДекорацияПокупкаТехникиНажатие</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоКупленоТехники" id="171">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>-999 999 999,00 руб.</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоКупленоТехникиКонтекстноеМеню" id="172"/>
+											<ExtendedTooltip name="КоличествоКупленоТехникиРасширеннаяПодсказка" id="219"/>
+											<Events>
+												<Event name="Click">ДекорацияВыданныеЗаймыНажатие</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПеремешенияТехники" id="174">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Перемешения техники</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа остаток имущество</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПеремешенияТехникиРасширеннаяПодсказка" id="220"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияПеремещенияТехники" id="176">
+											<Width>5</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Перемешения техники</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<PictureSize>AutoSize</PictureSize>
+											<Picture>
+												<xr:Ref>CommonPicture.Стрелки</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияПеремещенияТехникиКонтекстноеМеню" id="177"/>
+											<ExtendedTooltip name="ДекорацияПеремещенияТехникиРасширеннаяПодсказка" id="221"/>
+											<Events>
+												<Event name="Click">ДекорацияПеремещенияТехникиНажатие</Event>
+											</Events>
+										</PictureDecoration>
+										<LabelDecoration name="НазваниеРазделаПеремещениеТехники" id="179">
+											<Width>22</Width>
+											<Height>2</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Перемещение техники</v8:content>
+												</v8:item>
+											</Title>
+											<Hyperlink>true</Hyperlink>
+											<ContextMenu name="НазваниеРазделаПеремещениеТехникиКонтекстноеМеню" id="180"/>
+											<ExtendedTooltip name="НазваниеРазделаПеремещениеТехникиРасширеннаяПодсказка" id="222"/>
+											<Events>
+												<Event name="Click">ДекорацияПеремещенияТехникиНажатие</Event>
+											</Events>
+										</LabelDecoration>
+										<LabelDecoration name="КоличествоПеремещениеТехники" id="182">
+											<Width>16</Width>
+											<Height>2</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<HorizontalAlign>Right</HorizontalAlign>
+											<VerticalAlign>Center</VerticalAlign>
+											<ContextMenu name="КоличествоПеремещениеТехникиКонтекстноеМеню" id="183"/>
+											<ExtendedTooltip name="КоличествоПеремещениеТехникиРасширеннаяПодсказка" id="223"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Отчет" id="1">
+			<Type>
+				<v8:Type>cfg:ReportObject.СостояниеЗакупок</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Период" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодСтрокой" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>80</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокОтчет" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок отчет</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,693 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаФильтр" id="75">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаФильтрРасширеннаяПодсказка" id="146"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаОтбор" id="79">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отбор</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа отбор</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОтборРасширеннаяПодсказка" id="147"/>
+					<ChildItems>
+						<InputField name="Период" id="139">
+							<DataPath>Период</DataPath>
+							<ContextMenu name="ПериодКонтекстноеМеню" id="140"/>
+							<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="148"/>
+							<Events>
+								<Event name="StartChoice">ПериодНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ФильтрКонтрагент" id="90">
+							<DataPath>ФильтрКонтрагент</DataPath>
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Контрагент</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ФильтрКонтрагентКонтекстноеМеню" id="91"/>
+							<ExtendedTooltip name="ФильтрКонтрагентРасширеннаяПодсказка" id="149"/>
+							<Events>
+								<Event name="OnChange">ФильтрКонтрагентПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ФильтрСтатус" id="142">
+							<DataPath>ФильтрСтатус</DataPath>
+							<ContextMenu name="ФильтрСтатусКонтекстноеМеню" id="143"/>
+							<ExtendedTooltip name="ФильтрСтатусРасширеннаяПодсказка" id="150"/>
+							<Events>
+								<Event name="OnChange">ФильтрСтатусПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПользовательскиеНастройки" id="145">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользовательских настроек</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пользовательские настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<VerticalStretch>false</VerticalStretch>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПользовательскиеНастройкиРасширеннаяПодсказка" id="151"/>
+				</UsualGroup>
+				<UsualGroup name="ГруппаГруппировка" id="95">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа группировка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа группировка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаГруппировкаРасширеннаяПодсказка" id="152"/>
+					<ChildItems>
+						<LabelDecoration name="Группировка" id="97">
+							<TextColor>#800080</TextColor>
+							<Font ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группировать по:</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ГруппировкаКонтекстноеМеню" id="98"/>
+							<ExtendedTooltip name="ГруппировкаРасширеннаяПодсказка" id="153"/>
+						</LabelDecoration>
+						<CommandBar name="Группа2" id="100">
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="154"/>
+							<ChildItems>
+								<Button name="ИспользоватьГруппуСтатус" id="102">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ИспользоватьГруппуСтатус</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статус</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ИспользоватьГруппуСтатусРасширеннаяПодсказка" id="155"/>
+								</Button>
+								<Button name="ИспользоватьГруппуКонтрагент" id="104">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ИспользоватьГруппуКонтрагент</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагент</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ИспользоватьГруппуКонтрагентРасширеннаяПодсказка" id="156"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<CommandBar name="ГруппаКоманды" id="106">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<CommandSource>Item.Список</CommandSource>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="157"/>
+			<ChildItems>
+				<Button name="СписокСоздать" id="120">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.Create</CommandName>
+					<ExtendedTooltip name="СписокСоздатьРасширеннаяПодсказка" id="158"/>
+				</Button>
+				<Button name="СписокСкопировать" id="122">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.Copy</CommandName>
+					<ExtendedTooltip name="СписокСкопироватьРасширеннаяПодсказка" id="159"/>
+				</Button>
+				<Button name="СписокИзменить" id="124">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.Change</CommandName>
+					<ExtendedTooltip name="СписокИзменитьРасширеннаяПодсказка" id="160"/>
+				</Button>
+				<Button name="СписокУстановитьПометкуУдаления" id="126">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.SetDeletionMark</CommandName>
+					<ExtendedTooltip name="СписокУстановитьПометкуУдаленияРасширеннаяПодсказка" id="161"/>
+				</Button>
+				<Button name="СписокНайти" id="128">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.Find</CommandName>
+					<ExtendedTooltip name="СписокНайтиРасширеннаяПодсказка" id="162"/>
+				</Button>
+				<Button name="СписокОтменитьПоиск" id="130">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Item.Список.StandardCommand.CancelSearch</CommandName>
+					<ExtendedTooltip name="СписокОтменитьПоискРасширеннаяПодсказка" id="163"/>
+				</Button>
+				<Button name="ФормаПоказыватьНоменклатуру" id="47">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.ПоказыватьНоменклатуру</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.FixTable</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подробно</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ФормаПоказыватьНоменклатуруРасширеннаяПодсказка" id="164"/>
+				</Button>
+				<Popup name="СписокСоздатьНаОсновании" id="132">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать на основании</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список создать на основании</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СписокСоздатьНаОснованииРасширеннаяПодсказка" id="165"/>
+					<ChildItems>
+						<Button name="СписокДокументПриходТехникиСоздатьНаОсновании" id="134">
+							<Type>CommandBarButton</Type>
+							<CommandName>Document.ПриходТехники.StandardCommand.CreateBasedOn</CommandName>
+							<DataPath>Items.Список.CurrentData.Ref</DataPath>
+							<ExtendedTooltip name="СписокДокументПриходТехникиСоздатьНаОснованииРасширеннаяПодсказка" id="166"/>
+						</Button>
+					</ChildItems>
+				</Popup>
+			</ChildItems>
+		</CommandBar>
+		<Table name="Список" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="167"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="168">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="169"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="170"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="171">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="172"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="173"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="174">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="175"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="176"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<PictureField name="НомерКартинкиСтатусаЗаказа" id="136">
+					<DataPath>Список.НомерКартинкиСтатусаЗаказа</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<HeaderPicture>
+						<xr:Ref>CommonPicture.Переключатель</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</HeaderPicture>
+					<Width>2</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.СостояниеЗаявки</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</ValuesPicture>
+					<FileDragMode>AsFile</FileDragMode>
+					<ContextMenu name="НомерКартинкиСтатусаЗаказаКонтекстноеМеню" id="137"/>
+					<ExtendedTooltip name="НомерКартинкиСтатусаЗаказаРасширеннаяПодсказка" id="177"/>
+				</PictureField>
+				<LabelField name="Дата" id="4">
+					<DataPath>Список.Date</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<Width>15</Width>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="178"/>
+				</LabelField>
+				<LabelField name="Номер" id="6">
+					<DataPath>Список.Number</DataPath>
+					<Width>15</Width>
+					<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="179"/>
+				</LabelField>
+				<LabelField name="Контрагент" id="8">
+					<DataPath>Список.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="180"/>
+				</LabelField>
+				<LabelField name="СтатусДокумента" id="45">
+					<DataPath>Список.СтатусДокумента</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СтатусДокументаКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="СтатусДокументаРасширеннаяПодсказка" id="181"/>
+				</LabelField>
+				<LabelField name="НомерСчета" id="29">
+					<DataPath>Список.НомерСчета</DataPath>
+					<Width>15</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="НомерСчетаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="НомерСчетаРасширеннаяПодсказка" id="182"/>
+				</LabelField>
+				<LabelField name="ДатаПоСчету" id="31">
+					<DataPath>Список.ДатаПоСчету</DataPath>
+					<Width>15</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ДатаПоСчетуКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ДатаПоСчетуРасширеннаяПодсказка" id="183"/>
+				</LabelField>
+				<InputField name="Ответственный" id="43">
+					<DataPath>Список.Ответственный</DataPath>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="184"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="Номенклатура" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Items.Список.CurrentData.Номенклатура</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>CancelSearch</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>Find</ExcludedCommand>
+				<ExcludedCommand>MoveDown</ExcludedCommand>
+				<ExcludedCommand>MoveUp</ExcludedCommand>
+				<ExcludedCommand>SortListAsc</ExcludedCommand>
+				<ExcludedCommand>SortListDesc</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="НоменклатураКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="НоменклатураКоманднаяПанель" id="12">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="185"/>
+			<SearchStringAddition name="НоменклатураСтрокаПоиска" id="186">
+				<AdditionSource>
+					<Item>Номенклатура</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураСтрокаПоискаКонтекстноеМеню" id="187"/>
+				<ExtendedTooltip name="НоменклатураСтрокаПоискаРасширеннаяПодсказка" id="188"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="НоменклатураСостояниеПросмотра" id="189">
+				<AdditionSource>
+					<Item>Номенклатура</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураСостояниеПросмотраКонтекстноеМеню" id="190"/>
+				<ExtendedTooltip name="НоменклатураСостояниеПросмотраРасширеннаяПодсказка" id="191"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="НоменклатураУправлениеПоиском" id="192">
+				<AdditionSource>
+					<Item>Номенклатура</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="НоменклатураУправлениеПоискомКонтекстноеМеню" id="193"/>
+				<ExtendedTooltip name="НоменклатураУправлениеПоискомРасширеннаяПодсказка" id="194"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="НоменклатураНомерСтроки" id="13">
+					<DataPath>Items.Список.CurrentData.Номенклатура.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураНомерСтрокиКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="НоменклатураНомерСтрокиРасширеннаяПодсказка" id="195"/>
+				</InputField>
+				<InputField name="НоменклатураНоменклатура" id="21">
+					<DataPath>Items.Список.CurrentData.Номенклатура.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураНоменклатураКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="НоменклатураНоменклатураРасширеннаяПодсказка" id="196"/>
+				</InputField>
+				<InputField name="НоменклатураХарактеристикиНоменклатуры" id="25">
+					<DataPath>~Items.Список.CurrentData.Номенклатура.ХарактеристикиНоменклатуры</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураХарактеристикиНоменклатурыКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="НоменклатураХарактеристикиНоменклатурыРасширеннаяПодсказка" id="197"/>
+				</InputField>
+				<InputField name="НоменклатураКоличество" id="19">
+					<DataPath>Items.Список.CurrentData.Номенклатура.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураКоличествоКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НоменклатураКоличествоРасширеннаяПодсказка" id="198"/>
+				</InputField>
+				<InputField name="НоменклатураЦена" id="27">
+					<DataPath>Items.Список.CurrentData.Номенклатура.Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураЦенаКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="НоменклатураЦенаРасширеннаяПодсказка" id="199"/>
+				</InputField>
+				<InputField name="НоменклатураСумма" id="23">
+					<DataPath>Items.Список.CurrentData.Номенклатура.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураСуммаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="НоменклатураСуммаРасширеннаяПодсказка" id="200"/>
+				</InputField>
+				<CheckBoxField name="НоменклатураВыполнено" id="17">
+					<DataPath>Items.Список.CurrentData.Номенклатура.Выполнено</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НоменклатураВыполненоКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="НоменклатураВыполненоРасширеннаяПодсказка" id="201"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ДокументЗаказПоставщику.Ссылка,
+	ДокументЗаказПоставщику.ПометкаУдаления,
+	ДокументЗаказПоставщику.Номер,
+	ДокументЗаказПоставщику.Дата,
+	ДокументЗаказПоставщику.Проведен,
+	ДокументЗаказПоставщику.Контрагент,
+	ДокументЗаказПоставщику.СтатусДокумента,
+	ДокументЗаказПоставщику.ДатаЗаказа,
+	ДокументЗаказПоставщику.ДатаВыполненияЗаказа,
+	ДокументЗаказПоставщику.НомерСчета,
+	ДокументЗаказПоставщику.ДатаПоСчету,
+	ДокументЗаказПоставщику.Ответственный,
+	ДокументЗаказПоставщику.ДанныеПрошлойВерсии,
+	ДокументЗаказПоставщику.Номенклатура.(
+		Ссылка,
+		НомерСтроки,
+		Номенклатура,
+		Характеристика,
+		Количество,
+		Цена,
+		Сумма,
+		Выполнено
+	),
+	ДокументЗаказПоставщику.Заявки.(
+		Ссылка,
+		НомерСтроки,
+		Характеристика,
+		Заявка
+	),
+	ДокументЗаказПоставщику.МоментВремени,
+	ВЫБОР
+		КОГДА ДокументЗаказПоставщику.СтатусДокумента = ЗНАЧЕНИЕ(Перечисление.СтатусДокумента.Активен)
+			ТОГДА 6
+		КОГДА ДокументЗаказПоставщику.СтатусДокумента = ЗНАЧЕНИЕ(Перечисление.СтатусДокумента.ВОбработке)
+			ТОГДА 1
+		КОГДА ДокументЗаказПоставщику.СтатусДокумента = ЗНАЧЕНИЕ(Перечисление.СтатусДокумента.Выполнен)
+			ТОГДА 0
+	КОНЕЦ КАК НомерКартинкиСтатусаЗаказа,
+	ДокументЗаказПоставщику.Оплачено,
+	ДокументЗаказПоставщику.ПериодРегистрацииБюджета
+ИЗ
+	Документ.ЗаказПоставщику КАК ДокументЗаказПоставщику</QueryText>
+				<MainTable>Document.ЗаказПоставщику</MainTable>
+				<AutoSaveUserSettings>false</AutoSaveUserSettings>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Контрагент</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>3a60584d-6594-4fe6-b26b-807df0e65e5d</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="xs:string">Контрагент</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>2b1484fa-495d-4bb6-879f-13c4d68ab9f2</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:use>false</dcsset:use>
+								<dcsset:field>СтатусДокумента</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:groupItems>
+								<dcsset:item xsi:type="dcsset:GroupItemField">
+									<dcsset:use>false</dcsset:use>
+									<dcsset:field>Контрагент</dcsset:field>
+									<dcsset:groupType>Items</dcsset:groupType>
+									<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+									<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+									<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+								</dcsset:item>
+							</dcsset:groupItems>
+						</dcsset:item>
+					</dcsset:item>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПоказыватьНоменклатуру" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать номенклатуру</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьГруппуСтатус" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьГруппуКонтрагент" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрКонтрагент" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Период" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:StandardPeriod</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрСтатус" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СтатусДокумента</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоНеВыполненные" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только не выполненные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПоказыватьНоменклатуру" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать номенклатуру</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать номенклатуру</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказыватьНоменклатуру</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ИспользоватьГруппуКонтрагент" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу контрагент</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="ИспользоватьГруппуСтатус" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу статус</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать группу статус</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИспользоватьГруппуСтатус</Action>
+		</Command>
+	</Commands>
+</Form>

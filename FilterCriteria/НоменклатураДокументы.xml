@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<FilterCriterion uuid="81bea8f7-a7bd-4c12-b79e-3cb713d901d3">
+		<InternalInfo>
+			<xr:GeneratedType name="FilterCriterionManager.НоменклатураДокументы" category="Manager">
+				<xr:TypeId>a5892e81-0bc7-47b6-8ed6-d38c5a152c21</xr:TypeId>
+				<xr:ValueId>73cc9224-aa64-4081-985c-7ed9c22edbad</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="FilterCriterionList.НоменклатураДокументы" category="List">
+				<xr:TypeId>e5ae3a37-e0ff-4a1a-9eec-7973f6f1e249</xr:TypeId>
+				<xr:ValueId>2299e3ee-576a-4c96-9492-d31b43c19153</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>НоменклатураДокументы</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура документы</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ХарактеристикиНоменклатуры</v8:Type>
+			</Type>
+			<UseStandardCommands>true</UseStandardCommands>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Заявка.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаказПоставщику.TabularSection.Номенклатура.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходТехники.TabularSection.Поступление.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаТехники.TabularSection.СписокТехники.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Списание.TabularSection.Список.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратНаСклад.TabularSection.Материалы.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводВЭксплМатериала.TabularSection.Материалы.Attribute.Характеристика</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Ремонт.TabularSection.ИзменениеХарактеристик.Attribute.ЗначениеДо</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Ремонт.TabularSection.ИзменениеХарактеристик.Attribute.ЗначениеПосле</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Ремонт.TabularSection.Материалы.Attribute.Характеристика</xr:Item>
+			</Content>
+			<DefaultForm/>
+			<AuxiliaryForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects/>
+	</FilterCriterion>
+</MetaDataObject>

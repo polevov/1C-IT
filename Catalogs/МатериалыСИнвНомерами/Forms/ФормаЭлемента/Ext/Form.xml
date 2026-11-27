@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Родитель" id="3">
+			<DataPath>Объект.Parent</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="РодительExtendedTooltip" id="66"/>
+		</InputField>
+		<UsualGroup name="Группа3" id="38">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3ExtendedTooltip" id="67"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="9">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>40</Width>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1ExtendedTooltip" id="68"/>
+					<ChildItems>
+						<UsualGroup name="Группа4" id="40">
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа4ExtendedTooltip" id="69"/>
+							<ChildItems>
+								<InputField name="Код" id="1">
+									<DataPath>Объект.Code</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="КодExtendedTooltip" id="70"/>
+								</InputField>
+								<InputField name="Состояние" id="35">
+									<DataPath>Объект.Состояние</DataPath>
+									<ContextMenu name="СостояниеКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="СостояниеExtendedTooltip" id="71"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="Наименование" id="7">
+							<DataPath>Объект.Description</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="НаименованиеExtendedTooltip" id="72"/>
+						</InputField>
+						<InputField name="Местоположение" id="107">
+							<DataPath>Местоположение</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<OpenButton>true</OpenButton>
+							<ContextMenu name="МестоположениеКонтекстноеМеню" id="108"/>
+							<ExtendedTooltip name="МестоположениеРасширеннаяПодсказка" id="109"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2" id="20">
+					<ReadOnly>true</ReadOnly>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2ExtendedTooltip" id="73"/>
+					<ChildItems>
+						<InputField name="Номенклатура" id="14">
+							<DataPath>Объект.Номенклатура</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="НоменклатураКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="НоменклатураExtendedTooltip" id="74"/>
+						</InputField>
+						<InputField name="Характеристика" id="17">
+							<DataPath>Объект.Характеристика</DataPath>
+							<ContextMenu name="ХарактеристикаКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ХарактеристикаExtendedTooltip" id="75"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыExtendedTooltip" id="76"/>
+			<ChildItems>
+				<Page name="ИсторияОбъекта" id="47">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>История объекта</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>История объекта</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ИсторияОбъектаExtendedTooltip" id="77"/>
+					<ChildItems>
+						<Table name="История" id="22">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>История</DataPath>
+							<RowPictureDataPath>~История.DefaultPicture</RowPictureDataPath>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ИсторияКонтекстноеМеню" id="23"/>
+							<AutoCommandBar name="ИсторияКоманднаяПанель" id="24"/>
+							<ExtendedTooltip name="ИсторияExtendedTooltip" id="78"/>
+							<SearchStringAddition name="ИсторияSearchString" id="79">
+								<AdditionSource>
+									<Item>История</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсторияSearchStringContextMenu" id="80"/>
+								<ExtendedTooltip name="ИсторияSearchStringExtendedTooltip" id="81"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ИсторияViewStatus" id="82">
+								<AdditionSource>
+									<Item>История</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсторияViewStatusContextMenu" id="83"/>
+								<ExtendedTooltip name="ИсторияViewStatusExtendedTooltip" id="84"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ИсторияSearchControl" id="85">
+								<AdditionSource>
+									<Item>История</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсторияSearchControlContextMenu" id="86"/>
+								<ExtendedTooltip name="ИсторияSearchControlExtendedTooltip" id="87"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ИсторияВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ИсторияПериод" id="32">
+									<DataPath>История.Период</DataPath>
+									<ContextMenu name="ИсторияПериодКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ИсторияПериодExtendedTooltip" id="88"/>
+								</LabelField>
+								<LabelField name="ИсторияРегистратор" id="26">
+									<DataPath>История.Recorder</DataPath>
+									<ContextMenu name="ИсторияРегистраторКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="ИсторияРегистраторExtendedTooltip" id="89"/>
+								</LabelField>
+								<LabelField name="ИсторияОбъект" id="29">
+									<DataPath>История.Объект</DataPath>
+									<ContextMenu name="ИсторияОбъектКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="ИсторияОбъектExtendedTooltip" id="90"/>
+								</LabelField>
+								<LabelField name="ИсторияОбъектИнвентарныйНомер" id="42">
+									<DataPath>История.Объект.ИнвентарныйНомер</DataPath>
+									<ContextMenu name="ИсторияОбъектИнвентарныйНомерКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ИсторияОбъектИнвентарныйНомерExtendedTooltip" id="91"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ЗатратыНаОбъект" id="49">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Затраты на объект</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Затраты на объект</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ЗатратыНаОбъектExtendedTooltip" id="92"/>
+					<ChildItems>
+						<Table name="МатериалыСписанныеНаОбъект" id="51">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>МатериалыСписанныеНаОбъект</DataPath>
+							<RowPictureDataPath>МатериалыСписанныеНаОбъект.DefaultPicture</RowPictureDataPath>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="МатериалыСписанныеНаОбъектКонтекстноеМеню" id="52"/>
+							<AutoCommandBar name="МатериалыСписанныеНаОбъектКоманднаяПанель" id="53"/>
+							<ExtendedTooltip name="МатериалыСписанныеНаОбъектExtendedTooltip" id="93"/>
+							<SearchStringAddition name="МатериалыСписанныеНаОбъектSearchString" id="94">
+								<AdditionSource>
+									<Item>МатериалыСписанныеНаОбъект</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="МатериалыСписанныеНаОбъектSearchStringContextMenu" id="95"/>
+								<ExtendedTooltip name="МатериалыСписанныеНаОбъектSearchStringExtendedTooltip" id="96"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="МатериалыСписанныеНаОбъектViewStatus" id="97">
+								<AdditionSource>
+									<Item>МатериалыСписанныеНаОбъект</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="МатериалыСписанныеНаОбъектViewStatusContextMenu" id="98"/>
+								<ExtendedTooltip name="МатериалыСписанныеНаОбъектViewStatusExtendedTooltip" id="99"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="МатериалыСписанныеНаОбъектSearchControl" id="100">
+								<AdditionSource>
+									<Item>МатериалыСписанныеНаОбъект</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="МатериалыСписанныеНаОбъектSearchControlContextMenu" id="101"/>
+								<ExtendedTooltip name="МатериалыСписанныеНаОбъектSearchControlExtendedTooltip" id="102"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="МатериалыСписанныеНаОбъектПериод" id="64">
+									<DataPath>МатериалыСписанныеНаОбъект.Period</DataPath>
+									<ContextMenu name="МатериалыСписанныеНаОбъектПериодКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="МатериалыСписанныеНаОбъектПериодExtendedTooltip" id="103"/>
+								</LabelField>
+								<LabelField name="МатериалыСписанныеНаОбъектНоменклатура" id="58">
+									<DataPath>МатериалыСписанныеНаОбъект.Номенклатура</DataPath>
+									<ContextMenu name="МатериалыСписанныеНаОбъектНоменклатураКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="МатериалыСписанныеНаОбъектНоменклатураExtendedTooltip" id="104"/>
+								</LabelField>
+								<LabelField name="МатериалыСписанныеНаОбъектХарактеристика" id="61">
+									<DataPath>МатериалыСписанныеНаОбъект.Характеристика</DataPath>
+									<ContextMenu name="МатериалыСписанныеНаОбъектХарактеристикаКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="МатериалыСписанныеНаОбъектХарактеристикаExtendedTooltip" id="105"/>
+								</LabelField>
+								<LabelField name="МатериалыСписанныеНаОбъектКоличествоОборот" id="55">
+									<DataPath>МатериалыСписанныеНаОбъект.КоличествоTurnover</DataPath>
+									<ContextMenu name="МатериалыСписанныеНаОбъектКоличествоОборотКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="МатериалыСписанныеНаОбъектКоличествоОборотExtendedTooltip" id="106"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.МатериалыСИнвНомерами</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="История" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЗначенияСвойствОбъектовОС.Период КАК Период,
+	ЗначенияСвойствОбъектовОС.Регистратор,
+	ЗначенияСвойствОбъектовОС.Объект,
+	ЗначенияСвойствОбъектовОС.Свойство
+ИЗ
+	РегистрСведений.ЗначенияСвойствОбъектовОС КАК ЗначенияСвойствОбъектовОС
+ГДЕ
+	ЗначенияСвойствОбъектовОС.Значение = &amp;Ссылка
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВводВЭксплМатериалаМатериалы.Ссылка.Дата,
+	ВводВЭксплМатериалаМатериалы.Ссылка,
+	ВводВЭксплМатериалаМатериалы.Ссылка.Склад,
+	NULL
+ИЗ
+	Документ.ВводВЭксплМатериала.Материалы КАК ВводВЭксплМатериалаМатериалы
+ГДЕ
+	ВводВЭксплМатериалаМатериалы.МатериалыСИнвНомерами = &amp;Ссылка
+	И ВводВЭксплМатериалаМатериалы.Ссылка.Проведен
+
+УПОРЯДОЧИТЬ ПО
+	Период</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="МатериалыСписанныеНаОбъект" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Материалы списанные на объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СписаниеМатериаловНаТехникуОбороты.Номенклатура,
+	СписаниеМатериаловНаТехникуОбороты.Характеристика,
+	СписаниеМатериаловНаТехникуОбороты.КоличествоОборот,
+	СписаниеМатериаловНаТехникуОбороты.Период
+ИЗ
+	РегистрНакопления.СписаниеМатериаловНаТехнику.Обороты(, , Месяц, ) КАК СписаниеМатериаловНаТехникуОбороты
+ГДЕ
+	СписаниеМатериаловНаТехникуОбороты.Техника = &amp;Ссылка</QueryText>
+				<MainTable>AccumulationRegister.СписаниеМатериаловНаТехнику.Turnovers</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Местоположение" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущее местоположение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.МестаЭксплуатации</v8:Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>CommonCommand.ПоказатьФормуОбъекта</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

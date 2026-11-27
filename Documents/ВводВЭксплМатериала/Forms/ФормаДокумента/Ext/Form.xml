@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="20">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1ExtendedTooltip" id="63"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерExtendedTooltip" id="64"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаExtendedTooltip" id="65"/>
+				</InputField>
+				<InputField name="Склад" id="5">
+					<DataPath>Объект.Склад</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СкладКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="СкладExtendedTooltip" id="66"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="ДанныеПрошлойВерсии" id="7">
+			<DataPath>Объект.ДанныеПрошлойВерсии</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ДанныеПрошлойВерсииКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДанныеПрошлойВерсииExtendedTooltip" id="67"/>
+		</CheckBoxField>
+		<CommandBar name="КоманднаяПанельМатериалы" id="97">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель материалы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель материалы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<CommandSource>Item.Материалы</CommandSource>
+			<ExtendedTooltip name="КоманднаяПанельМатериалыРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<Button name="МатериалыОбщаяКомандаОстаткиНаСкладе" id="23">
+					<Type>CommandBarButton</Type>
+					<CommandName>CommonCommand.ОстаткиНаСкладе</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выбрать материалы</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="МатериалыОбщаяКомандаОстаткиНаСкладеExtendedTooltip" id="68"/>
+				</Button>
+				<Button name="МатериалыПрисвоитьНомера" id="59">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.ПрисвоитьНомера</CommandName>
+					<ExtendedTooltip name="МатериалыПрисвоитьНомераExtendedTooltip" id="79"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<Table name="Материалы" id="9">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Материалы</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+			</CommandSet>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МатериалыКонтекстноеМеню" id="10"/>
+			<AutoCommandBar name="МатериалыКоманднаяПанель" id="11">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="МатериалыExtendedTooltip" id="80"/>
+			<SearchStringAddition name="МатериалыSearchString" id="81">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыSearchStringContextMenu" id="82"/>
+				<ExtendedTooltip name="МатериалыSearchStringExtendedTooltip" id="83"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МатериалыViewStatus" id="84">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыViewStatusContextMenu" id="85"/>
+				<ExtendedTooltip name="МатериалыViewStatusExtendedTooltip" id="86"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МатериалыSearchControl" id="87">
+				<AdditionSource>
+					<Item>Материалы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериалыSearchControlContextMenu" id="88"/>
+				<ExtendedTooltip name="МатериалыSearchControlExtendedTooltip" id="89"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МатериалыНомерСтроки" id="12">
+					<DataPath>Объект.Материалы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыНомерСтрокиКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="МатериалыНомерСтрокиExtendedTooltip" id="90"/>
+				</LabelField>
+				<InputField name="МатериалыНоменклатура" id="21">
+					<DataPath>Объект.Материалы.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыНоменклатураКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="МатериалыНоменклатураExtendedTooltip" id="91"/>
+				</InputField>
+				<InputField name="МатериалыНаименование" id="14">
+					<DataPath>Объект.Материалы.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceParameterLinks>
+						<xr:Link>
+							<xr:Name>Отбор.Владелец</xr:Name>
+							<xr:DataPath xsi:type="xs:string">Items.Материалы.CurrentData.Номенклатура</xr:DataPath>
+							<xr:ValueChange>Clear</xr:ValueChange>
+						</xr:Link>
+					</ChoiceParameterLinks>
+					<ContextMenu name="МатериалыНаименованиеКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="МатериалыНаименованиеExtendedTooltip" id="92"/>
+				</InputField>
+				<InputField name="МатериалыКодБухг" id="16">
+					<DataPath>Объект.Материалы.КодБухг</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыКодБухгКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="МатериалыКодБухгExtendedTooltip" id="93"/>
+				</InputField>
+				<InputField name="МатериалыСостояние" id="56">
+					<DataPath>Объект.Материалы.Состояние</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыСостояниеКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="МатериалыСостояниеExtendedTooltip" id="94"/>
+				</InputField>
+				<InputField name="МатериалыМатериалыСИнвНомерами" id="18">
+					<DataPath>Объект.Материалы.МатериалыСИнвНомерами</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериалыМатериалыСИнвНомерамиКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="МатериалыМатериалыСИнвНомерамиExtendedTooltip" id="95"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Ответственный" id="61">
+			<DataPath>Объект.Ответственный</DataPath>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="96"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводВЭксплМатериала</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПрисвоитьНомера" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Присвоить номера</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Присвоить номера</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПрисвоитьНомера</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ОстаткиНаСкладах.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

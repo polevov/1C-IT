@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="f9fc585c-c1b7-4b83-b3ef-d0467322be50">
+		<Name>ПРУ</Name>
+		<Code>000000001</Code>
+		<Description>ПРУ</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="af7653a5-4089-4301-94e2-9920c956549a">
+		<Name>УТП</Name>
+		<Code>000000002</Code>
+		<Description>УТП</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

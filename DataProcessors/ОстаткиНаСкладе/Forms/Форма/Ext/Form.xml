@@ -1,0 +1,1295 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаПеренестиВДокумент" id="123">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ПеренестиВДокумент</CommandName>
+				<ExtendedTooltip name="ФормаПеренестиВДокументРасширеннаяПодсказка" id="201"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОтбор" id="162">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отбор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтборРасширеннаяПодсказка" id="202"/>
+			<ChildItems>
+				<UsualGroup name="Группа2" id="197">
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="203"/>
+					<ChildItems>
+						<InputField name="Склад1" id="14">
+							<DataPath>Склад</DataPath>
+							<ContextMenu name="Склад1КонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="Склад1РасширеннаяПодсказка" id="204"/>
+							<Events>
+								<Event name="OnChange">Склад1ПриИзменении</Event>
+							</Events>
+						</InputField>
+						<RadioButtonField name="РежимПоказа" id="194">
+							<DataPath>РежимПоказа</DataPath>
+							<RadioButtonType>Tumbler</RadioButtonType>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Номенклатура</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">-1</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Характеристики</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">0</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Хар-ки текущ. номенклатуры</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">2</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Коды  бухгалтерии</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">1</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="РежимПоказаКонтекстноеМеню" id="195"/>
+							<ExtendedTooltip name="РежимПоказаРасширеннаяПодсказка" id="205"/>
+							<Events>
+								<Event name="OnChange">РежимПоказаПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПользовательскиеНастройки" id="164">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользовательских настроек</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пользовательские настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<VerticalStretch>false</VerticalStretch>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<ChildItemsWidth>Equal</ChildItemsWidth>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПользовательскиеНастройкиРасширеннаяПодсказка" id="206"/>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ПоискПоНаименованию" id="199">
+			<DataPath>ПоискПоНаименованию</DataPath>
+			<Visible>false</Visible>
+			<TitleFont ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+			<BackColor>#FFFFFF</BackColor>
+			<ContextMenu name="ПоискПоНаименованиюКонтекстноеМеню" id="200"/>
+			<ExtendedTooltip name="ПоискПоНаименованиюРасширеннаяПодсказка" id="207"/>
+			<Events>
+				<Event name="OnChange">ПоискПоНаименованиеюПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="Группа1" id="21">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="208"/>
+			<ChildItems>
+				<Table name="Дерево" id="22">
+					<Representation>Tree</Representation>
+					<Visible>false</Visible>
+					<Width>20</Width>
+					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<InitialTreeView>ExpandAllLevels</InitialTreeView>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>Дерево</DataPath>
+					<RowPictureDataPath>Дерево.DefaultPicture</RowPictureDataPath>
+					<CommandSet>
+						<ExcludedCommand>Change</ExcludedCommand>
+						<ExcludedCommand>Copy</ExcludedCommand>
+						<ExcludedCommand>Create</ExcludedCommand>
+						<ExcludedCommand>CreateFolder</ExcludedCommand>
+						<ExcludedCommand>Delete</ExcludedCommand>
+						<ExcludedCommand>HierarchicalList</ExcludedCommand>
+						<ExcludedCommand>LevelDown</ExcludedCommand>
+						<ExcludedCommand>LevelUp</ExcludedCommand>
+						<ExcludedCommand>MoveItem</ExcludedCommand>
+						<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+					</CommandSet>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>true</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+					<ContextMenu name="ДеревоКонтекстноеМеню" id="23"/>
+					<AutoCommandBar name="ДеревоКоманднаяПанель" id="24">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ДеревоРасширеннаяПодсказка" id="209"/>
+					<SearchStringAddition name="ДеревоСтрокаПоиска" id="210">
+						<AdditionSource>
+							<Item>Дерево</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоСтрокаПоискаКонтекстноеМеню" id="211"/>
+						<ExtendedTooltip name="ДеревоСтрокаПоискаРасширеннаяПодсказка" id="212"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ДеревоСостояниеПросмотра" id="213">
+						<AdditionSource>
+							<Item>Дерево</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоСостояниеПросмотраКонтекстноеМеню" id="214"/>
+						<ExtendedTooltip name="ДеревоСостояниеПросмотраРасширеннаяПодсказка" id="215"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ДеревоУправлениеПоиском" id="216">
+						<AdditionSource>
+							<Item>Дерево</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ДеревоУправлениеПоискомКонтекстноеМеню" id="217"/>
+						<ExtendedTooltip name="ДеревоУправлениеПоискомРасширеннаяПодсказка" id="218"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="OnActivateRow">ДеревоПриАктивизацииСтроки</Event>
+					</Events>
+					<ChildItems>
+						<LabelField name="ДеревоСсылка" id="25">
+							<DataPath>Дерево.Ref</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДеревоСсылкаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ДеревоСсылкаРасширеннаяПодсказка" id="219"/>
+						</LabelField>
+					</ChildItems>
+				</Table>
+				<Pages name="ГруппаСтраниц" id="127">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страниц</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страниц</v8:content>
+						</v8:item>
+					</ToolTip>
+					<PagesRepresentation>None</PagesRepresentation>
+					<ExtendedTooltip name="ГруппаСтраницРасширеннаяПодсказка" id="220"/>
+					<ChildItems>
+						<Page name="СтраницаОстаткиНоменклатура" id="129">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остатки номенклатура</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остатки номенклатура</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СтраницаОстаткиНоменклатураРасширеннаяПодсказка" id="221"/>
+							<ChildItems>
+								<CommandBar name="КоманднаяПанельСписок" id="308">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель список</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Командная панель список</v8:content>
+										</v8:item>
+									</ToolTip>
+									<CommandSource>Item.Список</CommandSource>
+									<ExtendedTooltip name="КоманднаяПанельСписокРасширеннаяПодсказка" id="309"/>
+									<ChildItems>
+										<Button name="ДеревоГруппы" id="27">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.Группы</CommandName>
+											<ExtendedTooltip name="ДеревоГруппыРасширеннаяПодсказка" id="226"/>
+										</Button>
+										<Button name="СписокВывестиСписок" id="30">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+											<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокВывестиСписокРасширеннаяПодсказка" id="229"/>
+										</Button>
+										<Button name="СписокОбновить" id="31">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Item.Список.StandardCommand.Refresh</CommandName>
+											<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокОбновитьРасширеннаяПодсказка" id="230"/>
+										</Button>
+										<Button name="СписокОбщаяКомандаПоказатьФормуОбъекта" id="158">
+											<Type>CommandBarButton</Type>
+											<CommandName>CommonCommand.ПоказатьФормуОбъекта</CommandName>
+											<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+											<ExtendedTooltip name="СписокОбщаяКомандаПоказатьФормуОбъектаРасширеннаяПодсказка" id="234"/>
+										</Button>
+										<Button name="СписокОбщаяКомандаДвиженияОбъектаПоСкладу" id="156">
+											<Type>CommandBarButton</Type>
+											<CommandName>CommonCommand.ДвиженияОбъектаПоСкладу</CommandName>
+											<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+											<ExtendedTooltip name="СписокОбщаяКомандаДвиженияОбъектаПоСкладуРасширеннаяПодсказка" id="235"/>
+										</Button>
+										<Button name="СписокОбщаяКомандаСоздатьСписание" id="160">
+											<Type>CommandBarButton</Type>
+											<CommandName>CommonCommand.СоздатьСписание</CommandName>
+											<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+											<ExtendedTooltip name="СписокОбщаяКомандаСоздатьСписаниеРасширеннаяПодсказка" id="236"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+								<Table name="Список" id="1">
+									<Representation>Tree</Representation>
+									<DefaultItem>true</DefaultItem>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<EnableStartDrag>true</EnableStartDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Список</DataPath>
+									<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+									<ViewStatusLocation>Top</ViewStatusLocation>
+									<AutoRefresh>true</AutoRefresh>
+									<AutoRefreshPeriod>180</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="СписокКонтекстноеМеню" id="2">
+										<ChildItems>
+											<Button name="СписокКонтекстноеМенюОбщаяКомандаДвиженияОбъектаПоСкладу" id="37">
+												<Type>CommandBarButton</Type>
+												<CommandName>CommonCommand.ДвиженияОбъектаПоСкладу</CommandName>
+												<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+												<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаДвиженияОбъектаПоСкладуРасширеннаяПодсказка" id="222"/>
+											</Button>
+											<Button name="СписокКонтекстноеМенюОбщаяКомандаПоказатьФормуОбъекта" id="38">
+												<Type>CommandBarButton</Type>
+												<CommandName>CommonCommand.ПоказатьФормуОбъекта</CommandName>
+												<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+												<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаПоказатьФормуОбъектаРасширеннаяПодсказка" id="223"/>
+											</Button>
+											<Button name="СписокКонтекстноеМенюОбщаяКомандаСоздатьСписание" id="39">
+												<Type>CommandBarButton</Type>
+												<CommandName>CommonCommand.СоздатьСписание</CommandName>
+												<DataPath>Items.Список.CurrentData.Характеристика</DataPath>
+												<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаСоздатьСписаниеРасширеннаяПодсказка" id="224"/>
+											</Button>
+											<Button name="СписокКонтекстноеМенюНастройкаСписка" id="62">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.Список.StandardCommand.ListSettings</CommandName>
+												<ExtendedTooltip name="СписокКонтекстноеМенюНастройкаСпискаРасширеннаяПодсказка" id="225"/>
+											</Button>
+										</ChildItems>
+									</ContextMenu>
+									<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+										<Autofill>false</Autofill>
+									</AutoCommandBar>
+									<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="237"/>
+									<SearchStringAddition name="СписокСтрокаПоиска" id="238">
+										<AdditionSource>
+											<Item>Список</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="239"/>
+										<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="240"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СписокСостояниеПросмотра" id="241">
+										<AdditionSource>
+											<Item>Список</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="242"/>
+										<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="243"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СписокУправлениеПоиском" id="244">
+										<AdditionSource>
+											<Item>Список</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="245"/>
+										<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="246"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">СписокВыбор</Event>
+										<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+									</Events>
+									<ChildItems>
+										<LabelField name="СписокСтандартнаяКартинка" id="60">
+											<DataPath>Список.DefaultPicture</DataPath>
+											<Visible>false</Visible>
+											<ContextMenu name="СписокСтандартнаяКартинкаКонтекстноеМеню" id="61"/>
+											<ExtendedTooltip name="СписокСтандартнаяКартинкаРасширеннаяПодсказка" id="247"/>
+										</LabelField>
+										<LabelField name="СписокНоменклатура" id="44">
+											<DataPath>Список.Номенклатура</DataPath>
+											<ContextMenu name="СписокНоменклатураКонтекстноеМеню" id="45"/>
+											<ExtendedTooltip name="СписокНоменклатураРасширеннаяПодсказка" id="248"/>
+										</LabelField>
+										<LabelField name="СписокХарактеристика" id="58">
+											<DataPath>Список.Характеристика</DataPath>
+											<ContextMenu name="СписокХарактеристикаКонтекстноеМеню" id="59"/>
+											<ExtendedTooltip name="СписокХарактеристикаРасширеннаяПодсказка" id="249"/>
+										</LabelField>
+										<LabelField name="СписокИнвентарныйНомер" id="40">
+											<DataPath>Список.ИнвентарныйНомер</DataPath>
+											<ContextMenu name="СписокИнвентарныйНомерКонтекстноеМеню" id="41"/>
+											<ExtendedTooltip name="СписокИнвентарныйНомерРасширеннаяПодсказка" id="250"/>
+										</LabelField>
+										<LabelField name="СписокНоменклатураРодитель" id="46">
+											<DataPath>~Список.НоменклатураParent</DataPath>
+											<Visible>false</Visible>
+											<ContextMenu name="СписокНоменклатураРодительКонтекстноеМеню" id="47"/>
+											<ExtendedTooltip name="СписокНоменклатураРодительРасширеннаяПодсказка" id="251"/>
+										</LabelField>
+										<LabelField name="СписокНоменклатураВидУчета" id="48">
+											<DataPath>Список.НоменклатураВидУчета</DataPath>
+											<Visible>false</Visible>
+											<ContextMenu name="СписокНоменклатураВидУчетаКонтекстноеМеню" id="49"/>
+											<ExtendedTooltip name="СписокНоменклатураВидУчетаРасширеннаяПодсказка" id="252"/>
+										</LabelField>
+										<CheckBoxField name="СписокНоменклатураПрисваиватьИнвНомера" id="50">
+											<DataPath>Список.НоменклатураПрисваиватьИнвНомера</DataPath>
+											<Visible>false</Visible>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СписокНоменклатураПрисваиватьИнвНомераКонтекстноеМеню" id="51"/>
+											<ExtendedTooltip name="СписокНоменклатураПрисваиватьИнвНомераРасширеннаяПодсказка" id="253"/>
+										</CheckBoxField>
+										<LabelField name="СписокКодБухг" id="310">
+											<DataPath>Список.КодБухг</DataPath>
+											<ContextMenu name="СписокКодБухгКонтекстноеМеню" id="311"/>
+											<ExtendedTooltip name="СписокКодБухгРасширеннаяПодсказка" id="312"/>
+										</LabelField>
+										<LabelField name="СписокСклад" id="52">
+											<DataPath>Список.Склад</DataPath>
+											<ContextMenu name="СписокСкладКонтекстноеМеню" id="53"/>
+											<ExtendedTooltip name="СписокСкладРасширеннаяПодсказка" id="254"/>
+										</LabelField>
+										<LabelField name="СписокСкладМестоЭксплуатации" id="54">
+											<DataPath>Список.СкладМестоЭксплуатации</DataPath>
+											<Visible>false</Visible>
+											<ContextMenu name="СписокСкладМестоЭксплуатацииКонтекстноеМеню" id="55"/>
+											<ExtendedTooltip name="СписокСкладМестоЭксплуатацииРасширеннаяПодсказка" id="255"/>
+										</LabelField>
+										<LabelField name="СписокКоличествоОстаток" id="42">
+											<DataPath>Список.КоличествоОстаток</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Кол. остаток</v8:content>
+												</v8:item>
+											</Title>
+											<Width>10</Width>
+											<ContextMenu name="СписокКоличествоОстатокКонтекстноеМеню" id="43"/>
+											<ExtendedTooltip name="СписокКоличествоОстатокРасширеннаяПодсказка" id="256"/>
+										</LabelField>
+										<LabelField name="СписокСкладМОЛ" id="56">
+											<DataPath>Список.СкладМОЛ</DataPath>
+											<Visible>false</Visible>
+											<ContextMenu name="СписокСкладМОЛКонтекстноеМеню" id="57"/>
+											<ExtendedTooltip name="СписокСкладМОЛРасширеннаяПодсказка" id="257"/>
+										</LabelField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаОстатокСКодами" id="131">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остаток с кодами</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остаток с кодами</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СтраницаОстатокСКодамиРасширеннаяПодсказка" id="258"/>
+							<ChildItems>
+								<Table name="СписокКодыБухг" id="133">
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<EnableStartDrag>true</EnableStartDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>СписокКодыБухг</DataPath>
+									<RowPictureDataPath>СписокКодыБухг.DefaultPicture</RowPictureDataPath>
+									<AutoRefresh>false</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="СписокКодыБухгКонтекстноеМеню" id="134"/>
+									<AutoCommandBar name="СписокКодыБухгКоманднаяПанель" id="135"/>
+									<ExtendedTooltip name="СписокКодыБухгРасширеннаяПодсказка" id="260"/>
+									<SearchStringAddition name="СписокКодыБухгСтрокаПоиска" id="261">
+										<AdditionSource>
+											<Item>СписокКодыБухг</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокКодыБухгСтрокаПоискаКонтекстноеМеню" id="262"/>
+										<ExtendedTooltip name="СписокКодыБухгСтрокаПоискаРасширеннаяПодсказка" id="263"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СписокКодыБухгСостояниеПросмотра" id="264">
+										<AdditionSource>
+											<Item>СписокКодыБухг</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокКодыБухгСостояниеПросмотраКонтекстноеМеню" id="265"/>
+										<ExtendedTooltip name="СписокКодыБухгСостояниеПросмотраРасширеннаяПодсказка" id="266"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СписокКодыБухгУправлениеПоиском" id="267">
+										<AdditionSource>
+											<Item>СписокКодыБухг</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокКодыБухгУправлениеПоискомКонтекстноеМеню" id="268"/>
+										<ExtendedTooltip name="СписокКодыБухгУправлениеПоискомРасширеннаяПодсказка" id="269"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">СписокКодыБухгВыбор</Event>
+									</Events>
+									<ChildItems>
+										<LabelField name="СписокКодыБухгНоменклатура" id="146">
+											<DataPath>СписокКодыБухг.Номенклатура</DataPath>
+											<ContextMenu name="СписокКодыБухгНоменклатураКонтекстноеМеню" id="147"/>
+											<ExtendedTooltip name="СписокКодыБухгНоменклатураРасширеннаяПодсказка" id="270"/>
+										</LabelField>
+										<LabelField name="СписокКодыБухгХарактеристика" id="149">
+											<DataPath>СписокКодыБухг.Характеристика</DataPath>
+											<ContextMenu name="СписокКодыБухгХарактеристикаКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="СписокКодыБухгХарактеристикаРасширеннаяПодсказка" id="271"/>
+										</LabelField>
+										<LabelField name="СписокКодыБухгКодБухг" id="140">
+											<DataPath>СписокКодыБухг.КодБухг</DataPath>
+											<ContextMenu name="СписокКодыБухгКодБухгКонтекстноеМеню" id="141"/>
+											<ExtendedTooltip name="СписокКодыБухгКодБухгРасширеннаяПодсказка" id="272"/>
+										</LabelField>
+										<LabelField name="СписокКодыБухгКоличествоОстаток" id="143">
+											<DataPath>СписокКодыБухг.КоличествоBalance</DataPath>
+											<ContextMenu name="СписокКодыБухгКоличествоОстатокКонтекстноеМеню" id="144"/>
+											<ExtendedTooltip name="СписокКодыБухгКоличествоОстатокРасширеннаяПодсказка" id="273"/>
+										</LabelField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="СтраницаОстаткиНоменклатураСв" id="166">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остатки номенклатура св</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница остатки номенклатура св</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СтраницаОстаткиНоменклатураСвРасширеннаяПодсказка" id="274"/>
+							<ChildItems>
+								<Table name="СписокНоменклатура1" id="168">
+									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<EnableStartDrag>true</EnableStartDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>СписокНоменклатура</DataPath>
+									<RowPictureDataPath>СписокНоменклатура.DefaultPicture</RowPictureDataPath>
+									<ViewStatusLocation>Top</ViewStatusLocation>
+									<AutoRefresh>false</AutoRefresh>
+									<AutoRefreshPeriod>60</AutoRefreshPeriod>
+									<Period>
+										<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+										<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+										<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+									</Period>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<RestoreCurrentRow>false</RestoreCurrentRow>
+									<TopLevelParent xsi:nil="true"/>
+									<ShowRoot>true</ShowRoot>
+									<AllowRootChoice>false</AllowRootChoice>
+									<UpdateOnDataChange>Auto</UpdateOnDataChange>
+									<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+									<ContextMenu name="СписокНоменклатура1КонтекстноеМеню" id="169"/>
+									<AutoCommandBar name="СписокНоменклатура1КоманднаяПанель" id="170"/>
+									<ExtendedTooltip name="СписокНоменклатура1РасширеннаяПодсказка" id="275"/>
+									<SearchStringAddition name="СписокНоменклатура1СтрокаПоиска" id="276">
+										<AdditionSource>
+											<Item>СписокНоменклатура1</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокНоменклатура1СтрокаПоискаКонтекстноеМеню" id="277"/>
+										<ExtendedTooltip name="СписокНоменклатура1СтрокаПоискаРасширеннаяПодсказка" id="278"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СписокНоменклатура1СостояниеПросмотра" id="279">
+										<AdditionSource>
+											<Item>СписокНоменклатура1</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокНоменклатура1СостояниеПросмотраКонтекстноеМеню" id="280"/>
+										<ExtendedTooltip name="СписокНоменклатура1СостояниеПросмотраРасширеннаяПодсказка" id="281"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СписокНоменклатура1УправлениеПоиском" id="282">
+										<AdditionSource>
+											<Item>СписокНоменклатура1</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокНоменклатура1УправлениеПоискомКонтекстноеМеню" id="283"/>
+										<ExtendedTooltip name="СписокНоменклатура1УправлениеПоискомРасширеннаяПодсказка" id="284"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="Selection">СписокНоменклатура1Выбор</Event>
+										<Event name="OnActivateRow">СписокНоменклатура1ПриАктивизацииСтроки</Event>
+									</Events>
+									<ChildItems>
+										<LabelField name="СписокНоменклатура1Номенклатура" id="175">
+											<DataPath>СписокНоменклатура.Номенклатура</DataPath>
+											<ContextMenu name="СписокНоменклатура1НоменклатураКонтекстноеМеню" id="176"/>
+											<ExtendedTooltip name="СписокНоменклатура1НоменклатураРасширеннаяПодсказка" id="285"/>
+										</LabelField>
+										<LabelField name="СписокНоменклатура1Склад" id="187">
+											<DataPath>СписокНоменклатура.Склад</DataPath>
+											<ContextMenu name="СписокНоменклатура1СкладКонтекстноеМеню" id="188"/>
+											<ExtendedTooltip name="СписокНоменклатура1СкладРасширеннаяПодсказка" id="286"/>
+										</LabelField>
+										<LabelField name="СписокНоменклатура1КоличествоОстаток" id="172">
+											<DataPath>СписокНоменклатура.КоличествоBalance</DataPath>
+											<ContextMenu name="СписокНоменклатура1КоличествоОстатокКонтекстноеМеню" id="173"/>
+											<ExtendedTooltip name="СписокНоменклатура1КоличествоОстатокРасширеннаяПодсказка" id="287"/>
+										</LabelField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Корзина" id="89">
+			<TitleLocation>Top</TitleLocation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Корзина</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобранные товары</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>#800080</TitleTextColor>
+			<TitleFont ref="style:TextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>CancelSearch</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>Find</ExcludedCommand>
+				<ExcludedCommand>SelectAll</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КорзинаКонтекстноеМеню" id="90"/>
+			<AutoCommandBar name="КорзинаКоманднаяПанель" id="91">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="КорзинаРасширеннаяПодсказка" id="288"/>
+			<SearchStringAddition name="КорзинаСтрокаПоиска" id="289">
+				<AdditionSource>
+					<Item>Корзина</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КорзинаСтрокаПоискаКонтекстноеМеню" id="290"/>
+				<ExtendedTooltip name="КорзинаСтрокаПоискаРасширеннаяПодсказка" id="291"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КорзинаСостояниеПросмотра" id="292">
+				<AdditionSource>
+					<Item>Корзина</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КорзинаСостояниеПросмотраКонтекстноеМеню" id="293"/>
+				<ExtendedTooltip name="КорзинаСостояниеПросмотраРасширеннаяПодсказка" id="294"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КорзинаУправлениеПоиском" id="295">
+				<AdditionSource>
+					<Item>Корзина</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КорзинаУправлениеПоискомКонтекстноеМеню" id="296"/>
+				<ExtendedTooltip name="КорзинаУправлениеПоискомРасширеннаяПодсказка" id="297"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="КорзинаНомерСтроки" id="93">
+					<DataPath>Объект.Корзина.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаНомерСтрокиКонтекстноеМеню" id="94"/>
+					<ExtendedTooltip name="КорзинаНомерСтрокиРасширеннаяПодсказка" id="298"/>
+				</LabelField>
+				<InputField name="КорзинаНоменклатура" id="96">
+					<DataPath>Объект.Корзина.Номенклатура</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаНоменклатураКонтекстноеМеню" id="97"/>
+					<ExtendedTooltip name="КорзинаНоменклатураРасширеннаяПодсказка" id="299"/>
+				</InputField>
+				<InputField name="КорзинаХарактеристика" id="99">
+					<DataPath>Объект.Корзина.Характеристика</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаХарактеристикаКонтекстноеМеню" id="100"/>
+					<ExtendedTooltip name="КорзинаХарактеристикаРасширеннаяПодсказка" id="300"/>
+				</InputField>
+				<InputField name="КорзинаКодБухг" id="120">
+					<DataPath>Объект.Корзина.КодБухг</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаКодБухгКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="КорзинаКодБухгРасширеннаяПодсказка" id="301"/>
+				</InputField>
+				<InputField name="КорзинаЦена" id="102">
+					<DataPath>Объект.Корзина.Цена</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаЦенаКонтекстноеМеню" id="103"/>
+					<ExtendedTooltip name="КорзинаЦенаРасширеннаяПодсказка" id="302"/>
+				</InputField>
+				<InputField name="КорзинаКоличество" id="105">
+					<DataPath>Объект.Корзина.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаКоличествоКонтекстноеМеню" id="106"/>
+					<ExtendedTooltip name="КорзинаКоличествоРасширеннаяПодсказка" id="303"/>
+				</InputField>
+				<InputField name="КорзинаСумма" id="108">
+					<DataPath>Объект.Корзина.Сумма</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаСуммаКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="КорзинаСуммаРасширеннаяПодсказка" id="304"/>
+				</InputField>
+				<InputField name="КорзинаСклад" id="111">
+					<DataPath>Объект.Корзина.Склад1</DataPath>
+					<Visible>false</Visible>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаСкладКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="КорзинаСкладРасширеннаяПодсказка" id="305"/>
+				</InputField>
+				<InputField name="КорзинаДатаОтгрузки" id="114">
+					<DataPath>Объект.Корзина.ДатаОтгрузки</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаДатаОтгрузкиКонтекстноеМеню" id="115"/>
+					<ExtendedTooltip name="КорзинаДатаОтгрузкиРасширеннаяПодсказка" id="306"/>
+				</InputField>
+				<InputField name="КорзинаСрокПоставки" id="117">
+					<DataPath>Объект.Корзина.СрокПоставки</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КорзинаСрокПоставкиКонтекстноеМеню" id="118"/>
+					<ExtendedTooltip name="КорзинаСрокПоставкиРасширеннаяПодсказка" id="307"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ОстаткиНаСкладе</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Список" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика КАК Характеристика,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура КАК Номенклатура,
+	ВЫБОР
+		КОГДА ТИПЗНАЧЕНИЯ(РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика) = ТИП(Справочник.ОсновныеСредства)
+			ТОГДА РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика.ИнвентарныйНомер
+		КОГДА ТИПЗНАЧЕНИЯ(РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика) = ТИП(Справочник.МатериалыСИнвНомерами)
+			ТОГДА РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика.Код
+	КОНЕЦ КАК ИнвентарныйНомер,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад КАК Склад,
+	РегистрНакопленияОстаткиНаСкладахОстатки.КоличествоОстаток КАК КоличествоОстаток,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ВидУчета КАК НоменклатураВидУчета,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.Родитель КАК НоменклатураРодитель,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ПрисваиватьИнвНомера КАК НоменклатураПрисваиватьИнвНомера,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МОЛ КАК СкладМОЛ,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МестоЭксплуатации КАК СкладМестоЭксплуатации,
+	РегистрНакопленияОстаткиНаСкладахОстатки.КодБухг КАК КодБухг
+ИЗ
+	РегистрНакопления.ОстаткиНаСкладах.Остатки КАК РегистрНакопленияОстаткиНаСкладахОстатки</QueryText>
+				<MainTable>AccumulationRegister.ОстаткиНаСкладах.Balance</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">НоменклатураРодитель</dcsset:left>
+							<dcsset:comparisonType>InHierarchy</dcsset:comparisonType>
+							<dcsset:presentation xsi:type="xs:string">Группа</dcsset:presentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">НоменклатураВидУчета</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>2d79661e-9ed7-4da1-8275-489e38c7825f</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="xs:string">Вид учета</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Характеристика.Наименование</dcsset:left>
+							<dcsset:comparisonType>Contains</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string"/>
+							<dcsset:userSettingID>551e1c2c-f159-46b7-acd2-732f4a575c02</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="xs:string">Наименование содержит</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>КоличествоОстаток</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>ГоризонтальноеПоложение</dcscor:parameter>
+									<dcscor:value xsi:type="v8ui:HorizontalAlign">Left</dcscor:value>
+								</dcscor:item>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+									<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:selection/>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+									<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Дерево" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дерево</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Catalog.Номенклатура</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ЭтоГруппа</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Склад" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказыватьОтбор" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать отбор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Документ" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ОтборСклад" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор склад</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Номенклатура" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяТабличнойЧасти" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя табличной части</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокКодыБухг" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список коды бухг</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика КАК Характеристика,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура,
+	ВЫБОР
+		КОГДА ТИПЗНАЧЕНИЯ(РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика) = ТИП(Справочник.ОсновныеСредства)
+			ТОГДА РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика.ИнвентарныйНомер
+		КОГДА ТИПЗНАЧЕНИЯ(РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика) = ТИП(Справочник.МатериалыСИнвНомерами)
+			ТОГДА РегистрНакопленияОстаткиНаСкладахОстатки.Характеристика.Код
+	КОНЕЦ КАК ИнвентарныйНомер,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад,
+	РегистрНакопленияОстаткиНаСкладахОстатки.КоличествоОстаток,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ВидУчета,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.Родитель,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ПрисваиватьИнвНомера,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МОЛ,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МестоЭксплуатации,
+	РегистрНакопленияОстаткиНаСкладахОстатки.КодБухг
+ИЗ
+	РегистрНакопления.ОстаткиНаСкладах.Остатки КАК РегистрНакопленияОстаткиНаСкладахОстатки</QueryText>
+				<MainTable>AccumulationRegister.ОстаткиНаСкладах.Balance</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>КодБухг</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter>
+								<dcsset:item xsi:type="dcsset:FilterItemComparison">
+									<dcsset:left xsi:type="dcscor:Field">КодБухг</dcsset:left>
+									<dcsset:comparisonType>Equal</dcsset:comparisonType>
+									<dcsset:right xsi:type="xs:string"/>
+								</dcsset:item>
+							</dcsset:filter>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Текст</dcscor:parameter>
+									<dcscor:value xsi:type="xs:string">Без кода</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ОдиночныйВыбор" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одиночный выбор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписатьНаТехнику" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Списать на технику</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.МатериалыСИнвНомерами</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СписокНоменклатура" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад,
+	РегистрНакопленияОстаткиНаСкладахОстатки.КоличествоОстаток,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ВидУчета,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.Родитель,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Номенклатура.ПрисваиватьИнвНомера,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МОЛ,
+	РегистрНакопленияОстаткиНаСкладахОстатки.Склад.МестоЭксплуатации
+ИЗ
+	РегистрНакопления.ОстаткиНаСкладах.Остатки КАК РегистрНакопленияОстаткиНаСкладахОстатки</QueryText>
+				<MainTable>AccumulationRegister.ОстаткиНаСкладах.Balance</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="РежимПоказа" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки по</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоискПоНаименованию" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск по наименованию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НаправлениеСписания" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Направление списания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Группы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.FilterByType</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Группы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПеренестиВДокумент" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести в документ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перенести в документ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПеренестиВДокумент</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоХарактеритикам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>К номенклатуре</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вернуться к характеристикам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveLeft</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВернутьсяКНоменклатуре</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПерейтиКОстаткамВРазрезеКодов" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В разрезе кодов бухгалтерии</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти к остаткам в разрезе кодов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveRight</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПерейтиКОстаткамВРазрезеКодов</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоНоменклатуре" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По номенклатуре</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По номенклатуре</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveLeft</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

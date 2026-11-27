@@ -1,0 +1,1890 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбщаяКомандаОтчетПоДвижениям" id="268">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>CommonCommand.ОтчетПоДвижениям</CommandName>
+				<DataPath>Объект.Ref</DataPath>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Отчет по движениям</v8:content>
+					</v8:item>
+				</Title>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаОбщаяКомандаОтчетПоДвижениямРасширеннаяПодсказка" id="312"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ДанныеПоРемонту" id="132">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Данные по ремонту</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Данные по ремонту</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДанныеПоРемонтуРасширеннаяПодсказка" id="313"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСтатус" id="130">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа статус</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа статус</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтатусРасширеннаяПодсказка" id="314"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="134">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="315"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="316"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="317"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСтатусы" id="272">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Статусы</v8:content>
+								</v8:item>
+							</Title>
+							<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Статусы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСтатусыРасширеннаяПодсказка" id="318"/>
+							<ChildItems>
+								<Pages name="СтатусыЗначения" id="277">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статусы</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статусы</v8:content>
+										</v8:item>
+									</ToolTip>
+									<PagesRepresentation>None</PagesRepresentation>
+									<ExtendedTooltip name="СтатусыЗначенияРасширеннаяПодсказка" id="319"/>
+									<ChildItems>
+										<Page name="Открыта" id="279">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Открыта</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Открыта</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<ExtendedTooltip name="ОткрытаРасширеннаяПодсказка" id="320"/>
+											<ChildItems>
+												<LabelDecoration name="НадписьОткрыта" id="281">
+													<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ремонт открыт</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НадписьОткрытаКонтекстноеМеню" id="282"/>
+													<ExtendedTooltip name="НадписьОткрытаРасширеннаяПодсказка" id="321"/>
+												</LabelDecoration>
+												<CommandBar name="ГруппаКомандСостоянияОткрыта" id="284">
+													<Visible>false</Visible>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="ГруппаКомандСостоянияОткрытаРасширеннаяПодсказка" id="322"/>
+													<ChildItems>
+														<Button name="ВРаботеПринять" id="286">
+															<Type>CommandBarButton</Type>
+															<Representation>PictureAndText</Representation>
+															<SkipOnInput>true</SkipOnInput>
+															<CommandName>Form.Command.ОткрытаПринять</CommandName>
+															<BackColor>#FAD028</BackColor>
+															<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+															<ExtendedTooltip name="ВРаботеПринятьРасширеннаяПодсказка" id="323"/>
+														</Button>
+													</ChildItems>
+												</CommandBar>
+												<Button name="ОткрытаПринять" id="457">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.ОткрытаПринять</CommandName>
+													<BorderColor>#FF0000</BorderColor>
+													<ExtendedTooltip name="ОткрытаПринятьРасширеннаяПодсказка" id="458"/>
+												</Button>
+											</ChildItems>
+										</Page>
+										<Page name="ВРаботе" id="288">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В работе</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>В работе</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВРаботеРасширеннаяПодсказка" id="324"/>
+											<ChildItems>
+												<LabelDecoration name="НадписьВРаботе" id="290">
+													<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>В работе</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НадписьВРаботеКонтекстноеМеню" id="291"/>
+													<ExtendedTooltip name="НадписьВРаботеРасширеннаяПодсказка" id="325"/>
+												</LabelDecoration>
+												<CommandBar name="ГруппаКомандСостоянияВРаботе" id="293">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="ГруппаКомандСостоянияВРаботеРасширеннаяПодсказка" id="326"/>
+													<ChildItems>
+														<Button name="ВРаботеВыполнить" id="295">
+															<Type>CommandBarButton</Type>
+															<SkipOnInput>true</SkipOnInput>
+															<CommandName>Form.Command.ВРаботеВыполнить</CommandName>
+															<ExtendedTooltip name="ВРаботеВыполнитьРасширеннаяПодсказка" id="327"/>
+														</Button>
+														<Button name="ВРаботеОтменить" id="297">
+															<Type>CommandBarButton</Type>
+															<SkipOnInput>true</SkipOnInput>
+															<CommandName>Form.Command.ВРаботеОтменить</CommandName>
+															<ExtendedTooltip name="ВРаботеОтменитьРасширеннаяПодсказка" id="328"/>
+														</Button>
+													</ChildItems>
+												</CommandBar>
+											</ChildItems>
+										</Page>
+										<Page name="Выполнен" id="299">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выполнен</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выполнен</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВыполненРасширеннаяПодсказка" id="329"/>
+											<ChildItems>
+												<LabelDecoration name="НадписьВыполнен" id="301">
+													<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ремонт окончен</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НадписьВыполненКонтекстноеМеню" id="302"/>
+													<ExtendedTooltip name="НадписьВыполненРасширеннаяПодсказка" id="330"/>
+												</LabelDecoration>
+												<CommandBar name="ГруппаКомандСостоянияВыполнен" id="304">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа команд состояния</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="ГруппаКомандСостоянияВыполненРасширеннаяПодсказка" id="331"/>
+													<ChildItems>
+														<Button name="ВыполненВРаботу" id="306">
+															<Type>CommandBarButton</Type>
+															<CommandName>Form.Command.ВыполненВРаботу</CommandName>
+															<ExtendedTooltip name="ВыполненВРаботуРасширеннаяПодсказка" id="332"/>
+														</Button>
+													</ChildItems>
+												</CommandBar>
+											</ChildItems>
+										</Page>
+									</ChildItems>
+								</Pages>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОтветственныйСклад" id="113">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ответственный склад</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ответственный склад</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОтветственныйСкладРасширеннаяПодсказка" id="333"/>
+					<ChildItems>
+						<InputField name="Ответственный" id="7">
+							<DataPath>Объект.Ответственный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="334"/>
+						</InputField>
+						<InputField name="Склад" id="22">
+							<DataPath>Объект.Склад</DataPath>
+							<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+							<ContextMenu name="СкладКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="335"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПериодРемонта" id="111">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа период ремонта</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа период ремонта</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПериодРемонтаРасширеннаяПодсказка" id="336"/>
+					<ChildItems>
+						<InputField name="ДатаНачалаРемонта" id="13">
+							<DataPath>Объект.ДатаНачалаРемонта</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Начало</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаНачалаРемонтаКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ДатаНачалаРемонтаРасширеннаяПодсказка" id="337"/>
+						</InputField>
+						<InputField name="ДатаОкончанияРемонта" id="16">
+							<DataPath>Объект.ДатаОкончанияРемонта</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Окончание</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаОкончанияРемонтаКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ДатаОкончанияРемонтаРасширеннаяПодсказка" id="338"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ВидОперации" id="10">
+			<DataPath>Объект.ВидОперации</DataPath>
+			<Visible>false</Visible>
+			<UserVisible>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.АдминистраторСистемы">true</xr:Value>
+				<xr:Value name="Role.Администрирование">false</xr:Value>
+				<xr:Value name="Role.БазовыеПрава">false</xr:Value>
+				<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">false</xr:Value>
+				<xr:Value name="Role.ВыполнениеСинхронизацииДанных">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеЗаданий">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОпросов">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеПользователей">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеСтранМира">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">false</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">false</xr:Value>
+				<xr:Value name="Role.ЗапускAutomation">false</xr:Value>
+				<xr:Value name="Role.ЗапускВебКлиента">false</xr:Value>
+				<xr:Value name="Role.ЗапускВнешнегоСоединения">false</xr:Value>
+				<xr:Value name="Role.ЗапускТолстогоКлиента">false</xr:Value>
+				<xr:Value name="Role.ЗапускТонкогоКлиента">false</xr:Value>
+				<xr:Value name="Role.ИзменениеВыполнениеЗадач">false</xr:Value>
+				<xr:Value name="Role.ИзменениеДополнительныхСведений">false</xr:Value>
+				<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">false</xr:Value>
+				<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">false</xr:Value>
+				<xr:Value name="Role.ИзменениеТекущегоПользователя">false</xr:Value>
+				<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">false</xr:Value>
+				<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеВариантовОтчетов">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеЗаметок">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеИнформационногоЦентра">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеНапоминаний">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">false</xr:Value>
+				<xr:Value name="Role.ИспользованиеЭП">false</xr:Value>
+				<xr:Value name="Role.НастройкаИОценкаПроизводительности">false</xr:Value>
+				<xr:Value name="Role.НастройкаСинхронизацииДанных">false</xr:Value>
+				<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">false</xr:Value>
+				<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">false</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">false</xr:Value>
+				<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
+				<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
+				<xr:Value name="Role.РаботаСПапкамиФайлов">false</xr:Value>
+				<xr:Value name="Role.РедактированиеРеквизитовОбъектов">false</xr:Value>
+				<xr:Value name="Role.РежимВсеФункции">false</xr:Value>
+				<xr:Value name="Role.СохранениеДанныхПользователя">false</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">false</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">false</xr:Value>
+				<xr:Value name="Role.УдаленныйДоступОбменСообщениями">false</xr:Value>
+				<xr:Value name="Role.ЧтениеБазовойНСИ">false</xr:Value>
+				<xr:Value name="Role.ЧтениеВерсийОбъектов">false</xr:Value>
+				<xr:Value name="Role.ЧтениеВнешнихПользователей">false</xr:Value>
+				<xr:Value name="Role.ЧтениеДополнительныхСведений">false</xr:Value>
+				<xr:Value name="Role.ЧтениеЗаданий">false</xr:Value>
+				<xr:Value name="Role.ЧтениеЗадач">false</xr:Value>
+				<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">false</xr:Value>
+				<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">false</xr:Value>
+				<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+				<xr:Value name="Role.ЧтениеФизическихЛиц">false</xr:Value>
+			</UserVisible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидОперацииКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="339"/>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="147">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="340"/>
+			<ChildItems>
+				<Page name="СтраницаРемонтТехники" id="149">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ремонт техники</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ремонт техники</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаРемонтТехникиРасширеннаяПодсказка" id="341"/>
+					<ChildItems>
+						<UsualGroup name="РемонтируемаяТехника" id="126">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ремонтируемая техника</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ремонтируемая техника</v8:content>
+								</v8:item>
+							</ToolTip>
+							<VerticalStretch>false</VerticalStretch>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="РемонтируемаяТехникаРасширеннаяПодсказка" id="342"/>
+							<ChildItems>
+								<UsualGroup name="Техника" id="124">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Техника</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Техника</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ТехникаРасширеннаяПодсказка" id="343"/>
+									<ChildItems>
+										<InputField name="Объект1" id="28">
+											<DataPath>Объект.Объект1</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Техника</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<EditMode>EnterOnInput</EditMode>
+											<ChoiceButton>true</ChoiceButton>
+											<OpenButton>true</OpenButton>
+											<ChooseType>false</ChooseType>
+											<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+											<ContextMenu name="Объект1КонтекстноеМеню" id="29"/>
+											<ExtendedTooltip name="Объект1РасширеннаяПодсказка" id="344"/>
+											<Events>
+												<Event name="OnChange">Объект1ПриИзменении</Event>
+												<Event name="StartChoice">Объект1НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<LabelField name="Номенклатура1" id="118">
+											<DataPath>Номенклатура1</DataPath>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<ContextMenu name="Номенклатура1КонтекстноеМеню" id="119"/>
+											<ExtendedTooltip name="Номенклатура1РасширеннаяПодсказка" id="345"/>
+										</LabelField>
+										<InputField name="ИнвентарныйНомер1" id="121">
+											<DataPath>ИнвентарныйНомер1</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Инв. №</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<ContextMenu name="ИнвентарныйНомер1КонтекстноеМеню" id="122"/>
+											<ExtendedTooltip name="ИнвентарныйНомер1РасширеннаяПодсказка" id="346"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ОписаниеРемонта" id="128">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Описание ремонта</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Описание ремонта</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ОписаниеРемонтаРасширеннаяПодсказка" id="347"/>
+									<ChildItems>
+										<InputField name="КраткоеОписание" id="115">
+											<DataPath>Объект.КраткоеОписание</DataPath>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<MultiLine>true</MultiLine>
+											<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+											<ContextMenu name="КраткоеОписаниеКонтекстноеМеню" id="116"/>
+											<ExtendedTooltip name="КраткоеОписаниеРасширеннаяПодсказка" id="348"/>
+										</InputField>
+										<InputField name="ПричинаПростоя" id="464">
+											<DataPath>1/0:7c1ae44c-682e-485c-8a1f-6db42dd5e4b5</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="ПричинаПростояКонтекстноеМеню" id="465"/>
+											<ExtendedTooltip name="ПричинаПростояРасширеннаяПодсказка" id="466"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<Pages name="Страницы" id="34">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страницы</v8:content>
+								</v8:item>
+							</Title>
+							<PagesRepresentation>TabsOnTop</PagesRepresentation>
+							<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="349"/>
+							<ChildItems>
+								<Page name="ГруппаХарактеристикиОбъектовДо" id="36">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Характеристики объектов до</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ГруппаХарактеристикиОбъектовДоРасширеннаяПодсказка" id="350"/>
+									<ChildItems>
+										<Table name="ХарактеристикиОбъектовДо" id="38">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.ХарактеристикиОбъектовДо</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ХарактеристикиОбъектовДоКонтекстноеМеню" id="39"/>
+											<AutoCommandBar name="ХарактеристикиОбъектовДоКоманднаяПанель" id="40"/>
+											<ExtendedTooltip name="ХарактеристикиОбъектовДоРасширеннаяПодсказка" id="351"/>
+											<SearchStringAddition name="ХарактеристикиОбъектовДоСтрокаПоиска" id="352">
+												<AdditionSource>
+													<Item>ХарактеристикиОбъектовДо</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ХарактеристикиОбъектовДоСтрокаПоискаКонтекстноеМеню" id="353"/>
+												<ExtendedTooltip name="ХарактеристикиОбъектовДоСтрокаПоискаРасширеннаяПодсказка" id="354"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ХарактеристикиОбъектовДоСостояниеПросмотра" id="355">
+												<AdditionSource>
+													<Item>ХарактеристикиОбъектовДо</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ХарактеристикиОбъектовДоСостояниеПросмотраКонтекстноеМеню" id="356"/>
+												<ExtendedTooltip name="ХарактеристикиОбъектовДоСостояниеПросмотраРасширеннаяПодсказка" id="357"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ХарактеристикиОбъектовДоУправлениеПоиском" id="358">
+												<AdditionSource>
+													<Item>ХарактеристикиОбъектовДо</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ХарактеристикиОбъектовДоУправлениеПоискомКонтекстноеМеню" id="359"/>
+												<ExtendedTooltip name="ХарактеристикиОбъектовДоУправлениеПоискомРасширеннаяПодсказка" id="360"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ХарактеристикиОбъектовДоНомерСтроки" id="42">
+													<DataPath>Объект.ХарактеристикиОбъектовДо.LineNumber</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ХарактеристикиОбъектовДоНомерСтрокиКонтекстноеМеню" id="43"/>
+													<ExtendedTooltip name="ХарактеристикиОбъектовДоНомерСтрокиРасширеннаяПодсказка" id="361"/>
+												</LabelField>
+												<InputField name="ХарактеристикиОбъектовДоОбъект" id="45">
+													<DataPath>Объект.ХарактеристикиОбъектовДо.Объект</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ХарактеристикиОбъектовДоОбъектКонтекстноеМеню" id="46"/>
+													<ExtendedTooltip name="ХарактеристикиОбъектовДоОбъектРасширеннаяПодсказка" id="362"/>
+												</InputField>
+												<InputField name="ХарактеристикиОбъектовДоСвойство" id="48">
+													<DataPath>Объект.ХарактеристикиОбъектовДо.Свойство</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ХарактеристикиОбъектовДоСвойствоКонтекстноеМеню" id="49"/>
+													<ExtendedTooltip name="ХарактеристикиОбъектовДоСвойствоРасширеннаяПодсказка" id="363"/>
+												</InputField>
+												<InputField name="ХарактеристикиОбъектовДоНомерХар" id="51">
+													<DataPath>Объект.ХарактеристикиОбъектовДо.НомерХар</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ХарактеристикиОбъектовДоНомерХарКонтекстноеМеню" id="52"/>
+													<ExtendedTooltip name="ХарактеристикиОбъектовДоНомерХарРасширеннаяПодсказка" id="364"/>
+												</InputField>
+												<InputField name="ХарактеристикиОбъектовДоЗначение" id="54">
+													<DataPath>Объект.ХарактеристикиОбъектовДо.Значение</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ХарактеристикиОбъектовДоЗначениеКонтекстноеМеню" id="55"/>
+													<ExtendedTooltip name="ХарактеристикиОбъектовДоЗначениеРасширеннаяПодсказка" id="365"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаИзменениеХарактеристик" id="57">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Изменение характеристик</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ГруппаИзменениеХарактеристикРасширеннаяПодсказка" id="366"/>
+									<ChildItems>
+										<Table name="ИзменениеХарактеристик" id="59">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.ИзменениеХарактеристик</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ИзменениеХарактеристикКонтекстноеМеню" id="60">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ИзменениеХарактеристикКонтекстноеМенюДобавить" id="311">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ИзменениеХарактеристик.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ИзменениеХарактеристикКонтекстноеМенюДобавитьРасширеннаяПодсказка" id="367"/>
+													</Button>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="ИзменениеХарактеристикКоманднаяПанель" id="61">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="Добавить" id="307">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ИзменениеХарактеристик.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="368"/>
+													</Button>
+													<Button name="СортироватьСписокПоВозрастанию" id="308">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ИзменениеХарактеристик.StandardCommand.SortListAsc</CommandName>
+														<ExtendedTooltip name="СортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="369"/>
+													</Button>
+													<Button name="ИзменениеХарактеристикСортироватьСписокПоУбыванию" id="309">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ИзменениеХарактеристик.StandardCommand.SortListDesc</CommandName>
+														<ExtendedTooltip name="ИзменениеХарактеристикСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="370"/>
+													</Button>
+													<Button name="ИзменениеХарактеристикВывестиСписок" id="310">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ИзменениеХарактеристик.StandardCommand.OutputList</CommandName>
+														<ExtendedTooltip name="ИзменениеХарактеристикВывестиСписокРасширеннаяПодсказка" id="371"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ИзменениеХарактеристикРасширеннаяПодсказка" id="372"/>
+											<SearchStringAddition name="ИзменениеХарактеристикСтрокаПоиска" id="373">
+												<AdditionSource>
+													<Item>ИзменениеХарактеристик</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ИзменениеХарактеристикСтрокаПоискаКонтекстноеМеню" id="374"/>
+												<ExtendedTooltip name="ИзменениеХарактеристикСтрокаПоискаРасширеннаяПодсказка" id="375"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ИзменениеХарактеристикСостояниеПросмотра" id="376">
+												<AdditionSource>
+													<Item>ИзменениеХарактеристик</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ИзменениеХарактеристикСостояниеПросмотраКонтекстноеМеню" id="377"/>
+												<ExtendedTooltip name="ИзменениеХарактеристикСостояниеПросмотраРасширеннаяПодсказка" id="378"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ИзменениеХарактеристикУправлениеПоиском" id="379">
+												<AdditionSource>
+													<Item>ИзменениеХарактеристик</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ИзменениеХарактеристикУправлениеПоискомКонтекстноеМеню" id="380"/>
+												<ExtendedTooltip name="ИзменениеХарактеристикУправлениеПоискомРасширеннаяПодсказка" id="381"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnEditEnd">ИзменениеХарактеристикПриОкончанииРедактирования</Event>
+												<Event name="OnStartEdit">ИзменениеХарактеристикПриНачалеРедактирования</Event>
+											</Events>
+											<ChildItems>
+												<LabelField name="ИзменениеХарактеристикНомерСтроки" id="63">
+													<DataPath>Объект.ИзменениеХарактеристик.LineNumber</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикНомерСтрокиКонтекстноеМеню" id="64"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикНомерСтрокиРасширеннаяПодсказка" id="382"/>
+												</LabelField>
+												<InputField name="ИзменениеХарактеристикОбъект1" id="66">
+													<DataPath>Объект.ИзменениеХарактеристик.Объект1</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикОбъект1КонтекстноеМеню" id="67"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикОбъект1РасширеннаяПодсказка" id="383"/>
+												</InputField>
+												<CheckBoxField name="ИзменениеХарактеристикУдалить" id="139">
+													<DataPath>Объект.ИзменениеХарактеристик.Удалить</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<EditMode>EnterOnInput</EditMode>
+													<HeaderPicture>
+														<xr:Ref>CommonPicture.Удалить1</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</HeaderPicture>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ИзменениеХарактеристикУдалитьКонтекстноеМеню" id="140"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикУдалитьРасширеннаяПодсказка" id="384"/>
+												</CheckBoxField>
+												<InputField name="ИзменениеХарактеристикСвойство" id="69">
+													<DataPath>Объект.ИзменениеХарактеристик.Свойство</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикСвойствоКонтекстноеМеню" id="70"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикСвойствоРасширеннаяПодсказка" id="385"/>
+												</InputField>
+												<InputField name="ИзменениеХарактеристикНомерХар" id="72">
+													<DataPath>Объект.ИзменениеХарактеристик.НомерХар</DataPath>
+													<UserVisible>
+														<xr:Common>true</xr:Common>
+														<xr:Value name="Role.АдминистраторСистемы">false</xr:Value>
+														<xr:Value name="Role.Администрирование">true</xr:Value>
+														<xr:Value name="Role.БазовыеПрава">false</xr:Value>
+														<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">false</xr:Value>
+														<xr:Value name="Role.ВыполнениеСинхронизацииДанных">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеЗаданий">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеОпросов">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеПользователей">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеСтранМира">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">false</xr:Value>
+														<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">false</xr:Value>
+														<xr:Value name="Role.ЗапускAutomation">false</xr:Value>
+														<xr:Value name="Role.ЗапускВебКлиента">false</xr:Value>
+														<xr:Value name="Role.ЗапускВнешнегоСоединения">false</xr:Value>
+														<xr:Value name="Role.ЗапускТолстогоКлиента">false</xr:Value>
+														<xr:Value name="Role.ЗапускТонкогоКлиента">false</xr:Value>
+														<xr:Value name="Role.ИзменениеВыполнениеЗадач">false</xr:Value>
+														<xr:Value name="Role.ИзменениеДополнительныхСведений">false</xr:Value>
+														<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">false</xr:Value>
+														<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">false</xr:Value>
+														<xr:Value name="Role.ИзменениеТекущегоПользователя">false</xr:Value>
+														<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">false</xr:Value>
+														<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеВариантовОтчетов">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеЗаметок">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеИнформационногоЦентра">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеНапоминаний">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">false</xr:Value>
+														<xr:Value name="Role.ИспользованиеЭП">false</xr:Value>
+														<xr:Value name="Role.НастройкаИОценкаПроизводительности">false</xr:Value>
+														<xr:Value name="Role.НастройкаСинхронизацииДанных">false</xr:Value>
+														<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">false</xr:Value>
+														<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">false</xr:Value>
+														<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+														<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">false</xr:Value>
+														<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
+														<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
+														<xr:Value name="Role.РаботаСПапкамиФайлов">false</xr:Value>
+														<xr:Value name="Role.РедактированиеРеквизитовОбъектов">false</xr:Value>
+														<xr:Value name="Role.РежимВсеФункции">false</xr:Value>
+														<xr:Value name="Role.СохранениеДанныхПользователя">false</xr:Value>
+														<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">false</xr:Value>
+														<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">false</xr:Value>
+														<xr:Value name="Role.УдаленныйДоступОбменСообщениями">false</xr:Value>
+														<xr:Value name="Role.ЧтениеБазовойНСИ">false</xr:Value>
+														<xr:Value name="Role.ЧтениеВерсийОбъектов">false</xr:Value>
+														<xr:Value name="Role.ЧтениеВнешнихПользователей">false</xr:Value>
+														<xr:Value name="Role.ЧтениеДополнительныхСведений">false</xr:Value>
+														<xr:Value name="Role.ЧтениеЗаданий">false</xr:Value>
+														<xr:Value name="Role.ЧтениеЗадач">false</xr:Value>
+														<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">false</xr:Value>
+														<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">false</xr:Value>
+														<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+														<xr:Value name="Role.ЧтениеФизическихЛиц">false</xr:Value>
+														<xr:Value name="Role.ПользовательСБазовымиПравами">false</xr:Value>
+														<xr:Value name="Role.Закупки">false</xr:Value>
+														<xr:Value name="Role.ПравоСписанияСоСклада">false</xr:Value>
+														<xr:Value name="Role.Бюджет">false</xr:Value>
+													</UserVisible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикНомерХарКонтекстноеМеню" id="73"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикНомерХарРасширеннаяПодсказка" id="386"/>
+												</InputField>
+												<InputField name="ИзменениеХарактеристикЗначениеДо" id="75">
+													<DataPath>Объект.ИзменениеХарактеристик.ЗначениеДо</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<OpenButton>true</OpenButton>
+													<ContextMenu name="ИзменениеХарактеристикЗначениеДоКонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикЗначениеДоРасширеннаяПодсказка" id="387"/>
+													<Events>
+														<Event name="StartChoice">ИзменениеХарактеристикЗначениеДоНачалоВыбора</Event>
+														<Event name="StartListChoice">ИзменениеХарактеристикЗначениеДоНачалоВыбораИзСписка</Event>
+													</Events>
+												</InputField>
+												<InputField name="ИзменениеХарактеристикОбъект2" id="78">
+													<DataPath>Объект.ИзменениеХарактеристик.Объект2</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикОбъект2КонтекстноеМеню" id="79"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикОбъект2РасширеннаяПодсказка" id="388"/>
+												</InputField>
+												<InputField name="ИзменениеХарактеристикНомерХар2" id="81">
+													<DataPath>Объект.ИзменениеХарактеристик.НомерХар2</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикНомерХар2КонтекстноеМеню" id="82"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикНомерХар2РасширеннаяПодсказка" id="389"/>
+												</InputField>
+												<InputField name="ИзменениеХарактеристикЗначениеПосле" id="84">
+													<DataPath>Объект.ИзменениеХарактеристик.ЗначениеПосле</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИзменениеХарактеристикЗначениеПослеКонтекстноеМеню" id="85"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикЗначениеПослеРасширеннаяПодсказка" id="390"/>
+													<Events>
+														<Event name="StartChoice">ИзменениеХарактеристикЗначениеПослеНачалоВыбора</Event>
+														<Event name="ChoiceProcessing">ИзменениеХарактеристикЗначениеПослеОбработкаВыбора</Event>
+													</Events>
+												</InputField>
+												<CheckBoxField name="ИзменениеХарактеристикСписать" id="136">
+													<DataPath>Объект.ИзменениеХарактеристик.Списать</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Списать</v8:content>
+														</v8:item>
+													</ToolTip>
+													<EditMode>EnterOnInput</EditMode>
+													<HeaderPicture>
+														<xr:Ref>CommonPicture.Корзина1</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</HeaderPicture>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ИзменениеХарактеристикСписатьКонтекстноеМеню" id="137"/>
+													<ExtendedTooltip name="ИзменениеХарактеристикСписатьРасширеннаяПодсказка" id="391"/>
+												</CheckBoxField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаМатериалы" id="87">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Материалы</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ГруппаМатериалыРасширеннаяПодсказка" id="392"/>
+									<ChildItems>
+										<Table name="Материалы" id="89">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.Материалы</DataPath>
+											<CommandSet>
+												<ExcludedCommand>Add</ExcludedCommand>
+												<ExcludedCommand>Change</ExcludedCommand>
+												<ExcludedCommand>Copy</ExcludedCommand>
+											</CommandSet>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="МатериалыКонтекстноеМеню" id="90"/>
+											<AutoCommandBar name="МатериалыКоманднаяПанель" id="91">
+												<ChildItems>
+													<Button name="ОбщаяКомандаОстаткиНаСкладе" id="270">
+														<Type>CommandBarButton</Type>
+														<CommandName>CommonCommand.ОстаткиНаСкладе</CommandName>
+														<BackColor>#00FF00</BackColor>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Выбрать материал</v8:content>
+															</v8:item>
+														</Title>
+														<ShapeRepresentation>Always</ShapeRepresentation>
+														<ExtendedTooltip name="ОбщаяКомандаОстаткиНаСкладеРасширеннаяПодсказка" id="393"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="МатериалыРасширеннаяПодсказка" id="394"/>
+											<SearchStringAddition name="МатериалыСтрокаПоиска" id="395">
+												<AdditionSource>
+													<Item>Материалы</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="МатериалыСтрокаПоискаКонтекстноеМеню" id="396"/>
+												<ExtendedTooltip name="МатериалыСтрокаПоискаРасширеннаяПодсказка" id="397"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="МатериалыСостояниеПросмотра" id="398">
+												<AdditionSource>
+													<Item>Материалы</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="МатериалыСостояниеПросмотраКонтекстноеМеню" id="399"/>
+												<ExtendedTooltip name="МатериалыСостояниеПросмотраРасширеннаяПодсказка" id="400"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="МатериалыУправлениеПоиском" id="401">
+												<AdditionSource>
+													<Item>Материалы</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="МатериалыУправлениеПоискомКонтекстноеМеню" id="402"/>
+												<ExtendedTooltip name="МатериалыУправлениеПоискомРасширеннаяПодсказка" id="403"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="МатериалыНомерСтроки" id="93">
+													<DataPath>Объект.Материалы.LineNumber</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыНомерСтрокиКонтекстноеМеню" id="94"/>
+													<ExtendedTooltip name="МатериалыНомерСтрокиРасширеннаяПодсказка" id="404"/>
+												</LabelField>
+												<InputField name="МатериалыНоменклатура" id="96">
+													<DataPath>Объект.Материалы.Номенклатура</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыНоменклатураКонтекстноеМеню" id="97"/>
+													<ExtendedTooltip name="МатериалыНоменклатураРасширеннаяПодсказка" id="405"/>
+												</InputField>
+												<InputField name="МатериалыХарактеристика" id="99">
+													<DataPath>Объект.Материалы.Характеристика</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыХарактеристикаКонтекстноеМеню" id="100"/>
+													<ExtendedTooltip name="МатериалыХарактеристикаРасширеннаяПодсказка" id="406"/>
+												</InputField>
+												<InputField name="МатериалыКоличество" id="102">
+													<DataPath>Объект.Материалы.Количество</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыКоличествоКонтекстноеМеню" id="103"/>
+													<ExtendedTooltip name="МатериалыКоличествоРасширеннаяПодсказка" id="407"/>
+												</InputField>
+												<InputField name="МатериалыКодБухг" id="105">
+													<DataPath>Объект.Материалы.КодБухг</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыКодБухгКонтекстноеМеню" id="106"/>
+													<ExtendedTooltip name="МатериалыКодБухгРасширеннаяПодсказка" id="408"/>
+												</InputField>
+												<InputField name="МатериалыСписаниеНаМатериал" id="108">
+													<DataPath>Объект.Материалы.СписаниеНаМатериал</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="МатериалыСписаниеНаМатериалКонтекстноеМеню" id="109"/>
+													<ExtendedTooltip name="МатериалыСписаниеНаМатериалРасширеннаяПодсказка" id="409"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОбменЗапчастями" id="151">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница обмен запчастями</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница обмен запчастями</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаОбменЗапчастямиРасширеннаяПодсказка" id="410"/>
+					<ChildItems>
+						<UsualGroup name="Обмен" id="153">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обмен комплектующими между</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обмен комплектующими. Используйте кнопки со стрелками для переноса комплектующих</v8:content>
+								</v8:item>
+							</ToolTip>
+							<VerticalStretch>false</VerticalStretch>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ОбменРасширеннаяПодсказка" id="411"/>
+							<ChildItems>
+								<UsualGroup name="Группа3" id="462">
+									<Group>AlwaysHorizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="463"/>
+									<ChildItems>
+										<UsualGroup name="Техника1" id="155">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Техника</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Техника</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>StrongSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Техника1РасширеннаяПодсказка" id="412"/>
+											<ChildItems>
+												<InputField name="ОбменОбъект1" id="157">
+													<DataPath>Объект.Объект1</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Техника</v8:content>
+														</v8:item>
+													</Title>
+													<TitleFont ref="style:TextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<OpenButton>true</OpenButton>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="ОбменОбъект1КонтекстноеМеню" id="158"/>
+													<ExtendedTooltip name="ОбменОбъект1РасширеннаяПодсказка" id="413"/>
+													<Events>
+														<Event name="OnChange">Объект1ПриИзменении</Event>
+														<Event name="StartChoice">ОбменОбъект1НачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelField name="ОбменНоменклатура1" id="160">
+													<DataPath>Номенклатура1</DataPath>
+													<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<ContextMenu name="ОбменНоменклатура1КонтекстноеМеню" id="161"/>
+													<ExtendedTooltip name="ОбменНоменклатура1РасширеннаяПодсказка" id="414"/>
+												</LabelField>
+												<UsualGroup name="Группа2" id="217">
+													<Group>Horizontal</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="415"/>
+													<ChildItems>
+														<LabelField name="ОбменИнвентарныйНомер1" id="163">
+															<DataPath>ИнвентарныйНомер1</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Инв. №</v8:content>
+																</v8:item>
+															</Title>
+															<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+															<ContextMenu name="ОбменИнвентарныйНомер1КонтекстноеМеню" id="164"/>
+															<ExtendedTooltip name="ОбменИнвентарныйНомер1РасширеннаяПодсказка" id="416"/>
+														</LabelField>
+														<Button name="ПоказатьДоОбъект1" id="219">
+															<Type>UsualButton</Type>
+															<Visible>false</Visible>
+															<CommandName>Form.Command.ПоказатьДоОбъект1</CommandName>
+															<ExtendedTooltip name="ПоказатьДоОбъект1РасширеннаяПодсказка" id="417"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<Table name="ХарактеристикиОбъект1" id="179">
+													<Representation>List</Representation>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<FileDragMode>AsFile</FileDragMode>
+													<DataPath>ХарактеристикиОбъект1</DataPath>
+													<CommandSet>
+														<ExcludedCommand>Add</ExcludedCommand>
+														<ExcludedCommand>CancelSearch</ExcludedCommand>
+														<ExcludedCommand>Change</ExcludedCommand>
+														<ExcludedCommand>Copy</ExcludedCommand>
+														<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+														<ExcludedCommand>Delete</ExcludedCommand>
+														<ExcludedCommand>EndEdit</ExcludedCommand>
+														<ExcludedCommand>Find</ExcludedCommand>
+														<ExcludedCommand>MoveDown</ExcludedCommand>
+														<ExcludedCommand>MoveUp</ExcludedCommand>
+														<ExcludedCommand>SelectAll</ExcludedCommand>
+														<ExcludedCommand>SortListAsc</ExcludedCommand>
+														<ExcludedCommand>SortListDesc</ExcludedCommand>
+													</CommandSet>
+													<SearchStringLocation>None</SearchStringLocation>
+													<ViewStatusLocation>None</ViewStatusLocation>
+													<SearchControlLocation>None</SearchControlLocation>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ХарактеристикиОбъект1КонтекстноеМеню" id="180"/>
+													<AutoCommandBar name="ХарактеристикиОбъект1КоманднаяПанель" id="181">
+														<Autofill>false</Autofill>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ХарактеристикиОбъект1РасширеннаяПодсказка" id="418"/>
+													<SearchStringAddition name="ХарактеристикиОбъект1СтрокаПоиска" id="419">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект1</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект1СтрокаПоискаКонтекстноеМеню" id="420"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект1СтрокаПоискаРасширеннаяПодсказка" id="421"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ХарактеристикиОбъект1СостояниеПросмотра" id="422">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект1</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект1СостояниеПросмотраКонтекстноеМеню" id="423"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект1СостояниеПросмотраРасширеннаяПодсказка" id="424"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ХарактеристикиОбъект1УправлениеПоиском" id="425">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект1</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект1УправлениеПоискомКонтекстноеМеню" id="426"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект1УправлениеПоискомРасширеннаяПодсказка" id="427"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<InputField name="ХарактеристикиОбъект1Объект" id="183">
+															<DataPath>ХарактеристикиОбъект1.Объект</DataPath>
+															<Visible>false</Visible>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект1ОбъектКонтекстноеМеню" id="184"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект1ОбъектРасширеннаяПодсказка" id="428"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект1Свойство" id="186">
+															<DataPath>ХарактеристикиОбъект1.Свойство</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект1СвойствоКонтекстноеМеню" id="187"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект1СвойствоРасширеннаяПодсказка" id="429"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект1НомерХар" id="189">
+															<DataPath>ХарактеристикиОбъект1.НомерХар</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект1НомерХарКонтекстноеМеню" id="190"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект1НомерХарРасширеннаяПодсказка" id="430"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект1Значение" id="192">
+															<DataPath>ХарактеристикиОбъект1.Значение</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект1ЗначениеКонтекстноеМеню" id="193"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект1ЗначениеРасширеннаяПодсказка" id="431"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Группа1" id="215">
+											<HorizontalStretch>false</HorizontalStretch>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ChildItemsWidth>Equal</ChildItemsWidth>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="432"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация1" id="225">
+													<Enabled>false</Enabled>
+													<Width>3</Width>
+													<Height>7</Height>
+													<SkipOnInput>true</SkipOnInput>
+													<ContextMenu name="Декорация1КонтекстноеМеню" id="226"/>
+													<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="433"/>
+												</LabelDecoration>
+												<Button name="ПереместитьВОбъект1" id="211">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.ПереместитьВОбъект1</CommandName>
+													<ExtendedTooltip name="ПереместитьВОбъект1РасширеннаяПодсказка" id="434"/>
+												</Button>
+												<Button name="ПереместитьВОбъект2" id="213">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.ПереместитьВОбъект2</CommandName>
+													<ExtendedTooltip name="ПереместитьВОбъект2РасширеннаяПодсказка" id="435"/>
+												</Button>
+												<LabelDecoration name="Декорация2" id="265">
+													<Enabled>false</Enabled>
+													<Width>3</Width>
+													<Height>3</Height>
+													<SkipOnInput>true</SkipOnInput>
+													<ContextMenu name="Декорация2КонтекстноеМеню" id="266"/>
+													<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="436"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Техника2" id="166">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Техника</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Техника</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>StrongSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Техника2РасширеннаяПодсказка" id="437"/>
+											<ChildItems>
+												<InputField name="ОбменОбъект2" id="168">
+													<DataPath>Объект.Объект2</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Техника</v8:content>
+														</v8:item>
+													</Title>
+													<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<OpenButton>true</OpenButton>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="ОбменОбъект2КонтекстноеМеню" id="169"/>
+													<ExtendedTooltip name="ОбменОбъект2РасширеннаяПодсказка" id="438"/>
+													<Events>
+														<Event name="OnChange">Объект2ПриИзменении</Event>
+														<Event name="StartChoice">ОбменОбъект2НачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelField name="ОбменНоменклатура2" id="171">
+													<DataPath>Номенклатура2</DataPath>
+													<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<ContextMenu name="ОбменНоменклатура2КонтекстноеМеню" id="172"/>
+													<ExtendedTooltip name="ОбменНоменклатура2РасширеннаяПодсказка" id="439"/>
+												</LabelField>
+												<UsualGroup name="Группа4" id="221">
+													<Group>Horizontal</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="440"/>
+													<ChildItems>
+														<LabelField name="ОбменИнвентарныйНомер2" id="174">
+															<DataPath>ИнвентарныйНомер2</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Инв. №</v8:content>
+																</v8:item>
+															</Title>
+															<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+															<ContextMenu name="ОбменИнвентарныйНомер2КонтекстноеМеню" id="175"/>
+															<ExtendedTooltip name="ОбменИнвентарныйНомер2РасширеннаяПодсказка" id="441"/>
+														</LabelField>
+														<Button name="ПоказатьДоОбъект2" id="223">
+															<Type>UsualButton</Type>
+															<Visible>false</Visible>
+															<CommandName>Form.Command.ПоказатьДоОбъект2</CommandName>
+															<ExtendedTooltip name="ПоказатьДоОбъект2РасширеннаяПодсказка" id="442"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+												<Table name="ХарактеристикиОбъект2" id="195">
+													<Representation>List</Representation>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<FileDragMode>AsFile</FileDragMode>
+													<DataPath>ХарактеристикиОбъект2</DataPath>
+													<CommandSet>
+														<ExcludedCommand>Add</ExcludedCommand>
+														<ExcludedCommand>CancelSearch</ExcludedCommand>
+														<ExcludedCommand>Change</ExcludedCommand>
+														<ExcludedCommand>Copy</ExcludedCommand>
+														<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+														<ExcludedCommand>Delete</ExcludedCommand>
+														<ExcludedCommand>EndEdit</ExcludedCommand>
+														<ExcludedCommand>Find</ExcludedCommand>
+														<ExcludedCommand>MoveDown</ExcludedCommand>
+														<ExcludedCommand>MoveUp</ExcludedCommand>
+														<ExcludedCommand>SelectAll</ExcludedCommand>
+														<ExcludedCommand>SortListAsc</ExcludedCommand>
+														<ExcludedCommand>SortListDesc</ExcludedCommand>
+													</CommandSet>
+													<SearchStringLocation>None</SearchStringLocation>
+													<ViewStatusLocation>None</ViewStatusLocation>
+													<SearchControlLocation>None</SearchControlLocation>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="ХарактеристикиОбъект2КонтекстноеМеню" id="196"/>
+													<AutoCommandBar name="ХарактеристикиОбъект2КоманднаяПанель" id="197">
+														<Autofill>false</Autofill>
+													</AutoCommandBar>
+													<ExtendedTooltip name="ХарактеристикиОбъект2РасширеннаяПодсказка" id="443"/>
+													<SearchStringAddition name="ХарактеристикиОбъект2СтрокаПоиска" id="444">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект2</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект2СтрокаПоискаКонтекстноеМеню" id="445"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект2СтрокаПоискаРасширеннаяПодсказка" id="446"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="ХарактеристикиОбъект2СостояниеПросмотра" id="447">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект2</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект2СостояниеПросмотраКонтекстноеМеню" id="448"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект2СостояниеПросмотраРасширеннаяПодсказка" id="449"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="ХарактеристикиОбъект2УправлениеПоиском" id="450">
+														<AdditionSource>
+															<Item>ХарактеристикиОбъект2</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="ХарактеристикиОбъект2УправлениеПоискомКонтекстноеМеню" id="451"/>
+														<ExtendedTooltip name="ХарактеристикиОбъект2УправлениеПоискомРасширеннаяПодсказка" id="452"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<InputField name="ХарактеристикиОбъект2Объект" id="199">
+															<DataPath>ХарактеристикиОбъект2.Объект</DataPath>
+															<Visible>false</Visible>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект2ОбъектКонтекстноеМеню" id="200"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект2ОбъектРасширеннаяПодсказка" id="453"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект2Свойство" id="202">
+															<DataPath>ХарактеристикиОбъект2.Свойство</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект2СвойствоКонтекстноеМеню" id="203"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект2СвойствоРасширеннаяПодсказка" id="454"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект2НомерХар" id="205">
+															<DataPath>ХарактеристикиОбъект2.НомерХар</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект2НомерХарКонтекстноеМеню" id="206"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект2НомерХарРасширеннаяПодсказка" id="455"/>
+														</InputField>
+														<InputField name="ХарактеристикиОбъект2Значение" id="208">
+															<DataPath>ХарактеристикиОбъект2.Значение</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ХарактеристикиОбъект2ЗначениеКонтекстноеМеню" id="209"/>
+															<ExtendedTooltip name="ХарактеристикиОбъект2ЗначениеРасширеннаяПодсказка" id="456"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="КраткоеОписание1" id="459">
+									<DataPath>Объект.КраткоеОписание</DataPath>
+									<ContextMenu name="КраткоеОписание1КонтекстноеМеню" id="460"/>
+									<ExtendedTooltip name="КраткоеОписание1РасширеннаяПодсказка" id="461"/>
+								</InputField>
+								<InputField name="ПричинаПростоя1" id="467">
+									<DataPath>1/0:7c1ae44c-682e-485c-8a1f-6db42dd5e4b5</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПричинаПростоя1КонтекстноеМеню" id="468"/>
+									<ExtendedTooltip name="ПричинаПростоя1РасширеннаяПодсказка" id="469"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Ремонт</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="Номенклатура1" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИнвентарныйНомер1" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инвентарный номер1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Номенклатура2" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип техники</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИнвентарныйНомер2" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инвентарный номер1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ХарактеристикиОбъект1" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характеристики объект1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Объект" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ОсновныеСредства</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Свойство" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свойство</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfCharacteristicTypesRef.ХарактеристикиТехники</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерХар" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер хар</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Значение" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:Characteristic.ХарактеристикиТехники</v8:TypeSet>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ХарактеристикиОбъект2" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Характеристики объект1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Объект" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ОсновныеСредства</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Свойство" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Свойство</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfCharacteristicTypesRef.ХарактеристикиТехники</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерХар" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер хар</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Значение" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:TypeSet>cfg:Characteristic.ХарактеристикиТехники</v8:TypeSet>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПереместитьВОбъект1" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&lt;</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить в объект1</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveLeft</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереместитьВОбъект1</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПереместитьВОбъект2" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>&gt;</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Переместить в объект2</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MoveRight</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПереместитьВОбъект2</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоказатьДоОбъект1" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ХарДо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать до объект1</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьДоОбъект1</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоказатьДоОбъект2" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ХарДо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать до объект2</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьДоОбъект2</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВРаботеВыполнить" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ExecuteTask</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВРаботеВыполнить</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВРаботеОтменить" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВРаботеОтменить</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыполненВРаботу" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Back</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыполненВРаботу</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытаПринять" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принять</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыта принять</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ИспользоватьПользовательскийМакет1</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытаПринять</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОтмененВРаботу" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Back</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗНОтмененВРаботу</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ОстаткиНаСкладах.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.ОтчетПоДвижениям</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="Сообщение" id="17">
+			<TextColor>style:SpecialTextColor</TextColor>
+			<Font ref="sys:DefaultGUIFont" height="14" kind="WindowsFont"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Редактирование существующих записей запрещено.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="СообщениеКонтекстноеМеню" id="18"/>
+			<ExtendedTooltip name="СообщениеРасширеннаяПодсказка" id="19"/>
+		</LabelDecoration>
+		<InputField name="Создал" id="71">
+			<DataPath>Запись.Создал</DataPath>
+			<Enabled>false</Enabled>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СоздалКонтекстноеМеню" id="72"/>
+			<ExtendedTooltip name="СоздалРасширеннаяПодсказка" id="73"/>
+		</InputField>
+		<InputField name="Изменил" id="77">
+			<DataPath>Запись.Изменил</DataPath>
+			<Enabled>false</Enabled>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИзменилКонтекстноеМеню" id="78"/>
+			<ExtendedTooltip name="ИзменилРасширеннаяПодсказка" id="79"/>
+		</InputField>
+		<UsualGroup name="ОснСр" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Осн ср</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Осн ср</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОснСрРасширеннаяПодсказка" id="20"/>
+			<ChildItems>
+				<InputField name="Период" id="1">
+					<DataPath>Запись.Period</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ОсновноеСредство" id="3">
+					<DataPath>Запись.ОсновноеСредство</DataPath>
+					<ContextMenu name="ОсновноеСредствоКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ОсновноеСредствоРасширеннаяПодсказка" id="22"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ИмяВСети" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя в сети</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя в сети</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ИмяВСетиРасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<InputField name="IP" id="5">
+					<DataPath>Запись.IP</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="IPКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="IPРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="Hostname" id="7">
+					<DataPath>Запись.Hostname</DataPath>
+					<Width>15</Width>
+					<ContextMenu name="HostnameКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="HostnameРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="OC" id="9">
+			<DataPath>Запись.OC</DataPath>
+			<ContextMenu name="OCКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="OCРасширеннаяПодсказка" id="26"/>
+		</InputField>
+		<InputField name="Login" id="11">
+			<DataPath>Запись.Login</DataPath>
+			<ContextMenu name="LoginКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="LoginРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="35">
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<InputField name="Password" id="13">
+					<DataPath>Запись.Password</DataPath>
+					<ContextMenu name="PasswordКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="PasswordРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<Button name="ГенерацияПароля" id="37">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Сгенерировать</CommandName>
+					<ExtendedTooltip name="ГенерацияПароляРасширеннаяПодсказка" id="38"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="39">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<CheckBoxField name="ВыходВИнтернет" id="29">
+					<DataPath>Запись.ВыходВИнтернет</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВыходВИнтернетКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ВыходВИнтернетРасширеннаяПодсказка" id="31"/>
+				</CheckBoxField>
+				<CheckBoxField name="Документооборот" id="32">
+					<DataPath>Запись.Документооборот</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ДокументооборотКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ДокументооборотРасширеннаяПодсказка" id="34"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаУдаленныйДоступ" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа удаленный доступ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа удаленный доступ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>None</ToolTipRepresentation>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаУдаленныйДоступРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<UsualGroup name="Группа4" id="66">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="67"/>
+					<ChildItems>
+						<CheckBoxField name="УдаленныйДоступ" id="43">
+							<DataPath>Запись.УдаленныйДоступ</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УдаленныйДоступКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="УдаленныйДоступРасширеннаяПодсказка" id="45"/>
+							<Events>
+								<Event name="OnChange">УдаленныйДоступПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="VPN" id="58">
+							<DataPath>Запись.VPN</DataPath>
+							<Visible>false</Visible>
+							<UserVisible>
+								<xr:Common>true</xr:Common>
+								<xr:Value name="Role.АдминистраторСистемы">false</xr:Value>
+								<xr:Value name="Role.Администрирование">false</xr:Value>
+								<xr:Value name="Role.БазовыеПрава">false</xr:Value>
+								<xr:Value name="Role.Бюджет">false</xr:Value>
+								<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">false</xr:Value>
+								<xr:Value name="Role.ВыполнениеСинхронизацииДанных">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеЗаданий">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеОпросов">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеПользователей">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеСтранМира">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">false</xr:Value>
+								<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">false</xr:Value>
+								<xr:Value name="Role.Закупки">false</xr:Value>
+								<xr:Value name="Role.ЗапускAutomation">false</xr:Value>
+								<xr:Value name="Role.ЗапускВебКлиента">false</xr:Value>
+								<xr:Value name="Role.ЗапускВнешнегоСоединения">false</xr:Value>
+								<xr:Value name="Role.ЗапускТолстогоКлиента">false</xr:Value>
+								<xr:Value name="Role.ЗапускТонкогоКлиента">false</xr:Value>
+								<xr:Value name="Role.ИзменениеВыполнениеЗадач">false</xr:Value>
+								<xr:Value name="Role.ИзменениеДополнительныхСведений">false</xr:Value>
+								<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">false</xr:Value>
+								<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">false</xr:Value>
+								<xr:Value name="Role.ИзменениеТекущегоПользователя">false</xr:Value>
+								<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">false</xr:Value>
+								<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеВариантовОтчетов">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеЗаметок">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеИнформационногоЦентра">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеНапоминаний">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеТекущихДел">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">false</xr:Value>
+								<xr:Value name="Role.ИспользованиеЭП">false</xr:Value>
+								<xr:Value name="Role.НастройкаИОценкаПроизводительности">false</xr:Value>
+								<xr:Value name="Role.НастройкаСинхронизацииДанных">false</xr:Value>
+								<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">false</xr:Value>
+								<xr:Value name="Role.ОбщиеБазы">false</xr:Value>
+								<xr:Value name="Role.ОтчетностьВБухгалтерию">false</xr:Value>
+								<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">false</xr:Value>
+								<xr:Value name="Role.ПолныеПрава">false</xr:Value>
+								<xr:Value name="Role.ПользовательСБазовымиПравами">false</xr:Value>
+								<xr:Value name="Role.ПравоСписанияСоСклада">false</xr:Value>
+								<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">false</xr:Value>
+								<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
+								<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
+								<xr:Value name="Role.РаботаСПапкамиФайлов">false</xr:Value>
+								<xr:Value name="Role.РедактированиеРеквизитовОбъектов">false</xr:Value>
+								<xr:Value name="Role.РежимВсеФункции">false</xr:Value>
+								<xr:Value name="Role.СохранениеДанныхПользователя">false</xr:Value>
+								<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">false</xr:Value>
+								<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">false</xr:Value>
+								<xr:Value name="Role.УдаленныйДоступОбменСообщениями">false</xr:Value>
+								<xr:Value name="Role.ЧтениеБазовойНСИ">false</xr:Value>
+								<xr:Value name="Role.ЧтениеВерсийОбъектов">false</xr:Value>
+								<xr:Value name="Role.ЧтениеВнешнихПользователей">false</xr:Value>
+								<xr:Value name="Role.ЧтениеДополнительныхСведений">false</xr:Value>
+								<xr:Value name="Role.ЧтениеЗаданий">false</xr:Value>
+								<xr:Value name="Role.ЧтениеЗадач">false</xr:Value>
+								<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">false</xr:Value>
+								<xr:Value name="Role.ЧтениеОбщейБазовойНСИ">false</xr:Value>
+								<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">false</xr:Value>
+								<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+								<xr:Value name="Role.ЧтениеФизическихЛиц">false</xr:Value>
+								<xr:Value name="Role.ПроверкаТехники">false</xr:Value>
+								<xr:Value name="Role.ПроверкаУдаленногоДоступа">false</xr:Value>
+								<xr:Value name="Role.ПроверкаУдаленногоДоступа_СетевыеПараметры">true</xr:Value>
+							</UserVisible>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="VPNКонтекстноеМеню" id="59"/>
+							<ExtendedTooltip name="VPNРасширеннаяПодсказка" id="60"/>
+						</CheckBoxField>
+						<CheckBoxField name="ЗапретНаСпящийРежим" id="68">
+							<DataPath>Запись.ЗапретНаСпящийРежим</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЗапретНаСпящийРежимКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="ЗапретНаСпящийРежимРасширеннаяПодсказка" id="70"/>
+						</CheckBoxField>
+						<CheckBoxField name="ОграничитьДоступ" id="74">
+							<DataPath>Запись.ОграничитьДоступ</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОграничитьДоступКонтекстноеМеню" id="75"/>
+							<ExtendedTooltip name="ОграничитьДоступРасширеннаяПодсказка" id="76"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа3" id="64">
+					<Visible>false</Visible>
+					<UserVisible>
+						<xr:Common>true</xr:Common>
+						<xr:Value name="Role.АдминистраторСистемы">false</xr:Value>
+						<xr:Value name="Role.Администрирование">false</xr:Value>
+						<xr:Value name="Role.БазовыеПрава">false</xr:Value>
+						<xr:Value name="Role.Бюджет">false</xr:Value>
+						<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">false</xr:Value>
+						<xr:Value name="Role.ВыполнениеСинхронизацииДанных">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеЗаданий">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОпросов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеПользователей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеСтранМира">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">false</xr:Value>
+						<xr:Value name="Role.Закупки">false</xr:Value>
+						<xr:Value name="Role.ЗапускAutomation">false</xr:Value>
+						<xr:Value name="Role.ЗапускВебКлиента">false</xr:Value>
+						<xr:Value name="Role.ЗапускВнешнегоСоединения">false</xr:Value>
+						<xr:Value name="Role.ЗапускТолстогоКлиента">false</xr:Value>
+						<xr:Value name="Role.ЗапускТонкогоКлиента">false</xr:Value>
+						<xr:Value name="Role.ИзменениеВыполнениеЗадач">false</xr:Value>
+						<xr:Value name="Role.ИзменениеДополнительныхСведений">false</xr:Value>
+						<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">false</xr:Value>
+						<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">false</xr:Value>
+						<xr:Value name="Role.ИзменениеТекущегоПользователя">false</xr:Value>
+						<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">false</xr:Value>
+						<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеВариантовОтчетов">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеЗаметок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеИнформационногоЦентра">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеНапоминаний">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеТекущихДел">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеЭП">false</xr:Value>
+						<xr:Value name="Role.НастройкаИОценкаПроизводительности">false</xr:Value>
+						<xr:Value name="Role.НастройкаСинхронизацииДанных">false</xr:Value>
+						<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">false</xr:Value>
+						<xr:Value name="Role.ОбщиеБазы">false</xr:Value>
+						<xr:Value name="Role.ОтчетностьВБухгалтерию">false</xr:Value>
+						<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">false</xr:Value>
+						<xr:Value name="Role.ПолныеПрава">false</xr:Value>
+						<xr:Value name="Role.ПользовательСБазовымиПравами">false</xr:Value>
+						<xr:Value name="Role.ПравоСписанияСоСклада">false</xr:Value>
+						<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">false</xr:Value>
+						<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
+						<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
+						<xr:Value name="Role.РаботаСПапкамиФайлов">false</xr:Value>
+						<xr:Value name="Role.РедактированиеРеквизитовОбъектов">false</xr:Value>
+						<xr:Value name="Role.РежимВсеФункции">false</xr:Value>
+						<xr:Value name="Role.СохранениеДанныхПользователя">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступОбменСообщениями">false</xr:Value>
+						<xr:Value name="Role.ЧтениеБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ЧтениеВерсийОбъектов">false</xr:Value>
+						<xr:Value name="Role.ЧтениеВнешнихПользователей">false</xr:Value>
+						<xr:Value name="Role.ЧтениеДополнительныхСведений">false</xr:Value>
+						<xr:Value name="Role.ЧтениеЗаданий">false</xr:Value>
+						<xr:Value name="Role.ЧтениеЗадач">false</xr:Value>
+						<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">false</xr:Value>
+						<xr:Value name="Role.ЧтениеОбщейБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">false</xr:Value>
+						<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ЧтениеФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ПроверкаТехники">false</xr:Value>
+						<xr:Value name="Role.ПроверкаУдаленногоДоступа">false</xr:Value>
+						<xr:Value name="Role.ПроверкаУдаленногоДоступа_СетевыеПараметры">true</xr:Value>
+					</UserVisible>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="65"/>
+					<ChildItems>
+						<InputField name="ПериодДействияС" id="46">
+							<DataPath>Запись.ПериодДействияС</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодДействияСКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="ПериодДействияСРасширеннаяПодсказка" id="48"/>
+						</InputField>
+						<InputField name="ПериодДействияПо" id="49">
+							<DataPath>Запись.ПериодДействияПо</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПериодДействияПоКонтекстноеМеню" id="50"/>
+							<ExtendedTooltip name="ПериодДействияПоРасширеннаяПодсказка" id="51"/>
+						</InputField>
+						<InputField name="IDУдаленки" id="52">
+							<DataPath>Запись.IDУдаленки</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="IDУдаленкиКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="IDУдаленкиРасширеннаяПодсказка" id="54"/>
+						</InputField>
+						<InputField name="PasswordID" id="55">
+							<DataPath>Запись.PasswordID</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="PasswordIDКонтекстноеМеню" id="56"/>
+							<ExtendedTooltip name="PasswordIDРасширеннаяПодсказка" id="57"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="61">
+			<DataPath>Запись.Комментарий</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="63"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СетевыеПараметры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сгенерировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сгенерировать</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+</Form>

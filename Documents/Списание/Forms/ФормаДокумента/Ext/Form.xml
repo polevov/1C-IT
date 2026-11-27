@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="30">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1ExtendedTooltip" id="37"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерExtendedTooltip" id="38"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаExtendedTooltip" id="39"/>
+				</InputField>
+				<InputField name="Склад" id="7">
+					<DataPath>Объект.Склад</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СкладКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="СкладExtendedTooltip" id="40"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ВидОперации" id="5">
+			<DataPath>Объект.ВидОперации</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидОперацииКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ВидОперацииExtendedTooltip" id="41"/>
+		</InputField>
+		<CheckBoxField name="ДанныеПрошлойВерсии" id="11">
+			<DataPath>Объект.ДанныеПрошлойВерсии</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ДанныеПрошлойВерсииКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="ДанныеПрошлойВерсииExtendedTooltip" id="42"/>
+		</CheckBoxField>
+		<InputField name="НаправлениеСписания" id="67">
+			<DataPath>НаправлениеСписания</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение для заполнения колонки "Направление списания" табличной части документа. Автоматически подставляется при добавлении новой строки. </v8:content>
+				</v8:item>
+			</ToolTip>
+			<ContextMenu name="НаправлениеСписанияКонтекстноеМеню" id="68"/>
+			<ExtendedTooltip name="НаправлениеСписанияРасширеннаяПодсказка" id="69"/>
+		</InputField>
+		<Table name="Список" id="15">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Список</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокКонтекстноеМеню" id="16"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="17">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="СписокОбщаяКомандаОстаткиНаСкладе" id="31">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.ОстаткиНаСкладе</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выбрать материалы</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СписокОбщаяКомандаОстаткиНаСкладеExtendedTooltip" id="43"/>
+					</Button>
+					<Button name="СписокУдалить" id="32">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.Delete</CommandName>
+						<ExtendedTooltip name="СписокУдалитьExtendedTooltip" id="44"/>
+					</Button>
+					<Button name="СписокСортироватьСписокПоВозрастанию" id="33">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.SortListAsc</CommandName>
+						<ExtendedTooltip name="СписокСортироватьСписокПоВозрастаниюExtendedTooltip" id="45"/>
+					</Button>
+					<Button name="СписокСортироватьСписокПоУбыванию" id="34">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.SortListDesc</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="СписокСортироватьСписокПоУбываниюExtendedTooltip" id="46"/>
+					</Button>
+					<Button name="СписокВывестиСписок" id="35">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.OutputList</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="СписокВывестиСписокExtendedTooltip" id="47"/>
+					</Button>
+					<Button name="СписокКопироватьВБуферОбмена" id="36">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Список.StandardCommand.CopyToClipboard</CommandName>
+						<ExtendedTooltip name="СписокКопироватьВБуферОбменаExtendedTooltip" id="48"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокExtendedTooltip" id="49"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="58">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="59"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="60"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="61">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="62"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="63"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="64">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="65"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="66"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СписокНомерСтроки" id="18">
+					<DataPath>Объект.Список.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокНомерСтрокиКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="СписокНомерСтрокиExtendedTooltip" id="50"/>
+				</LabelField>
+				<InputField name="СписокОбъектСписания" id="20">
+					<DataPath>Объект.Список.Характеристика</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокОбъектСписанияКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СписокОбъектСписанияExtendedTooltip" id="51"/>
+				</InputField>
+				<InputField name="СписокКодБухг" id="28">
+					<DataPath>Объект.Список.КодБухг</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокКодБухгКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="СписокКодБухгExtendedTooltip" id="55"/>
+				</InputField>
+				<InputField name="СписокКоличество" id="22">
+					<DataPath>Объект.Список.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокКоличествоКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СписокКоличествоExtendedTooltip" id="52"/>
+				</InputField>
+				<InputField name="СписокНаправлениеСписания" id="24">
+					<DataPath>Объект.Список.НаправлениеСписания</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокНаправлениеСписанияКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="СписокНаправлениеСписанияExtendedTooltip" id="53"/>
+				</InputField>
+				<InputField name="СписокПричинаСписания" id="26">
+					<DataPath>Объект.Список.ПричинаСписания</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокПричинаСписанияКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СписокПричинаСписанияExtendedTooltip" id="54"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Ответственный" id="13">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="56"/>
+		</InputField>
+		<InputField name="Комментарий" id="9">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="КомментарийExtendedTooltip" id="57"/>
+		</InputField>
+		<CheckBoxField name="ЗагруженоИзERP" id="70">
+			<DataPath>Объект.ЗагруженоИзERP</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЗагруженоИзERPКонтекстноеМеню" id="71"/>
+			<ExtendedTooltip name="ЗагруженоИзERPРасширеннаяПодсказка" id="72"/>
+		</CheckBoxField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Списание</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="НаправлениеСписания" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Направление списания</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ОстаткиНаСкладах.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

@@ -1,0 +1,616 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаФильтр" id="47">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа фильтр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаФильтрРасширеннаяПодсказка" id="94"/>
+			<ChildItems>
+				<UsualGroup name="Группа1" id="74">
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="95"/>
+					<ChildItems>
+						<InputField name="ФильтрИнвентарныйНомер" id="52">
+							<DataPath>ФильтрИнвентарныйНомер</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Инв.№</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ФильтрИнвентарныйНомерКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="ФильтрИнвентарныйНомерРасширеннаяПодсказка" id="96"/>
+							<Events>
+								<Event name="OnChange">ФильтрИнвентарныйНомерПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ФильтрНоменклатура" id="49">
+							<DataPath>ФильтрНоменклатура</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип техники</v8:content>
+								</v8:item>
+							</Title>
+							<ClearButton>true</ClearButton>
+							<ContextMenu name="ФильтрНоменклатураКонтекстноеМеню" id="50"/>
+							<ExtendedTooltip name="ФильтрНоменклатураРасширеннаяПодсказка" id="97"/>
+							<Events>
+								<Event name="OnChange">ФильтрНоменклатураПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2" id="76">
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="98"/>
+					<ChildItems>
+						<InputField name="ФильтрНаименование" id="55">
+							<DataPath>ФильтрНаименование</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Наименование</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ФильтрНаименованиеКонтекстноеМеню" id="56"/>
+							<ExtendedTooltip name="ФильтрНаименованиеРасширеннаяПодсказка" id="99"/>
+							<Events>
+								<Event name="OnChange">ФильтрНаименованиеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ФильтрМОЛ" id="67">
+							<DataPath>ФильтрМОЛ</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>МОЛ</v8:content>
+								</v8:item>
+							</Title>
+							<ClearButton>true</ClearButton>
+							<ContextMenu name="ФильтрМОЛКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ФильтрМОЛРасширеннаяПодсказка" id="100"/>
+							<Events>
+								<Event name="OnChange">ФильтрМОЛПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа3" id="70">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа3</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа3</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="101"/>
+					<ChildItems>
+						<InputField name="ФильтрHostname" id="58">
+							<DataPath>ФильтрHostname</DataPath>
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Hostname</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ФильтрHostnameКонтекстноеМеню" id="59"/>
+							<ExtendedTooltip name="ФильтрHostnameРасширеннаяПодсказка" id="102"/>
+							<Events>
+								<Event name="OnChange">ФильтрHostnameПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ФильтрМестоЭксплуатации" id="61">
+							<DataPath>ФильтрМестоЭксплуатации</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Место экспл.</v8:content>
+								</v8:item>
+							</Title>
+							<ClearButton>true</ClearButton>
+							<ContextMenu name="ФильтрМестоЭксплуатацииКонтекстноеМеню" id="62"/>
+							<ExtendedTooltip name="ФильтрМестоЭксплуатацииРасширеннаяПодсказка" id="103"/>
+							<Events>
+								<Event name="OnChange">ФильтрМестоЭксплуатацииПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Отбор" id="137">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОтборРасширеннаяПодсказка" id="138"/>
+		</UsualGroup>
+		<CommandBar name="КоманднаяПанельСписок" id="135">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель список</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель список</v8:content>
+				</v8:item>
+			</ToolTip>
+			<CommandSource>Item.Список</CommandSource>
+			<ExtendedTooltip name="КоманднаяПанельСписокРасширеннаяПодсказка" id="136"/>
+			<ChildItems>
+				<Button name="ФормаПоказыватьАрхив" id="78">
+					<Type>CommandBarButton</Type>
+					<Visible>false</Visible>
+					<CommandName>Form.Command.ПоказыватьАрхив</CommandName>
+					<ExtendedTooltip name="ФормаПоказыватьАрхивРасширеннаяПодсказка" id="109"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<Table name="Список" id="1">
+			<ChoiceMode>true</ChoiceMode>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="110"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="111">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="112"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="113"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="114">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="115"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="116"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="117">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="118"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="119"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="ValueChoice">СписокВыборЗначения</Event>
+				<Event name="Selection">СписокВыбор</Event>
+				<Event name="ChoiceProcessing">СписокОбработкаВыбора</Event>
+			</Events>
+			<ChildItems>
+				<CheckBoxField name="Актуальность" id="23">
+					<DataPath>Список.Актуальность</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>А</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="АктуальностьКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="АктуальностьРасширеннаяПодсказка" id="120"/>
+				</CheckBoxField>
+				<LabelField name="Ссылка" id="20">
+					<DataPath>~Список.Ref</DataPath>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="121"/>
+				</LabelField>
+				<LabelField name="Номенклатура" id="38">
+					<DataPath>Список.Номенклатура</DataPath>
+					<ContextMenu name="НоменклатураКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="122"/>
+				</LabelField>
+				<LabelField name="ИнвентарныйНомер" id="26">
+					<DataPath>Список.ИнвентарныйНомер</DataPath>
+					<ContextMenu name="ИнвентарныйНомерКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ИнвентарныйНомерРасширеннаяПодсказка" id="123"/>
+				</LabelField>
+				<LabelField name="Hostname" id="5">
+					<Width>15</Width>
+					<ContextMenu name="HostnameКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="HostnameРасширеннаяПодсказка" id="124"/>
+				</LabelField>
+				<LabelField name="НаименованиеПолное" id="35">
+					<DataPath>Список.НаименованиеПолное</DataPath>
+					<ContextMenu name="НаименованиеПолноеКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="НаименованиеПолноеРасширеннаяПодсказка" id="125"/>
+				</LabelField>
+				<LabelField name="Характеристика" id="44">
+					<DataPath>Список.Характеристика</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="ХарактеристикаКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ХарактеристикаРасширеннаяПодсказка" id="126"/>
+				</LabelField>
+				<LabelField name="МестоЭксплуатации" id="29">
+					<DataPath>Список.МестоЭксплуатации</DataPath>
+					<ContextMenu name="МестоЭксплуатацииКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="МестоЭксплуатацииРасширеннаяПодсказка" id="127"/>
+				</LabelField>
+				<LabelField name="Пользователь" id="41">
+					<DataPath>Список.Пользователь</DataPath>
+					<ContextMenu name="ПользовательКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ПользовательРасширеннаяПодсказка" id="128"/>
+				</LabelField>
+				<LabelField name="МОЛ" id="32">
+					<DataPath>Список.МОЛ</DataPath>
+					<ContextMenu name="МОЛКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="МОЛРасширеннаяПодсказка" id="129"/>
+				</LabelField>
+				<LabelField name="IP" id="8">
+					<ContextMenu name="IPКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="IPРасширеннаяПодсказка" id="130"/>
+				</LabelField>
+				<LabelField name="Login" id="11">
+					<Width>15</Width>
+					<ContextMenu name="LoginКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="LoginРасширеннаяПодсказка" id="131"/>
+				</LabelField>
+				<LabelField name="Password" id="17">
+					<ContextMenu name="PasswordКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="PasswordРасширеннаяПодсказка" id="132"/>
+				</LabelField>
+				<LabelField name="OC" id="14">
+					<Width>15</Width>
+					<ContextMenu name="OCКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="OCРасширеннаяПодсказка" id="133"/>
+				</LabelField>
+				<LabelField name="Примечание" id="92">
+					<DataPath>Список.Примечание</DataPath>
+					<Width>15</Width>
+					<ContextMenu name="ПримечаниеКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ПримечаниеРасширеннаяПодсказка" id="134"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.КодБухг</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СправочникОсновныеСредства.Ссылка КАК Ссылка,
+	СправочникОсновныеСредства.Характеристика КАК Характеристика,
+	СправочникОсновныеСредства.Номенклатура КАК Номенклатура,
+	СправочникОсновныеСредства.ИнвентарныйНомер КАК ИнвентарныйНомер,
+	СправочникОсновныеСредства.НаименованиеПолное КАК НаименованиеПолное,
+	СправочникОсновныеСредства.Актуальность КАК Актуальность,
+	ОсновныеСредстваМОЛСрезПоследних.МОЛ КАК МОЛ,
+	МестаЭксплуатацииСрезПоследних.Пользователь КАК Пользователь,
+	МестаЭксплуатацииСрезПоследних.МестоЭксплуатации КАК МестоЭксплуатации,
+	СправочникОсновныеСредства.ПометкаУдаления КАК ПометкаУдаления,
+	СправочникОсновныеСредства.Примечание КАК Примечание,
+	СправочникОсновныеСредства.КодБухг КАК КодБухг
+ИЗ
+	Справочник.ОсновныеСредства КАК СправочникОсновныеСредства
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.МестаЭксплуатации.СрезПоследних КАК МестаЭксплуатацииСрезПоследних
+		ПО (МестаЭксплуатацииСрезПоследних.ОсновноеСредство = СправочникОсновныеСредства.Ссылка)
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.ОсновныеСредстваМОЛ.СрезПоследних КАК ОсновныеСредстваМОЛСрезПоследних
+		ПО (ОсновныеСредстваМОЛСрезПоследних.ОсновноеСредство = СправочникОсновныеСредства.Ссылка)</QueryText>
+				<MainTable>Catalog.ОсновныеСредства</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">ИнвентарныйНомер</dcsset:left>
+							<dcsset:comparisonType>Contains</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string"/>
+							<dcsset:userSettingID>81148678-6099-4ce6-8b60-ffae62fc12d1</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Инв. №</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Номенклатура</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>100e02cd-f8e0-44dc-af7e-7cdb44e51365</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">МестоЭксплуатации</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>0ff6f93f-c7b5-462d-ba90-8e817bb68547</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Место</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Пользователь</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>879a5702-292c-4206-8f62-43d279d3d484</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пользователь</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">МОЛ</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:userSettingID>5a990c86-3677-4b9c-b2aa-b48745a7ac7f</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>МОЛ</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Ссылка.Актуальность</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+							<dcsset:presentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Не показывать архив</v8:content>
+								</v8:item>
+							</dcsset:presentation>
+							<dcsset:userSettingID>a3c80de0-776b-42a8-8397-42d737f6f838</dcsset:userSettingID>
+							<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Не показывать архив</v8:content>
+								</v8:item>
+							</dcsset:userSettingPresentation>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ФильтрНоменклатура" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрИнвентарныйНомер" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр инвентарный номер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрМестоЭксплуатации" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр место эксплуатации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.МестаЭксплуатации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрПользователь" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрМОЛ" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр МОЛ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрHostname" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр hostname</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ФильтрНаименование" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Фильтр наименование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказыватьАрхив" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать архив</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Документ" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ОбменПервыйОбъект" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обмен первый объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ОсновныеСредства</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПоказыватьАрхив" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать архив</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать архив</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказыватьАрхив</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

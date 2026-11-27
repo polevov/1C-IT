@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="38">
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="44"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="45"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="Ответственный" id="9">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="47"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="ДанныеПрошлойВерсии" id="5">
+			<DataPath>Объект.ДанныеПрошлойВерсии</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ДанныеПрошлойВерсииКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ДанныеПрошлойВерсииРасширеннаяПодсказка" id="48"/>
+		</CheckBoxField>
+		<InputField name="ДокБух2" id="77">
+			<DataPath>1/0:db40c098-2835-4ac5-b82c-ae1320f8eafc</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ДокБух2КонтекстноеМеню" id="78"/>
+			<ExtendedTooltip name="ДокБух2РасширеннаяПодсказка" id="79"/>
+		</InputField>
+		<Table name="СписокТехники" id="11">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.СписокТехники</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокТехникиКонтекстноеМеню" id="12"/>
+			<AutoCommandBar name="СписокТехникиКоманднаяПанель" id="13"/>
+			<ExtendedTooltip name="СписокТехникиРасширеннаяПодсказка" id="49"/>
+			<SearchStringAddition name="СписокТехникиСтрокаПоиска" id="50">
+				<AdditionSource>
+					<Item>СписокТехники</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокТехникиСтрокаПоискаКонтекстноеМеню" id="51"/>
+				<ExtendedTooltip name="СписокТехникиСтрокаПоискаРасширеннаяПодсказка" id="52"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокТехникиСостояниеПросмотра" id="53">
+				<AdditionSource>
+					<Item>СписокТехники</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокТехникиСостояниеПросмотраКонтекстноеМеню" id="54"/>
+				<ExtendedTooltip name="СписокТехникиСостояниеПросмотраРасширеннаяПодсказка" id="55"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокТехникиУправлениеПоиском" id="56">
+				<AdditionSource>
+					<Item>СписокТехники</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокТехникиУправлениеПоискомКонтекстноеМеню" id="57"/>
+				<ExtendedTooltip name="СписокТехникиУправлениеПоискомРасширеннаяПодсказка" id="58"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СписокТехникиНомерСтроки" id="14">
+					<DataPath>Объект.СписокТехники.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиНомерСтрокиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="СписокТехникиНомерСтрокиРасширеннаяПодсказка" id="59"/>
+				</LabelField>
+				<InputField name="СписокТехникиНоменклатура" id="40">
+					<DataPath>Объект.СписокТехники.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиНоменклатураКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="СписокТехникиНоменклатураРасширеннаяПодсказка" id="60"/>
+				</InputField>
+				<InputField name="СписокТехникиХарактеристика" id="16">
+					<DataPath>Объект.СписокТехники.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиХарактеристикаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СписокТехникиХарактеристикаРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="СписокТехникиИнвентарныйНомер" id="18">
+					<DataPath>Объект.СписокТехники.ИнвентарныйНомер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиИнвентарныйНомерКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="СписокТехникиИнвентарныйНомерРасширеннаяПодсказка" id="62"/>
+				</InputField>
+				<InputField name="СписокТехникиМестоЭксплуатации" id="20">
+					<DataPath>Объект.СписокТехники.МестоЭксплуатации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиМестоЭксплуатацииКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СписокТехникиМестоЭксплуатацииРасширеннаяПодсказка" id="63"/>
+				</InputField>
+				<InputField name="СписокТехникиМОЛ" id="22">
+					<DataPath>Объект.СписокТехники.МОЛ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиМОЛКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СписокТехникиМОЛРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="СписокТехникиПорядокУчетаБУ" id="71">
+					<DataPath>Объект.СписокТехники.ПорядокУчетаБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиПорядокУчетаБУКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="СписокТехникиПорядокУчетаБУРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="СписокТехникиПорядокУчетаНУ" id="74">
+					<DataPath>Объект.СписокТехники.ПорядокУчетаНУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиПорядокУчетаНУКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="СписокТехникиПорядокУчетаНУРасширеннаяПодсказка" id="76"/>
+				</InputField>
+				<InputField name="СписокТехникиКодБухг" id="24">
+					<DataPath>Объект.СписокТехники.КодБухг</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиКодБухгКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="СписокТехникиКодБухгРасширеннаяПодсказка" id="65"/>
+				</InputField>
+				<InputField name="СписокТехникиДокБух" id="42">
+					<DataPath>Объект.СписокТехники.ДокБух</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиДокБухКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="СписокТехникиДокБухРасширеннаяПодсказка" id="66"/>
+				</InputField>
+				<InputField name="СписокТехникиНомерСтрокиДокБух" id="68">
+					<DataPath>Объект.СписокТехники.НомерСтрокиДокБух</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+						<xr:Value name="Role.АдминистраторСистемы">true</xr:Value>
+						<xr:Value name="Role.Администрирование">true</xr:Value>
+						<xr:Value name="Role.БазовыеПрава">false</xr:Value>
+						<xr:Value name="Role.ВыводНаПринтерФайлБуферОбмена">false</xr:Value>
+						<xr:Value name="Role.ВыполнениеСинхронизацииДанных">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВариантовОтчетов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВзаимодействий">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеВнешнихПользователей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеДополнительныхОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеЗаданий">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОбщейБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОпросов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеОтветовНаВопросыАнкет">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеПользователей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеРассылокОтчетов">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеРолейИсполнителей">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеСтранМира">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ДобавлениеИзменениеШаблоновАнкет">false</xr:Value>
+						<xr:Value name="Role.ЗапускAutomation">false</xr:Value>
+						<xr:Value name="Role.ЗапускВебКлиента">false</xr:Value>
+						<xr:Value name="Role.ЗапускВнешнегоСоединения">false</xr:Value>
+						<xr:Value name="Role.ЗапускТолстогоКлиента">false</xr:Value>
+						<xr:Value name="Role.ЗапускТонкогоКлиента">false</xr:Value>
+						<xr:Value name="Role.ИзменениеВыполнениеЗадач">false</xr:Value>
+						<xr:Value name="Role.ИзменениеДополнительныхСведений">false</xr:Value>
+						<xr:Value name="Role.ИзменениеМакетовПечатныхФорм">false</xr:Value>
+						<xr:Value name="Role.ИзменениеТекущегоВнешнегоПользователя">false</xr:Value>
+						<xr:Value name="Role.ИзменениеТекущегоПользователя">false</xr:Value>
+						<xr:Value name="Role.ИзменениеУчастниковГруппДоступа">false</xr:Value>
+						<xr:Value name="Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеВариантовОтчетов">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеДополнительныхОтчетовИОбработок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеЗаметок">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеИнформационногоЦентра">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеНапоминаний">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеСтруктурыПодчиненности">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеТекущихДел">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеУчетныхЗаписейЭлектроннойПочты">false</xr:Value>
+						<xr:Value name="Role.ИспользованиеЭП">false</xr:Value>
+						<xr:Value name="Role.НастройкаИОценкаПроизводительности">false</xr:Value>
+						<xr:Value name="Role.НастройкаСинхронизацииДанных">false</xr:Value>
+						<xr:Value name="Role.ОбновлениеКонфигурацииБазыДанных">false</xr:Value>
+						<xr:Value name="Role.ПодготовкаСогласияНаОбработкуПерсональныхДанных">false</xr:Value>
+						<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+						<xr:Value name="Role.ПроверкаДоступныхОбновленийКонфигурации">false</xr:Value>
+						<xr:Value name="Role.ПросмотрЖурналаРегистрации">false</xr:Value>
+						<xr:Value name="Role.ПросмотрОписанияИзмененийПрограммы">false</xr:Value>
+						<xr:Value name="Role.РаботаСПапкамиФайлов">false</xr:Value>
+						<xr:Value name="Role.РедактированиеРеквизитовОбъектов">false</xr:Value>
+						<xr:Value name="Role.РежимВсеФункции">false</xr:Value>
+						<xr:Value name="Role.СохранениеДанныхПользователя">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступБазоваяФункциональность">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступОбменДаннымиВМоделиСервиса">false</xr:Value>
+						<xr:Value name="Role.УдаленныйДоступОбменСообщениями">false</xr:Value>
+						<xr:Value name="Role.ЧтениеБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ЧтениеВерсийОбъектов">false</xr:Value>
+						<xr:Value name="Role.ЧтениеВнешнихПользователей">false</xr:Value>
+						<xr:Value name="Role.ЧтениеДополнительныхСведений">false</xr:Value>
+						<xr:Value name="Role.ЧтениеЗаданий">false</xr:Value>
+						<xr:Value name="Role.ЧтениеЗадач">false</xr:Value>
+						<xr:Value name="Role.ЧтениеИнформацииОВерсияхОбъектов">false</xr:Value>
+						<xr:Value name="Role.ЧтениеПерсональныхДанныхФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ЧтениеФизическихЛиц">false</xr:Value>
+						<xr:Value name="Role.ПользовательСБазовымиПравами">false</xr:Value>
+						<xr:Value name="Role.Закупки">false</xr:Value>
+						<xr:Value name="Role.ПравоСписанияСоСклада">false</xr:Value>
+						<xr:Value name="Role.Бюджет">false</xr:Value>
+						<xr:Value name="Role.ОтчетностьВБухгалтерию">false</xr:Value>
+						<xr:Value name="Role.ЧтениеОбщейБазовойНСИ">false</xr:Value>
+						<xr:Value name="Role.ЧтениеОтветовНаВопросыАнкет">false</xr:Value>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокТехникиНомерСтрокиДокБухКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="СписокТехникиНомерСтрокиДокБухРасширеннаяПодсказка" id="70"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="7">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="67"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводВЭксплуатацию</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccumulationRegister.ОстаткиНаСкладах.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

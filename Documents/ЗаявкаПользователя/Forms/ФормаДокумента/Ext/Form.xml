@@ -1,0 +1,600 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ОписаниеЗаявки" id="102">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание заявки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание заявки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОписаниеЗаявкиРасширеннаяПодсказка" id="103"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаОснРеквизиты" id="94">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа осн реквизиты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа осн реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОснРеквизитыРасширеннаяПодсказка" id="95"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="117">
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="118"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаДатаНомерСтатус" id="100">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дата номер статус</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дата номер статус</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДатаНомерСтатусРасширеннаяПодсказка" id="101"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаСтатусы" id="40">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статусы</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статусы</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСтатусыРасширеннаяПодсказка" id="41"/>
+											<ChildItems>
+												<LabelDecoration name="НадписьЗаголовокСостояние" id="42">
+													<HorizontalStretch>false</HorizontalStretch>
+													<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Состояние заявки:</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="НадписьЗаголовокСостояниеКонтекстноеМеню" id="43"/>
+													<ExtendedTooltip name="НадписьЗаголовокСостояниеРасширеннаяПодсказка" id="44"/>
+												</LabelDecoration>
+												<Pages name="СтатусыЗначения" id="45">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Статусы</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Статусы</v8:content>
+														</v8:item>
+													</ToolTip>
+													<PagesRepresentation>None</PagesRepresentation>
+													<ExtendedTooltip name="СтатусыЗначенияРасширеннаяПодсказка" id="46"/>
+													<ChildItems>
+														<Page name="Открыта" id="85">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Открыта</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Открыта</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>Horizontal</Group>
+															<ExtendedTooltip name="ОткрытаРасширеннаяПодсказка" id="86"/>
+															<ChildItems>
+																<LabelDecoration name="НадписьОткрыта" id="87">
+																	<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Открыта</v8:content>
+																		</v8:item>
+																	</Title>
+																	<BackColor>#CCFFCC</BackColor>
+																	<ContextMenu name="НадписьОткрытаКонтекстноеМеню" id="88"/>
+																	<ExtendedTooltip name="НадписьОткрытаРасширеннаяПодсказка" id="89"/>
+																</LabelDecoration>
+																<CommandBar name="ГруппаКомандСостоянияОткрыта" id="90">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ExtendedTooltip name="ГруппаКомандСостоянияОткрытаРасширеннаяПодсказка" id="91"/>
+																	<ChildItems>
+																		<Button name="ВРаботеПринять" id="92">
+																			<Type>CommandBarButton</Type>
+																			<SkipOnInput>true</SkipOnInput>
+																			<CommandName>Form.Command.ОткрытаПринять</CommandName>
+																			<ExtendedTooltip name="ВРаботеПринятьРасширеннаяПодсказка" id="93"/>
+																		</Button>
+																	</ChildItems>
+																</CommandBar>
+															</ChildItems>
+														</Page>
+														<Page name="ВРаботе" id="47">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>В работе</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>В работе</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>Horizontal</Group>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ВРаботеРасширеннаяПодсказка" id="48"/>
+															<ChildItems>
+																<LabelDecoration name="НадписьВРаботе" id="49">
+																	<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>В работе</v8:content>
+																		</v8:item>
+																	</Title>
+																	<BackColor>#FFFF99</BackColor>
+																	<ContextMenu name="НадписьВРаботеКонтекстноеМеню" id="50"/>
+																	<ExtendedTooltip name="НадписьВРаботеРасширеннаяПодсказка" id="51"/>
+																</LabelDecoration>
+																<CommandBar name="ГруппаКомандСостоянияВРаботе" id="52">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ExtendedTooltip name="ГруппаКомандСостоянияВРаботеРасширеннаяПодсказка" id="53"/>
+																	<ChildItems>
+																		<Button name="ВРаботеВыполнить" id="54">
+																			<Type>CommandBarButton</Type>
+																			<SkipOnInput>true</SkipOnInput>
+																			<CommandName>Form.Command.ВРаботеВыполнить</CommandName>
+																			<ExtendedTooltip name="ВРаботеВыполнитьРасширеннаяПодсказка" id="55"/>
+																		</Button>
+																		<Button name="ВРаботеОтменить" id="56">
+																			<Type>CommandBarButton</Type>
+																			<SkipOnInput>true</SkipOnInput>
+																			<CommandName>Form.Command.ВРаботеОтменить</CommandName>
+																			<ExtendedTooltip name="ВРаботеОтменитьРасширеннаяПодсказка" id="57"/>
+																		</Button>
+																	</ChildItems>
+																</CommandBar>
+															</ChildItems>
+														</Page>
+														<Page name="Выполнен" id="61">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Выполнен</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Выполнен</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Group>Horizontal</Group>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ВыполненРасширеннаяПодсказка" id="62"/>
+															<ChildItems>
+																<LabelDecoration name="НадписьВыполнен" id="63">
+																	<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Выполнен</v8:content>
+																		</v8:item>
+																	</Title>
+																	<BackColor>web:MistyRose</BackColor>
+																	<ContextMenu name="НадписьВыполненКонтекстноеМеню" id="64"/>
+																	<ExtendedTooltip name="НадписьВыполненРасширеннаяПодсказка" id="65"/>
+																</LabelDecoration>
+																<CommandBar name="ГруппаКомандСостоянияВыполнен" id="66">
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ToolTip>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Группа команд состояния</v8:content>
+																		</v8:item>
+																	</ToolTip>
+																	<ExtendedTooltip name="ГруппаКомандСостоянияВыполненРасширеннаяПодсказка" id="67"/>
+																	<ChildItems>
+																		<Button name="ВыполненВРаботу" id="68">
+																			<Type>CommandBarButton</Type>
+																			<CommandName>Form.Command.ВыполненВРаботу</CommandName>
+																			<ExtendedTooltip name="ВыполненВРаботуРасширеннаяПодсказка" id="69"/>
+																		</Button>
+																	</ChildItems>
+																</CommandBar>
+															</ChildItems>
+														</Page>
+													</ChildItems>
+												</Pages>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="Номер" id="1">
+											<DataPath>Объект.Number</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+											<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+										</InputField>
+										<InputField name="Дата" id="4">
+											<DataPath>Объект.Date</DataPath>
+											<Visible>false</Visible>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+											<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="Пользователь" id="7">
+									<DataPath>Объект.Пользователь</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заявитель</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceButtonRepresentation>ShowInDropListAndInInputField</ChoiceButtonRepresentation>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+									<ContextMenu name="ПользовательКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="ПользовательРасширеннаяПодсказка" id="9"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПериодВыполнения" id="98">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа период выполнения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа период выполнения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПериодВыполненияРасширеннаяПодсказка" id="99"/>
+							<ChildItems>
+								<InputField name="ДатаПоступления" id="13">
+									<DataPath>Объект.ДатаПоступления</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаПоступленияКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ДатаПоступленияРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<InputField name="ДатаВыполнения" id="16">
+									<DataPath>Объект.ДатаВыполнения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаВыполненияКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ДатаВыполненияРасширеннаяПодсказка" id="18"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаТехника" id="115">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа техника</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа техника</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаТехникаРасширеннаяПодсказка" id="116"/>
+					<ChildItems>
+						<InputField name="ОсновноеСредство" id="34">
+							<DataPath>Объект.ОсновноеСредство</DataPath>
+							<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButtonRepresentation>ShowInDropListAndInInputField</ChoiceButtonRepresentation>
+							<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+							<ContextMenu name="ОсновноеСредствоКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ОсновноеСредствоРасширеннаяПодсказка" id="36"/>
+						</InputField>
+						<InputField name="ОсновноеСредствоНоменклатура" id="106">
+							<DataPath>Объект.ОсновноеСредство.Номенклатура</DataPath>
+							<ContextMenu name="ОсновноеСредствоНоменклатураКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="ОсновноеСредствоНоменклатураРасширеннаяПодсказка" id="108"/>
+						</InputField>
+						<InputField name="ОсновноеСредствоИнвентарныйНомер" id="109">
+							<DataPath>Объект.ОсновноеСредство.ИнвентарныйНомер</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<AutoMarkIncomplete>false</AutoMarkIncomplete>
+							<ContextMenu name="ОсновноеСредствоИнвентарныйНомерКонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="ОсновноеСредствоИнвентарныйНомерРасширеннаяПодсказка" id="111"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаДополнительно" id="119">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительно</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="120"/>
+					<ChildItems>
+						<InputField name="МестоПроведенияРабот" id="10">
+							<DataPath>Объект.МестоПроведенияРабот</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="МестоПроведенияРаботКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="МестоПроведенияРаботРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="ПричинаПростоя" id="121">
+							<DataPath>Объект.ПричинаПростоя</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ПричинаПростояКонтекстноеМеню" id="122"/>
+							<ExtendedTooltip name="ПричинаПростояРасширеннаяПодсказка" id="123"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДействияПоЗаявке" id="104">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа действия по заявке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДействияПоЗаявкеРасширеннаяПодсказка" id="105"/>
+			<ChildItems>
+				<InputField name="ОписаниеПроблемы" id="19">
+					<DataPath>Объект.ОписаниеПроблемы</DataPath>
+					<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<EditMode>EnterOnInput</EditMode>
+					<MultiLine>true</MultiLine>
+					<ExtendedEdit>true</ExtendedEdit>
+					<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+					<ContextMenu name="ОписаниеПроблемыКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ОписаниеПроблемыРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ДействияПоЗаявке" id="31">
+					<DataPath>Объект.ДействияПоЗаявке</DataPath>
+					<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<EditMode>EnterOnInput</EditMode>
+					<MultiLine>true</MultiLine>
+					<ExtendedEdit>true</ExtendedEdit>
+					<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+					<ContextMenu name="ДействияПоЗаявкеКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ДействияПоЗаявкеРасширеннаяПодсказка" id="33"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ответственный" id="28">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ChoiceButtonRepresentation>ShowInDropListAndInInputField</ChoiceButtonRepresentation>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<BorderColor>style:ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</BorderColor>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="30"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ЗаявкаПользователя</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВРаботеВыполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ExecuteTask</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВРаботеВыполнить</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ВРаботеОтменить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.MarkToDelete</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВРаботеОтменить</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ВыполненВРаботу" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Back</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ВыполненВРаботу</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ОтмененВРаботу" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В работу</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Back</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗНОтмененВРаботу</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ОткрытаПринять" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принять</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыта принять</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ИспользоватьПользовательскийМакет1</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытаПринять</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

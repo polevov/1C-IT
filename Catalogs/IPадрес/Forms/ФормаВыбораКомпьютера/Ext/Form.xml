@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОтбор" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отбор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтборРасширеннаяПодсказка" id="54"/>
+		</UsualGroup>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="22">
+			<ChoiceMode>true</ChoiceMode>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="24"/>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Email" id="35">
+					<DataPath>Список.Email</DataPath>
+					<ContextMenu name="EmailКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<LabelField name="Hostname" id="38">
+					<DataPath>Список.Hostname</DataPath>
+					<ContextMenu name="HostnameКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="HostnameРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+				<LabelField name="IP" id="41">
+					<DataPath>Список.IP</DataPath>
+					<ContextMenu name="IPКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="IPРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<LabelField name="ИнвентарныйНомер" id="44">
+					<DataPath>Список.ИнвентарныйНомер</DataPath>
+					<ContextMenu name="ИнвентарныйНомерКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ИнвентарныйНомерРасширеннаяПодсказка" id="46"/>
+				</LabelField>
+				<LabelField name="МестоЭксплуатации" id="47">
+					<DataPath>Список.МестоЭксплуатации</DataPath>
+					<ContextMenu name="МестоЭксплуатацииКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="МестоЭксплуатацииРасширеннаяПодсказка" id="49"/>
+				</LabelField>
+				<LabelField name="Пользователь" id="50">
+					<DataPath>Список.Пользователь</DataPath>
+					<ContextMenu name="ПользовательКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ПользовательРасширеннаяПодсказка" id="52"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	МестаЭксплуатацииСрезПоследних.ОсновноеСредство КАК ОсновноеСредство,
+	МестаЭксплуатацииСрезПоследних.Пользователь КАК Пользователь,
+	МестаЭксплуатацииСрезПоследних.МестоЭксплуатации КАК МестоЭксплуатации
+ПОМЕСТИТЬ ВТ_МестаЭксплуатацииСрезПоследних
+ИЗ
+	РегистрСведений.МестаЭксплуатации.СрезПоследних КАК МестаЭксплуатацииСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ОсновныеСредстваМОЛСрезПоследних.ОсновноеСредство КАК ОсновноеСредство,
+	ОсновныеСредстваМОЛСрезПоследних.МОЛ КАК МОЛ
+ПОМЕСТИТЬ ВТ_ОсновныеСредстваМОЛСрезПоследних
+ИЗ
+	РегистрСведений.ОсновныеСредстваМОЛ.СрезПоследних КАК ОсновныеСредстваМОЛСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	СетевыеПараметрыСрезПоследних.ОсновноеСредство КАК ОсновноеСредство,
+	СетевыеПараметрыСрезПоследних.IP КАК IP,
+	СетевыеПараметрыСрезПоследних.Hostname КАК Hostname,
+	СетевыеПараметрыСрезПоследних.OC КАК OC,
+	СетевыеПараметрыСрезПоследних.Login КАК Login,
+	СетевыеПараметрыСрезПоследних.Password КАК Password,
+	СетевыеПараметрыСрезПоследних.ВыходВИнтернет КАК ВыходВИнтернет,
+	СетевыеПараметрыСрезПоследних.Документооборот КАК Документооборот,
+	СетевыеПараметрыСрезПоследних.ОграничитьДоступ КАК ОграничитьДоступ
+ПОМЕСТИТЬ ВТ_СетевыеПараметрыСрезПоследних
+ИЗ
+	РегистрСведений.СетевыеПараметры.СрезПоследних КАК СетевыеПараметрыСрезПоследних
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	МАКСИМУМ(СправочникОсновныеСредства.ИнвентарныйНомер) КАК ИнвентарныйНомер,
+	IPадрес.Ссылка КАК IP,
+	МАКСИМУМ(СетевыеПараметрыСрезПоследних.Hostname) КАК Hostname,
+	МАКСИМУМ(МестаЭксплуатацииСрезПоследних.Пользователь) КАК Пользователь,
+	МАКСИМУМ(ВЫБОР
+			КОГДА СправочникОсновныеСредства.email = ""
+				ТОГДА Сотрудники.Email
+			ИНАЧЕ СправочникОсновныеСредства.email
+		КОНЕЦ) КАК Email,
+	МАКСИМУМ(МестаЭксплуатацииСрезПоследних.МестоЭксплуатации) КАК МестоЭксплуатации
+ИЗ
+	Справочник.ОсновныеСредства КАК СправочникОсновныеСредства
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_МестаЭксплуатацииСрезПоследних КАК МестаЭксплуатацииСрезПоследних
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Сотрудники КАК Сотрудники
+			ПО МестаЭксплуатацииСрезПоследних.Пользователь = Сотрудники.Ссылка
+		ПО (МестаЭксплуатацииСрезПоследних.ОсновноеСредство = СправочникОсновныеСредства.Ссылка)
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ОсновныеСредстваМОЛСрезПоследних КАК ОсновныеСредстваМОЛСрезПоследних
+		ПО (ОсновныеСредстваМОЛСрезПоследних.ОсновноеСредство = СправочникОсновныеСредства.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_СетевыеПараметрыСрезПоследних КАК СетевыеПараметрыСрезПоследних
+			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.IPадрес КАК IPадрес
+			ПО СетевыеПараметрыСрезПоследних.IP = IPадрес.Ссылка
+		ПО (СетевыеПараметрыСрезПоследних.ОсновноеСредство = СправочникОсновныеСредства.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ППР.СрезПоследних КАК ППРСрезПоследних
+		ПО СправочникОсновныеСредства.Ссылка = ППРСрезПоследних.ОС
+ГДЕ
+	СправочникОсновныеСредства.Номенклатура.Наименование = "СИСТЕМНЫЙ БЛОК"
+	И СправочникОсновныеСредства.Актуальность = ИСТИНА
+	И СправочникОсновныеСредства.ПометкаУдаления = ЛОЖЬ
+	И СетевыеПараметрыСрезПоследних.Hostname &lt;&gt; ""
+
+СГРУППИРОВАТЬ ПО
+	IPадрес.Ссылка
+</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Пользователь</dcssch:dataPath>
+					<dcssch:field>Пользователь</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОсновноеСредство</dcssch:dataPath>
+					<dcssch:field>ОсновноеСредство</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Email</dcssch:dataPath>
+					<dcssch:field>Email</dcssch:field>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Email</v8:content>
+						</v8:item>
+					</dcssch:title>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИнвентарныйНомер</dcssch:dataPath>
+					<dcssch:field>ИнвентарныйНомер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>IP</dcssch:dataPath>
+					<dcssch:field>IP</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОС</dcssch:dataPath>
+					<dcssch:field>ОС</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МестоЭксплуатации</dcssch:dataPath>
+					<dcssch:field>МестоЭксплуатации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Hostname</dcssch:dataPath>
+					<dcssch:field>Hostname</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ИмяПредопределенныхДанных</dcssch:dataPath>
+					<dcssch:field>ИмяПредопределенныхДанных</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>IPСорт</dcssch:dataPath>
+					<dcssch:field>IPСорт</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Предопределенный</dcssch:dataPath>
+					<dcssch:field>Предопределенный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Код</dcssch:dataPath>
+					<dcssch:field>Код</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Parameter>
+					<dcssch:name>Период</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</dcssch:valueType>
+					<dcssch:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcssch:value>
+					<dcssch:useRestriction>false</dcssch:useRestriction>
+				</Parameter>
+				<MainTable>Catalog.IPадрес</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">МестоЭксплуатации</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Hostname</dcsset:left>
+							<dcsset:comparisonType>Contains</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string"/>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:use>false</dcsset:use>
+							<dcsset:left xsi:type="dcscor:Field">Пользователь</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>IP.IPСорт</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

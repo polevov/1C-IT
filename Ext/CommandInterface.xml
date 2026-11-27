@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.ЗакупкиИСклад</Subsystem>
+		<Subsystem>Subsystem.РаботаТехОтдела</Subsystem>
+		<Subsystem>Subsystem.Техника</Subsystem>
+		<Subsystem>Subsystem.Администрирование</Subsystem>
+		<Subsystem>69395056-dad8-4227-b35c-38827b1495be</Subsystem>
+	</SubsystemsOrder>
+</CommandInterface>

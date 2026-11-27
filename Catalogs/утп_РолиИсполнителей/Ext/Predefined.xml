@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="1190d185-d5fe-40a4-8fbb-a260bbb5876c">
+		<Name>ПеремещениеТехники</Name>
+		<Code>000000001</Code>
+		<Description>Перемещение техники</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bb840f75-7ba3-4d9e-9863-0648e715aa2e">
+		<Name>ПроверкаУдаленногоДоступа</Name>
+		<Code>000000002</Code>
+		<Description>Проверка удаленного досту</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="46619c38-a32c-4942-8835-b56cd5f7c710">
+		<Name>Руководитель</Name>
+		<Code>000000003</Code>
+		<Description>Руководитель</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
